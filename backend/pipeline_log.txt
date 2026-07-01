@@ -1,0 +1,6 @@
+DataSet: 1000 images found
+  DL          : 65
+  PAN         : 758
+  PASSPORT    : 45
+  VOTER_ID    : 132
+

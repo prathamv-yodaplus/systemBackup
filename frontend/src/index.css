@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+@theme {
+  --font-sans: 'Outfit', 'Segoe UI', sans-serif;
+
+  --color-brand-red: #D42E2E;
+  --color-brand-red-light: #FDE8E8;
+  --color-brand-red-dark: #9B1C1C;
+
+  --color-brand-green: #009E49;
+  --color-brand-green-light: #E6F7ED;
+  --color-brand-green-dark: #006B33;
+
+  --color-brand-gold: #F0B429;
+  --color-brand-gold-light: #FFF8E1;
+  --color-brand-gold-dark: #8B6914;
+
+  --color-brand-bg: #F6F7F9;
+  --color-brand-card: #FFFFFF;
+  --color-brand-text: #1A2332;
+  --color-brand-muted: #5F6B7A;
+  --color-brand-border: #E2E6EC;
+  --color-brand-header: #062E20;
+  --color-brand-navy: #1F4E79;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.fade-in { animation: fadeIn 0.35s ease; }
+.spin     { animation: spin 1s linear infinite; }

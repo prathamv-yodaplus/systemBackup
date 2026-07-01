@@ -1,0 +1,323 @@
+_common:
+  rules:
+    - "Return ONLY a valid JSON object — no markdown, no explanation, no extra text"
+    - "Use \"\" for any field not found in the text"
+    - "All date fields must be in DD/MM/YYYY format"
+    - "Do not invent or guess values; only extract what is clearly present in the text"
+    - "CRITICAL: The format examples in these instructions (like ABCDE1234F or A1234567) are format templates only — do NOT return them as extracted values. Only return values found in the OCR text"
+    - "The OCR text may come from multiple cropped regions of the same document (front, back, or sub-sections). Treat all lines as belonging to the same document and extract the best matching value for each field across all regions"
+    - "STRICT FIELD SEPARATION: every field must contain exactly ONE piece of information — never combine two entities into a single field value"
+    - "The 'name' field must contain ONLY the document holder's own full name. Never include S/O, D/O, W/O, S/W/D, or any parent/spouse name inside the name field"
+    - "S/O (Son of), D/O (Daughter of), W/O (Wife of), S/W/D, H/O are relationship labels — the name that follows them belongs in father_name, not in name"
+
+pan:
+  fields:
+    - pan_number
+    - name
+    - father_name
+    - date_of_birth
+  structure: |
+    A PAN card (Permanent Account Number) issued by India's Income Tax Department.
+    Layout of the FRONT side (top to bottom):
+      - Header: "INCOME TAX DEPARTMENT" and "GOVT. OF INDIA"
+      - Photo on the left side
+      - PAN number: exactly 10 characters — 5 uppercase letters, then 4 digits, then 1 uppercase letter. Extract the actual value from the OCR text.
+      - Below PAN number: the cardholder's name in UPPERCASE
+      - Below the name: the father's name in UPPERCASE
+      - Near the bottom: date of birth in DD/MM/YYYY format
+      - Signature at the bottom right
+    Layout of the BACK side: usually blank or has a QR code only — no name or DOB.
+    OCR NOTE: If the text has no explicit labels, the order is usually: PAN number → name → father's name → date of birth.
+    The name immediately following the 10-char PAN code is the cardholder's name, not the father's name.
+
+driving_licence:
+  fields:
+    - dl_number
+    - name
+    - father_name
+    - date_of_birth
+    - address
+    - validity_from
+    - validity_to
+  structure: |
+    A Driving Licence (DL) issued by an Indian State Transport Department (RTO).
+    Layout of the FRONT side:
+      - Header: State name and "Transport Department" or "RTO"
+      - DL number: format SS##-YYYY-####### (2-letter state code + 2-digit RTO code + 4-digit year + 7 digits), may appear with spaces or hyphens. Extract the actual value from the OCR text.
+      - Name of the licence holder (this is the HOLDER's name only)
+      - S/O or D/O or W/O or S/W/D line: this is the father's/spouse's name — put it in father_name, NOT in name
+      - Date of birth in DD/MM/YYYY
+      - Blood group (ignore this field)
+      - Address of the holder (multi-line, combine all address lines into one string)
+      - Validity From and Validity To dates
+      - Vehicle class categories like LMV, MCWG (ignore these)
+    Layout of the BACK side: may repeat the address, show vehicle categories, and emergency contact.
+    SEPARATION RULE: if the OCR line reads "SHIVANI S/W/D SATISH KUMAR" then name="SHIVANI", father_name="SATISH KUMAR".
+    OCR NOTE: The DL number is near the top after the header. Validity dates come after the address.
+
+passport:
+  fields:
+    - passport_number
+    - name
+    - date_of_birth
+    - date_of_issue
+    - date_of_expiry
+    - place_of_birth
+    - nationality
+    - gender
+  structure: |
+    An Indian Passport issued by the Ministry of External Affairs, Republic of India.
+    Layout of the DATA page:
+      - Top: "REPUBLIC OF INDIA" and "PASSPORT" / "PASSEPORT"
+      - Type: usually "P" for ordinary passport
+      - Passport number: 1 uppercase letter followed by 7 digits. Extract the actual value from the OCR text.
+      - Surname (last name) and Given name(s) on separate lines
+      - Nationality: INDIAN
+      - Date of birth in DD/MM/YYYY
+      - Sex: M (Male) or F (Female)
+      - Place of birth: city name
+      - Date of issue and Date of expiry in DD/MM/YYYY
+      - Place of issue: city name
+      - Bottom two lines: MRZ (Machine Readable Zone) — two lines of uppercase letters and digits with '<' characters as separators.
+        MRZ line 1: P<IND followed by surname and given name separated by <<
+        MRZ line 2: passport number (chars 1-9) + IND + DOB in YYMMDD (chars 14-19) + sex (char 21) + expiry in YYMMDD (chars 22-27)
+        Use MRZ values only to confirm or fill fields not found in the main text. Convert YYMMDD to DD/MM/YYYY.
+    OCR NOTE: If labels are missing, use MRZ data to confirm passport number, DOB, sex, and expiry. Convert YYMMDD to DD/MM/YYYY for date fields.
+    The name field should be: "GIVEN_NAME SURNAME" (combine both parts).
+
+other:
+  fields:
+    - document_number
+    - name
+    - father_name
+    - date_of_birth
+    - address
+    - pincode
+  structure: |
+    An unrecognized Indian identity document — likely a Voter ID (EPIC card) or similar government ID.
+    Voter ID layout (most common for this category):
+      FRONT side:
+        - Header: "ELECTION COMMISSION OF INDIA" (may appear in Hindi too: भारत निर्वाचन आयोग)
+        - Photo on the left
+        - Voter ID number: 3 uppercase letters followed by 7 digits. Extract the actual value from the OCR text.
+        - Name of the voter
+        - Father's name or Husband's name (labelled as "Father's Name" / "S/O" / "H/O" / "D/O" / "W/O")
+        - Date of birth or Age
+        - Sex
+        - Part No. and Serial No. (these are NOT the document number — ignore them)
+      BACK side:
+        - Full address of the voter
+        - Pincode
+    OCR NOTE: If you see "ELECTION COMMISSION" or Hindi text alongside an 8–10 character alphanumeric code, treat that code as the Voter ID number.
+    For any other unknown document: extract whatever alphanumeric ID is printed prominently on the card as document_number.
+
+commercial_invoice:
+  structure: |
+    A Commercial Invoice used in international trade.
+    Layout: header with invoice number and date, Exporter/Seller block, Importer/Consignee block,
+    shipment details (ports, vessel, B/L number, incoterms, payment terms, country of origin),
+    a table of line items (HS code, description, quantity, unit, unit price, amount),
+    and a totals section (subtotal, freight, insurance, total CIF/FOB value, amount in words).
+    Additional info may appear: bank details, signatory, LC number, customs declarations, certifications — capture all of it.
+
+    TRADE DOCUMENT RULES (override common rules where they conflict):
+    - The OCR text may appear duplicated (front/back scan). Treat it as one document; never duplicate line items.
+    - line_items is a JSON array — each row of the goods table is one element.
+    - OCR often merges a trailing quantity number into the description text (e.g. "T-Shirts S-XL)500" means qty=500). Separate them.
+    - Numeric fields (quantity, unit_price, amount, all totals) must be JSON numbers — strip currency symbols and commas.
+    - Use "" for absent string fields, null for absent numeric fields, [] for an empty line_items array.
+    - SELF-DISCOVERY: capture every piece of information present in the OCR text.
+      Any field not covered by the schema must be added to additional_fields as a flat key/value pair.
+      If a standard field is absent but other meaningful data is present, add it to additional_fields rather than discarding it.
+  json_schema:
+    invoice_number: ""
+    invoice_date: ""
+    currency: ""
+    exporter:
+      name: ""
+      address: ""
+      iec: ""
+      gstin: ""
+      tel: ""
+      email: ""
+    importer:
+      name: ""
+      address: ""
+      trn: ""
+      tel: ""
+      email: ""
+    shipment_details:
+      port_of_loading: ""
+      port_of_discharge: ""
+      mode_of_transport: ""
+      vessel_voyage: ""
+      bl_number: ""
+      incoterms: ""
+      payment_terms: ""
+      country_of_origin: ""
+    line_items:
+      - item_no: 1
+        hs_code: ""
+        description: ""
+        quantity: 0
+        unit: ""
+        unit_price: 0.0
+        amount: 0.0
+    sub_total: 0.0
+    freight: 0.0
+    insurance: 0.0
+    total_cif_value: 0.0
+    amount_in_words: ""
+    additional_fields: {}
+
+packing_list:
+  structure: |
+    A Packing List accompanying an international shipment.
+    Layout: packing list number and date, Shipper/Exporter block, Consignee/Importer block,
+    a table of packages (mark & number, description of goods, number of packages, net weight, gross weight, dimensions/volume),
+    and totals (total packages, total net weight, total gross weight, total CBM).
+    Additional info may appear: container number, seal number, vessel, port, certifications.
+
+    TRADE DOCUMENT RULES:
+    - packages is a JSON array — each row of the packing table is one element.
+    - Numeric fields (quantity, weights, CBM) must be JSON numbers.
+    - SELF-DISCOVERY: add any field not in the schema to additional_fields.
+  json_schema:
+    packing_list_number: ""
+    date: ""
+    shipper:
+      name: ""
+      address: ""
+      tel: ""
+      email: ""
+    consignee:
+      name: ""
+      address: ""
+      tel: ""
+      email: ""
+    packages:
+      - mark_number: ""
+        description: ""
+        num_packages: 0
+        net_weight_kg: 0.0
+        gross_weight_kg: 0.0
+        dimensions_cm: ""
+        cbm: 0.0
+    total_packages: 0
+    total_net_weight_kg: 0.0
+    total_gross_weight_kg: 0.0
+    total_cbm: 0.0
+    additional_fields: {}
+
+bill_of_lading:
+  structure: |
+    A Bill of Lading (sea freight) or Airway Bill (air freight) — a transport document issued by a carrier.
+    Layout: B/L or AWB number, date of issue, Shipper block, Consignee block, Notify Party,
+    vessel/voyage or flight number, port of loading, port of discharge, place of delivery,
+    container/seal numbers, description of goods, number of packages, gross weight, measurement,
+    freight terms (prepaid / collect), and carrier signature.
+    Additional info may appear: HS codes, marks and numbers, port of transhipment, booking reference.
+
+    TRADE DOCUMENT RULES:
+    - containers is a JSON array — one element per container/package line.
+    - Numeric fields (packages, weight, measurement) must be JSON numbers.
+    - SELF-DISCOVERY: add any field not in the schema to additional_fields.
+  json_schema:
+    bl_number: ""
+    date: ""
+    shipper:
+      name: ""
+      address: ""
+    consignee:
+      name: ""
+      address: ""
+    notify_party:
+      name: ""
+      address: ""
+    vessel_voyage: ""
+    port_of_loading: ""
+    port_of_discharge: ""
+    place_of_delivery: ""
+    containers:
+      - container_number: ""
+        seal_number: ""
+        description: ""
+        num_packages: 0
+        gross_weight_kg: 0.0
+        measurement_cbm: 0.0
+    freight_terms: ""
+    additional_fields: {}
+
+certificate_of_origin:
+  structure: |
+    A Certificate of Origin certifying where goods were manufactured.
+    Layout: certificate number, date of issue, Exporter/Producer block, Consignee block,
+    country of origin, description of goods, HS code, quantity, gross weight,
+    certifying authority name and signature, and any preferential trade scheme reference (e.g. GSP, FTA).
+    Additional info may appear: invoice reference, transport details, chamber of commerce stamp.
+
+    TRADE DOCUMENT RULES:
+    - goods_items is a JSON array for multi-line goods descriptions.
+    - Numeric fields (quantity, weight) must be JSON numbers.
+    - SELF-DISCOVERY: add any field not in the schema to additional_fields.
+  json_schema:
+    certificate_number: ""
+    date: ""
+    exporter:
+      name: ""
+      address: ""
+    consignee:
+      name: ""
+      address: ""
+    country_of_origin: ""
+    goods_items:
+      - hs_code: ""
+        description: ""
+        quantity: 0
+        unit: ""
+        gross_weight_kg: 0.0
+    certifying_authority: ""
+    trade_scheme: ""
+    additional_fields: {}
+
+bill_of_entry:
+  structure: |
+    A Bill of Entry filed with Indian Customs (ICEGATE) for imported goods.
+    Layout: BE number, BE date, importer name and IEC, port of entry (custom house),
+    country of origin, country of export, invoice details, vessel/flight details,
+    line items (description, HS code / CTH, quantity, unit, assessable value, duty breakdown),
+    and totals (total assessable value, BCD, IGST, social welfare surcharge, total duty payable).
+    Additional info may appear: job number, rotation number, examination order, out-of-charge order.
+
+    TRADE DOCUMENT RULES:
+    - line_items is a JSON array — one element per tariff line.
+    - Numeric fields (quantity, values, duty amounts) must be JSON numbers.
+    - SELF-DISCOVERY: add any field not in the schema to additional_fields.
+  json_schema:
+    be_number: ""
+    be_date: ""
+    importer:
+      name: ""
+      iec: ""
+      address: ""
+    port_of_entry: ""
+    country_of_origin: ""
+    country_of_export: ""
+    invoice_number: ""
+    invoice_date: ""
+    vessel_flight: ""
+    line_items:
+      - cth_hs_code: ""
+        description: ""
+        quantity: 0
+        unit: ""
+        assessable_value: 0.0
+        bcd_rate: ""
+        bcd_amount: 0.0
+        igst_rate: ""
+        igst_amount: 0.0
+    total_assessable_value: 0.0
+    total_bcd: 0.0
+    total_igst: 0.0
+    total_duty_payable: 0.0
+    additional_fields: {}

@@ -1,0 +1,67 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "FastAPI — debug (no reload)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": [
+                "src.main:app",
+                "--host", "127.0.0.1",
+                "--port", "8000"
+            ],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/backend"
+            },
+            "python": "${workspaceFolder}/backend/venv/Scripts/python.exe",
+            "cwd": "${workspaceFolder}/backend",
+            "justMyCode": false
+        },
+        {
+            "name": "FastAPI — run (with reload)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": [
+                "src.main:app",
+                "--host", "127.0.0.1",
+                "--port", "8000",
+                "--reload",
+                "--reload-dir", "src"
+            ],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/backend"
+            },
+            "python": "${workspaceFolder}/backend/venv/Scripts/python.exe",
+            "cwd": "${workspaceFolder}/backend",
+            "justMyCode": false
+        },
+        {
+            "name": "run_dataset — batch (4 workers)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/backend/run_dataset.py",
+            "args": ["--workers", "4"],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/backend"
+            },
+            "python": "${workspaceFolder}/backend/venv/Scripts/python.exe",
+            "cwd": "${workspaceFolder}/backend",
+            "justMyCode": false
+        },
+        {
+            "name": "run_dataset — single worker (easier to debug)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/backend/run_dataset.py",
+            "args": ["--workers", "1"],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/backend"
+            },
+            "python": "${workspaceFolder}/backend/venv/Scripts/python.exe",
+            "cwd": "${workspaceFolder}/backend",
+            "justMyCode": false
+        }
+    ]
+}

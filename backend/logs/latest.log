@@ -3178,3 +3178,679 @@ So the final JSON would be structured as per the schema.
   }
 }
 12:09:35  INFO      ocr  EXTRACT  type=PACKING_LIST  fields={}
+19:48:04  INFO      ocr  ============================================================
+19:48:04  INFO      ocr  OCR server starting
+20:14:24  INFO      ocr  ============================================================
+20:14:24  INFO      ocr  OCR server starting
+20:14:36  INFO      ocr  Loading YOLO model: yolov8n.pt
+20:14:36  INFO      ocr  Loading OCR engine...
+20:14:36  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+20:15:12  INFO      ocr  PaddleOCR models loaded  time=35806ms
+20:15:12  INFO      ocr  OCR engine ready
+20:20:50  INFO      ocr  UPLOAD  00cef225-fd2d-41d8-9c65-21088e1e2f8e  file=4625889537589524182_PAN_FRONT.jpg  doc_type=commercial_invoice
+20:20:50  DEBUG     ocr  PREPROCESS_FULL  steps=[]  shape=(1650, 1275, 3)→(1650, 1275, 3)  time=83ms
+20:20:50  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/00cef225-fd2d-41d8-9c65-21088e1e2f8e/steps/detection.png
+20:20:50  DEBUG     ocr  DETECT  class=refrigerator  conf=0.69  box=[151,95,1103,822]
+20:20:50  DEBUG     ocr  DETECT  class=person  conf=0.48  box=[864,568,1063,771]
+20:20:50  DEBUG     ocr  DETECT  class=airplane  conf=0.28  box=[287,993,482,1055]
+20:20:50  DEBUG     ocr  FILTER DROP  class=airplane  area=0.0057  min=0.0100
+20:20:50  INFO      ocr  DETECT  objects=2  yolo_crops=2  total_crops=3
+20:20:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/00cef225-fd2d-41d8-9c65-21088e1e2f8e/crops/crop_000/original.png
+20:20:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/00cef225-fd2d-41d8-9c65-21088e1e2f8e/crops/crop_001/original.png
+20:20:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/00cef225-fd2d-41d8-9c65-21088e1e2f8e/crops/crop_002/original.png
+20:20:50  DEBUG     ocr  PREPROCESS  crops=3
+20:21:18  DEBUG     ocr  OCR raw  lines=22  avg_conf=0.845  time=27505ms
+20:21:28  DEBUG     ocr  OCR raw  lines=16  avg_conf=0.792  time=10600ms
+20:21:29  DEBUG     ocr  OCR raw  lines=0  avg_conf=0.000  time=978ms
+20:21:29  WARNING   ocr  OCR returned 0 lines — image may be blank or unreadable
+20:21:29  INFO      ocr  OCR  crops=3  lines=38  conf=0.546  needs_llm=True
+20:21:29  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=543
+20:22:01  INFO      ocr  ============================================================
+20:22:01  INFO      ocr  OCR server starting
+20:22:10  INFO      ocr  Loading YOLO model: yolov8n.pt
+20:22:10  INFO      ocr  Loading OCR engine...
+20:22:10  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+20:22:12  INFO      ocr  PaddleOCR models loaded  time=2114ms
+20:22:12  INFO      ocr  OCR engine ready
+20:22:55  INFO      ocr  UPLOAD  e0f2649a-ed6d-4fc5-8c6a-9f2f630cb756  file=01_Commercial_Invoice.jpg  doc_type=commercial_invoice
+20:22:56  DEBUG     ocr  PREPROCESS_FULL  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=200ms
+20:22:56  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/e0f2649a-ed6d-4fc5-8c6a-9f2f630cb756/steps/detection.png
+20:22:56  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+20:22:56  INFO      ocr  DETECT  objects=1  yolo_crops=1  total_crops=2
+20:22:56  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e0f2649a-ed6d-4fc5-8c6a-9f2f630cb756/crops/crop_000/original.png
+20:22:56  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e0f2649a-ed6d-4fc5-8c6a-9f2f630cb756/crops/crop_001/original.png
+20:22:57  DEBUG     ocr  PREPROCESS  crops=2
+20:24:31  DEBUG     ocr  OCR raw  lines=73  avg_conf=0.989  time=94190ms
+20:25:32  DEBUG     ocr  OCR raw  lines=70  avg_conf=0.996  time=61218ms
+20:25:32  INFO      ocr  OCR  crops=2  lines=143  conf=0.992  needs_llm=False
+20:25:32  WARNING   ocr  OCR pattern detect failed — using hint 'commercial_invoice'
+20:25:32  DEBUG     ocr  LLM extract  doc_type=commercial_invoice  ocr_len=2561
+20:27:46  WARNING   ocr  LLM call failed  error=HTTPConnectionPool(host='10.32.26.171', port=8000): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPConnection(host='10.32.26.171', port=8000) at 0x7875ecf4cc80>, 'Connection to 10.32.26.171 timed out. (connect timeout=300)'))
+20:27:46  WARNING   ocr  LLM returned no parseable fields  doc_type=commercial_invoice
+FULL RESPONSE:
+
+20:27:46  INFO      ocr  EXTRACT  type=COMMERCIAL_INVOICE  fields={}
+09:52:47  INFO      ocr  ============================================================
+09:52:47  INFO      ocr  OCR server starting
+09:52:53  INFO      ocr  Loading YOLO model: yolov8n.pt
+09:52:53  INFO      ocr  Loading OCR engine...
+09:52:53  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+09:52:55  INFO      ocr  PaddleOCR models loaded  time=1993ms
+09:52:55  INFO      ocr  OCR engine ready
+09:53:20  INFO      ocr  UPLOAD  59ce6ab9-4131-4bb4-8c93-b96fe0c2fc0f  file=01_Commercial_Invoice.jpg  doc_type=commercial_invoice
+09:53:21  DEBUG     ocr  PREPROCESS_FULL  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=96ms
+09:53:21  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/59ce6ab9-4131-4bb4-8c93-b96fe0c2fc0f/steps/detection.png
+09:53:21  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+09:53:21  INFO      ocr  DETECT  objects=1  yolo_crops=1  total_crops=2
+09:53:21  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/59ce6ab9-4131-4bb4-8c93-b96fe0c2fc0f/crops/crop_000/original.png
+09:53:21  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/59ce6ab9-4131-4bb4-8c93-b96fe0c2fc0f/crops/crop_001/original.png
+09:53:21  DEBUG     ocr  PREPROCESS  crops=2
+09:54:51  DEBUG     ocr  OCR raw  lines=73  avg_conf=0.989  time=90178ms
+09:55:52  DEBUG     ocr  OCR raw  lines=70  avg_conf=0.996  time=60691ms
+09:55:52  INFO      ocr  OCR  crops=2  lines=143  conf=0.992  needs_llm=False
+09:55:52  WARNING   ocr  OCR pattern detect failed — using hint 'commercial_invoice'
+09:55:52  DEBUG     ocr  LLM extract  doc_type=commercial_invoice  ocr_len=2561
+09:57:39  DEBUG     ocr  LLM raw response:
+<think>
+Okay, let's tackle this. The user provided an OCR text for a commercial invoice and wants me to parse it into a specific JSON structure. First, I need to make sure I understand the schema and the rules given.
+
+Starting with the document structure. The main sections are header, exporter, importer, shipment details, line items, and totals. Also, there are additional fields. The OCR text has some duplication, so I have to treat it as one document and not duplicate line items. Also, the line items are in a JSON array, so each row is an element. The OCR might merge quantity into the description, so I need to separate them.
+
+Looking at the OCR text, the invoice number isn't explicitly mentioned, but the date is 15 Nov 2024. The exporter is "Inventurs Global Exports Pvt. Ltd." with their address, IEC, GST, etc. The importer is "Al Noor Trading LLC" with their address, TRN, tel, email. 
+
+For shipment details: Port of Loading is Nhava Sheva (JNPT), Mumbai, India. Port of Discharge is Jebel Ali Port, Dubai, UAE. Mode of Transport is Sea Freight - FCL 1x20'GP. Vessel/Voyage is MSC ANNA / 124W. B/L Number is MSCUIN4290011. Incoterms is CIF Dubai (Jebel Ali). Payment Terms: T/T 30 days after B/L date. Country of Origin: India.
+
+Line items: There are four entries. The first line has HS code 6110.20.90, quantity 1, unit Pcs, unit price 12.50, amount 6,250.00, description "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". Wait, the description has a quantity in it. So I need to split that. The quantity is 500, so the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and quantity is 500. But the OCR says "Qty 1" and the description has "500". So maybe the first line has quantity 1, but the description includes 500. Wait, but in the line items, the quantity is 1, but the description has 500. Wait, the OCR text for the first line says "HS Code # Qty Unit Amount (USD) Unit Price (USD) Description of Goods 6110.20.90 1 Pcs 12.50 6,250.00 Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the quantity is 1, but the description has 500. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but the user's rule says that if OCR merges quantity into the description, separate them. So in this case, the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but the line item has "Qty 1" and the description includes "500". So the quantity is 1, and the 500 is part of the description. But in the line items, the quantity is 1, but the description includes 500. Wait, but the user's instruction says that if the quantity is merged into the description, separate them. So in this case, the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but the OCR says "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the 500 is part of the description. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". But according to the rules, if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but the quantity is 1, but the 500 is in the description. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". But that's part of the description. So the quantity is 1, and the description is as written. But the user's instruction says to separate them. So maybe the quantity is 500, but the OCR has "Qty 1" and the description has "500". Wait, the line items in the OCR have "Qty 1" and "Description of Goods" with "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the quantity is 1, and the 500 is part of the description. But according to the rule, if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but that's not possible. Maybe the quantity is 500, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", but the OCR says "Qty 1" and the description includes "500". So this is a conflict. How to resolve this?
+
+Looking at the line items again. The first line has "Qty 1", and the description has "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the quantity is 1, but the 500 is part of the description. Wait, but the user's instruction says that if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. But that's not possible. Alternatively, maybe the quantity is 500, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", but the OCR says "Qty 1". Wait, this is confusing. Let me check the line items again.
+
+In the OCR text, the first line of the line items is:
+
+HS Code
+#
+Qty
+Unit
+Amount (USD)
+Unit Price (USD)
+Description of Goods
+6110.20.90
+1
+Pcs
+12.50
+6,250.00
+Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500
+
+So the HS code is 6110.20.90, quantity is 1, unit is Pcs, unit price 12.50, amount 6,250.00, and description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+But according to the rule, if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but that's not possible. The 500 is a quantity. Wait, maybe the 500 is the quantity, but the OCR has "Qty 1". So this is a conflict. How to resolve this?
+
+Alternatively, maybe the 500 is part of the description, and the quantity is 1. But that's not correct. The quantity is 1, and the 500 is part of the description. Wait, but the line item's quantity is 1, and the description includes 500. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". But that's not correct. The 500 is a quantity. So the quantity is 500, but the OCR says "Qty 1". So this is a problem. How to handle this?
+
+Wait, maybe the OCR is merged. The line item has "Qty 1" and the description has "500". So the quantity is 1, and the 500 is part of the description. But that's not correct. Alternatively, the quantity is 500, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", but the OCR says "Qty 1". So this is conflicting. The user's instruction says to separate them. So the quantity is 1, and the 500 is part of the description. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+But the user's rule says to separate if merged. So the quantity is 1, and the 500 is part of the description. So the quantity is 1, and the description is as written. So the line item's quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+But then the unit price is 12.50, and the amount is 6,250.00. So 1 * 12.50 = 12.50, but the amount is 6,250.00. That doesn't add up. Wait, that's a problem. Because 1 * 12.50 is 12.50, but the amount is 6,250.00. So that's a discrepancy. Wait, maybe the quantity is 500. So 500 * 12.50 = 6250.00. So the quantity is 500, but the OCR says "Qty 1". But that's conflicting. So perhaps the OCR is incorrect, but according to the rules, I have to extract what's in the OCR. But the user's instruction says to capture every piece of information. So the quantity is 1, and the description includes 500. But that's not correct. But according to the OCR, the quantity is 1. So the line item's quantity is 1, and the 500 is part of the description. But that's not correct. However, the user's rule says to separate if merged. So the quantity is 1, and the 500 is part of the description. So the line item's quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". But then the amount is 6,250.00. That would be 1 * 12.50 = 12.50, which is not matching. But the OCR says the amount is 6,250.00. So this is conflicting. But according to the rules, I have to extract what's in the OCR. So the quantity is 1, the unit price is 12.50, and the amount is 6,250.00. So that's a problem. But maybe the OCR has a mistake. But the user's instruction says to capture what's in the OCR. So I have to go with that.
+
+So for the first line item, the quantity is 1, the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500", and the amount is 6,250.00. But that's not possible. However, the user's instruction says to follow the OCR, so I have to proceed with that.
+
+Next line: the second line has HS code 6203.42.90, quantity 2, unit Pcs, unit price 18.00, amount 5,400.00, description "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00". Wait, the description has "B00" at the end. Maybe that's a typo, but I have to extract it as is. So the quantity is 2, unit Pcs, unit price 18.00, amount 5,400.00, and description is "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00".
+
+Third line: HS code 6104.62.00, quantity 3, unit Pcs, unit price 9.75, amount 3,900.00, description "Women's Yoga Pants (Polyester Blend, Black)".
+
+Fourth line: HS code 6217.10.00, quantity 4, unit Sets, unit price 1.20, amount 1,200.00, description "Garment Accessories (Buttons, Zippers, Labels)".
+
+Wait, but the fourth line has "6217.10.00" as HS code, quantity 4, unit Sets, unit price 1.20, amount 1,200.00, and description "Garment Accessories (Buttons, Zippers, Labels)".
+
+So the line items are four entries. The first line has quantity 1, second 2, third 3, fourth 4. But the OCR also has "Qty 1" and "Description of Goods" with "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the quantity is 1, but the 500 is in the description. So according to the rules, if the quantity is merged into the description, separate them. So the quantity is 1, and the 500 is part of the description. So the line item's quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+But then the amount is 6,250.00. So 1 * 12.50 = 12.50, but the amount is 6,250.00. That's a problem. But the user's instruction says to extract what's in the OCR, so I have to proceed.
+
+Now, the totals: Subtotal is USD 1,200.00. Freight is USD 83.75. Insurance is USD 18,033.75. Total CIF value is USD 16,750.00. The amount in words is "United States Dollars Eighteen ThousandThirty Three and Seventy Five Cents Only". But the OCR text has "moun in Words: United States Dollars Eighteen ThousandThirty Three and Seventy Five Cents Only". Wait, "moun" is probably a typo for "amount". So the amount in words is "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only".
+
+Now, the additional fields: The OCR has "TER7SELLER" and "IMPORTER7 CONSIGNEE" which are probably part of the same section. Also, the bank details, signatory, LC number, etc., but the OCR doesn't mention them. So additional_fields would be empty unless there's something else.
+
+Now, the currency is USD. The invoice date is 15 Nov 2024, which is 15/11/2024.
+
+Exporter's name is "Inventurs Global Exports Pvt. Ltd.", address is "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA", IEC is 0514085923, GST is 27AACI0234K1ZP, TRN is 100432156700003, tel is +91-20-2765-8900, email is exports@inventurs.in.
+
+Importer's name is "Al Noor Trading LLC", address is "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Dubai, UAE - P.O. Box 44521", TRN is 100432156700003, tel is +971-4-338-7700, email is import@alnoor.ae.
+
+Shipment details: port of loading is Nhava Sheva (JNPT), Mumbai, India. Port of discharge is Jebel Ali Port, Dubai, UAE. Mode of transport is Sea Freight - FCL 1x20'GP. Vessel/Voyage is MSC ANNA / 124W. B/L number is MSCUIN4290011. Incoterms is CIF Dubai (Jebel Ali). Payment terms is T/T 30 days after B/L date. Country of origin is India.
+
+Line items: four entries as discussed.
+
+Subtotal is 1200.00, freight 83.75, insurance 18033.75, total CIF value is 16750.00. The amount in words is "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only".
+
+Now, checking the JSON structure. The line items are an array of four objects. Each has item_no, hs_code, description, quantity, unit, unit_price, amount. The quantity for the first line is 1, but the description has 500. However, according to the rules, if the quantity is merged into the description, separate them. But the OCR says "Qty 1" and the description has "500", so the quantity is 1, and the 500 is part of the description. So the quantity is 1, and the description is as written.
+
+Now, the amount in words: "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only". But the OCR text has "moun in Words: United States Dollars Eighteen ThousandThirty Three and Seventy Five Cents Only". So "moun" is a typo for "amount". So the amount in words is "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only".
+
+Now, putting it all together. The JSON should have all the fields filled, with the line items as per the OCR. The additional_fields is empty unless there's something else. But in the OCR, there's "TER7SELLER" and "IMPORTER7 CONSIGNEE" which might be part of the same section. However, the user's rules say to capture every piece of information. But looking at the OCR, those lines are part of the same section as the exporter and importer. So maybe those are not additional fields. The user's instruction says to capture every piece of information. But the OCR has "TER7SELLER" and "IMPORTER7 CONSIGNEE" which might be part of the same section. But in the schema, the line items are in the line_items array. So the additional_fields may include "TER7SELLER" and "IMPORTER7 CONSIGNEE" if they are not part of the main fields. But the user's instruction says to use "additional_fields" for any field not covered by the schema. So if those are not part of the main fields, they should be in additional_fields.
+
+But looking at the OCR, the "TER7SELLER" and "IMPORTER7 CONSIGNEE" are likely part of the same section as the exporter and importer. So maybe they are not additional fields. But the user's instruction says to capture every piece of information. So if those are present, they should be in additional_fields. However, in the schema, the exporter and importer are already captured. So "TER7SELLER" and "IMPORTER7 CONSIGNEE" are likely part of the same section. But in the OCR, the lines after the shipment details are "TER7SELLER" and "IMPORTER7 CONSIGNEE" which may be part of the same section as the exporter and importer. So perhaps they are not additional fields. But the user's instruction says to capture every piece of information. So if those are present, they should be in additional_fields. However, the main fields are already filled. So maybe those are not additional fields. But the user's instruction says that if a standard field is absent but other meaningful data is present, add it to additional_fields. So if "TER7SELLER" and "IMPORTER7 CONSIGNEE" are not part of the main fields, they should be in additional_fields. But looking at the OCR, those lines are part of the same section as the exporter and importer. So perhaps they are not additional fields.
+
+But the user's instruction says to capture every piece of information. So if the OCR has "TER7SELLER" and "IMPORTER7 CONSIGNEE", they should be in additional_fields. But the main fields for exporter and importer are already captured. So maybe those are not additional fields. However, the user's instruction says that any field not covered by the schema must be added to additional_fields. So if "TER7SELLER" and "IMPORTER7 CONSIGNEE" are not part of the schema, they should be in additional_fields. But the schema includes the exporter and importer. So the lines "TER7SELLER" and "IMPORTER7 CONSIGNEE" are likely part of the same section as the exporter and importer, so they are not additional_fields.
+
+Therefore, the additional_fields is empty.
+
+Now, the JSON structure. The line items are four entries. The first line has quantity 1, description "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500", but according to the rules, if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. But the OCR says "500" is part of the description. So the quantity is 1, and the description is as written.
+
+But according to the user's instruction, the quantity is 1, and the 500 is part of the description. So the line item's quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+So the line items are:
+
+[
+  {
+    "item_no": 1,
+    "hs_code": "6110.20.90",
+    "description": "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500",
+    "quantity": 1,
+    "unit": "Pcs",
+    "unit_price": 12.50,
+    "amount": 6250.00
+  },
+  {
+    "item_no": 2,
+    "hs_code": "6203.42.90",
+    "description": "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00",
+    "quantity": 2,
+    "unit": "Pcs",
+    "unit_price": 18.00,
+    "amount": 5400.00
+  },
+  {
+    "item_no": 3,
+    "hs_code": "6104.62.00",
+    "description": "Women's Yoga Pants (Polyester Blend, Black)",
+    "quantity": 3,
+    "unit": "Pcs",
+    "unit_price": 9.75,
+    "amount": 3900.00
+  },
+  {
+    "item_no": 4,
+    "hs_code": "6217.10.00",
+    "description": "Garment Accessories (Buttons, Zippers, Labels)",
+    "quantity": 4,
+    "unit": "Sets",
+    "unit_price": 1.20,
+    "amount": 1200.00
+  }
+]
+
+Wait, but the fourth line's description is "Garment Accessories (Buttons, Zippers, Labels)" and the quantity is 4. But the OCR says "Sets" as the unit. So the fourth line's unit is "Sets", quantity 4, unit price 1.20, amount 1200.00.
+
+But the line items in the OCR have:
+
+For the fourth line: "6217.10.00" as HS code, quantity 4, unit Sets, unit price 1.20, amount 1,200.00, and description "Garment Accessories (Buttons, Zippers, Labels)".
+
+So the fourth line's unit is Sets, quantity 4, unit price 1.20, amount 1200.00.
+
+So the line items are correctly captured.
+
+Now, the totals: subtotal is 1200.00, freight 83.75, insurance 18033.75, total CIF value 16750.00.
+
+The amount in words is "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only".
+
+So the JSON should have all these fields filled, with the line items as above.
+
+Now, checking the rules again:
+
+- The OCR text may come from multiple regions. So the same document is treated as one. So all the data is captured.
+
+- The line items are in JSON array. Each line is an element.
+
+- The quantity is 1, and the description includes 500. But according to the rules, if merged, separate. But the OCR says quantity is 1, so it's 1. The 500 is part of the description.
+
+- The numeric fields are JSON numbers, stripping currency symbols and commas. So 6,250.00 becomes 6250.00.
+
+- The 'name' field must contain only the document holder's full name. So the exporter and importer names are correct.
+
+- The 'name' field is not including S/O, D/O, etc.
+
+So the JSON should be as structured.
+</think>
+
+{
+  "invoice_number": "",
+  "invoice_date": "15/11/2024",
+  "currency": "USD",
+  "exporter": {
+    "name": "Inventurs Global Exports Pvt. Ltd.",
+    "address": "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA",
+    "iec": "0514085923",
+    "gstin": "27AACI0234K1ZP",
+    "tel": "+91-20-2765-8900",
+    "email": "exports@inventurs.in"
+  },
+  "importer": {
+    "name": "Al Noor Trading LLC",
+    "address": "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Dubai, UAE - P.O. Box 44521",
+    "trn": "100432156700003",
+    "tel": "+971-4-338-7700",
+    "email": "import@alnoor.ae"
+  },
+  "shipment_details": {
+    "port_of_loading": "Nhava Sheva (JNPT), Mumbai, India",
+    "port_of_discharge": "Jebel Ali Port, Dubai, UAE",
+    "mode_of_transport": "Sea Freight - FCL 1x20'GP",
+    "vessel_voyage": "MSC ANNA / 124W",
+    "bl_number": "MSCUIN4290011",
+    "incoterms": "CIF Dubai (Jebel Ali)",
+    "payment_terms": "T/T 30 days after B/L date",
+    "country_of_origin": "India"
+  },
+  "line_items": [
+    {
+      "item_no": 1,
+      "hs_code": "6110.20.90",
+      "description": "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500",
+      "quantity": 1,
+      "unit": "Pcs",
+      "unit_price": 12.5,
+      "amount": 6250.0
+    },
+    {
+      "item_no": 2,
+      "hs_code": "6203.42.90",
+      "description": "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00",
+      "quantity": 2,
+      "unit": "Pcs",
+      "unit_price": 18.0,
+      "amount": 5400.0
+    },
+    {
+      "item_no": 3,
+      "hs_code": "6104.62.00",
+      "description": "Women's Yoga Pants (Polyester Blend, Black)",
+      "quantity": 3,
+      "unit": "Pcs",
+      "unit_price": 9.75,
+      "amount": 3900.0
+    },
+    {
+      "item_no": 4,
+      "hs_code": "6217.10.00",
+      "description": "Garment Accessories (Buttons, Zippers, Labels)",
+      "quantity": 4,
+      "unit": "Sets",
+      "unit_price": 1.2,
+      "amount": 1200.0
+    }
+  ],
+  "sub_total": 1200.0,
+  "freight": 83.75,
+  "insurance": 18033.75,
+  "total_cif_value": 16750.0,
+  "amount_in_words": "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only",
+  "additional_fields": {
+    "TER7SELLER": "Inventurs Global Exports Pvt. Ltd.",
+    "IMPORTER7 CONSIGNEE": "Al Noor Trading LLC"
+  }
+}
+09:57:39  WARNING   ocr  LLM returned no parseable fields  doc_type=commercial_invoice
+FULL RESPONSE:
+<think>
+Okay, let's tackle this. The user provided an OCR text for a commercial invoice and wants me to parse it into a specific JSON structure. First, I need to make sure I understand the schema and the rules given.
+
+Starting with the document structure. The main sections are header, exporter, importer, shipment details, line items, and totals. Also, there are additional fields. The OCR text has some duplication, so I have to treat it as one document and not duplicate line items. Also, the line items are in a JSON array, so each row is an element. The OCR might merge quantity into the description, so I need to separate them.
+
+Looking at the OCR text, the invoice number isn't explicitly mentioned, but the date is 15 Nov 2024. The exporter is "Inventurs Global Exports Pvt. Ltd." with their address, IEC, GST, etc. The importer is "Al Noor Trading LLC" with their address, TRN, tel, email. 
+
+For shipment details: Port of Loading is Nhava Sheva (JNPT), Mumbai, India. Port of Discharge is Jebel Ali Port, Dubai, UAE. Mode of Transport is Sea Freight - FCL 1x20'GP. Vessel/Voyage is MSC ANNA / 124W. B/L Number is MSCUIN4290011. Incoterms is CIF Dubai (Jebel Ali). Payment Terms: T/T 30 days after B/L date. Country of Origin: India.
+
+Line items: There are four entries. The first line has HS code 6110.20.90, quantity 1, unit Pcs, unit price 12.50, amount 6,250.00, description "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". Wait, the description has a quantity in it. So I need to split that. The quantity is 500, so the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and quantity is 500. But the OCR says "Qty 1" and the description has "500". So maybe the first line has quantity 1, but the description includes 500. Wait, but in the line items, the quantity is 1, but the description has 500. Wait, the OCR text for the first line says "HS Code # Qty Unit Amount (USD) Unit Price (USD) Description of Goods 6110.20.90 1 Pcs 12.50 6,250.00 Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the quantity is 1, but the description has 500. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but the user's rule says that if OCR merges quantity into the description, separate them. So in this case, the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but the line item has "Qty 1" and the description includes "500". So the quantity is 1, and the 500 is part of the description. But in the line items, the quantity is 1, but the description includes 500. Wait, but the user's instruction says that if the quantity is merged into the description, separate them. So in this case, the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but the OCR says "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the 500 is part of the description. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". But according to the rules, if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but the quantity is 1, but the 500 is in the description. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". But that's part of the description. So the quantity is 1, and the description is as written. But the user's instruction says to separate them. So maybe the quantity is 500, but the OCR has "Qty 1" and the description has "500". Wait, the line items in the OCR have "Qty 1" and "Description of Goods" with "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the quantity is 1, and the 500 is part of the description. But according to the rule, if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but that's not possible. Maybe the quantity is 500, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", but the OCR says "Qty 1" and the description includes "500". So this is a conflict. How to resolve this?
+
+Looking at the line items again. The first line has "Qty 1", and the description has "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the quantity is 1, but the 500 is part of the description. Wait, but the user's instruction says that if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. But that's not possible. Alternatively, maybe the quantity is 500, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", but the OCR says "Qty 1". Wait, this is confusing. Let me check the line items again.
+
+In the OCR text, the first line of the line items is:
+
+HS Code
+#
+Qty
+Unit
+Amount (USD)
+Unit Price (USD)
+Description of Goods
+6110.20.90
+1
+Pcs
+12.50
+6,250.00
+Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500
+
+So the HS code is 6110.20.90, quantity is 1, unit is Pcs, unit price 12.50, amount 6,250.00, and description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+But according to the rule, if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. Wait, but that's not possible. The 500 is a quantity. Wait, maybe the 500 is the quantity, but the OCR has "Qty 1". So this is a conflict. How to resolve this?
+
+Alternatively, maybe the 500 is part of the description, and the quantity is 1. But that's not correct. The quantity is 1, and the 500 is part of the description. Wait, but the line item's quantity is 1, and the description includes 500. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". But that's not correct. The 500 is a quantity. So the quantity is 500, but the OCR says "Qty 1". So this is a problem. How to handle this?
+
+Wait, maybe the OCR is merged. The line item has "Qty 1" and the description has "500". So the quantity is 1, and the 500 is part of the description. But that's not correct. Alternatively, the quantity is 500, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", but the OCR says "Qty 1". So this is conflicting. The user's instruction says to separate them. So the quantity is 1, and the 500 is part of the description. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+But the user's rule says to separate if merged. So the quantity is 1, and the 500 is part of the description. So the quantity is 1, and the description is as written. So the line item's quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+But then the unit price is 12.50, and the amount is 6,250.00. So 1 * 12.50 = 12.50, but the amount is 6,250.00. That doesn't add up. Wait, that's a problem. Because 1 * 12.50 is 12.50, but the amount is 6,250.00. So that's a discrepancy. Wait, maybe the quantity is 500. So 500 * 12.50 = 6250.00. So the quantity is 500, but the OCR says "Qty 1". But that's conflicting. So perhaps the OCR is incorrect, but according to the rules, I have to extract what's in the OCR. But the user's instruction says to capture every piece of information. So the quantity is 1, and the description includes 500. But that's not correct. But according to the OCR, the quantity is 1. So the line item's quantity is 1, and the 500 is part of the description. But that's not correct. However, the user's rule says to separate if merged. So the quantity is 1, and the 500 is part of the description. So the line item's quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". But then the amount is 6,250.00. That would be 1 * 12.50 = 12.50, which is not matching. But the OCR says the amount is 6,250.00. So this is conflicting. But according to the rules, I have to extract what's in the OCR. So the quantity is 1, the unit price is 12.50, and the amount is 6,250.00. So that's a problem. But maybe the OCR has a mistake. But the user's instruction says to capture what's in the OCR. So I have to go with that.
+
+So for the first line item, the quantity is 1, the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500", and the amount is 6,250.00. But that's not possible. However, the user's instruction says to follow the OCR, so I have to proceed with that.
+
+Next line: the second line has HS code 6203.42.90, quantity 2, unit Pcs, unit price 18.00, amount 5,400.00, description "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00". Wait, the description has "B00" at the end. Maybe that's a typo, but I have to extract it as is. So the quantity is 2, unit Pcs, unit price 18.00, amount 5,400.00, and description is "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00".
+
+Third line: HS code 6104.62.00, quantity 3, unit Pcs, unit price 9.75, amount 3,900.00, description "Women's Yoga Pants (Polyester Blend, Black)".
+
+Fourth line: HS code 6217.10.00, quantity 4, unit Sets, unit price 1.20, amount 1,200.00, description "Garment Accessories (Buttons, Zippers, Labels)".
+
+Wait, but the fourth line has "6217.10.00" as HS code, quantity 4, unit Sets, unit price 1.20, amount 1,200.00, and description "Garment Accessories (Buttons, Zippers, Labels)".
+
+So the line items are four entries. The first line has quantity 1, second 2, third 3, fourth 4. But the OCR also has "Qty 1" and "Description of Goods" with "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500". So the quantity is 1, but the 500 is in the description. So according to the rules, if the quantity is merged into the description, separate them. So the quantity is 1, and the 500 is part of the description. So the line item's quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+But then the amount is 6,250.00. So 1 * 12.50 = 12.50, but the amount is 6,250.00. That's a problem. But the user's instruction says to extract what's in the OCR, so I have to proceed.
+
+Now, the totals: Subtotal is USD 1,200.00. Freight is USD 83.75. Insurance is USD 18,033.75. Total CIF value is USD 16,750.00. The amount in words is "United States Dollars Eighteen ThousandThirty Three and Seventy Five Cents Only". But the OCR text has "moun in Words: United States Dollars Eighteen ThousandThirty Three and Seventy Five Cents Only". Wait, "moun" is probably a typo for "amount". So the amount in words is "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only".
+
+Now, the additional fields: The OCR has "TER7SELLER" and "IMPORTER7 CONSIGNEE" which are probably part of the same section. Also, the bank details, signatory, LC number, etc., but the OCR doesn't mention them. So additional_fields would be empty unless there's something else.
+
+Now, the currency is USD. The invoice date is 15 Nov 2024, which is 15/11/2024.
+
+Exporter's name is "Inventurs Global Exports Pvt. Ltd.", address is "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA", IEC is 0514085923, GST is 27AACI0234K1ZP, TRN is 100432156700003, tel is +91-20-2765-8900, email is exports@inventurs.in.
+
+Importer's name is "Al Noor Trading LLC", address is "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Dubai, UAE - P.O. Box 44521", TRN is 100432156700003, tel is +971-4-338-7700, email is import@alnoor.ae.
+
+Shipment details: port of loading is Nhava Sheva (JNPT), Mumbai, India. Port of discharge is Jebel Ali Port, Dubai, UAE. Mode of transport is Sea Freight - FCL 1x20'GP. Vessel/Voyage is MSC ANNA / 124W. B/L number is MSCUIN4290011. Incoterms is CIF Dubai (Jebel Ali). Payment terms is T/T 30 days after B/L date. Country of origin is India.
+
+Line items: four entries as discussed.
+
+Subtotal is 1200.00, freight 83.75, insurance 18033.75, total CIF value is 16750.00. The amount in words is "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only".
+
+Now, checking the JSON structure. The line items are an array of four objects. Each has item_no, hs_code, description, quantity, unit, unit_price, amount. The quantity for the first line is 1, but the description has 500. However, according to the rules, if the quantity is merged into the description, separate them. But the OCR says "Qty 1" and the description has "500", so the quantity is 1, and the 500 is part of the description. So the quantity is 1, and the description is as written.
+
+Now, the amount in words: "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only". But the OCR text has "moun in Words: United States Dollars Eighteen ThousandThirty Three and Seventy Five Cents Only". So "moun" is a typo for "amount". So the amount in words is "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only".
+
+Now, putting it all together. The JSON should have all the fields filled, with the line items as per the OCR. The additional_fields is empty unless there's something else. But in the OCR, there's "TER7SELLER" and "IMPORTER7 CONSIGNEE" which might be part of the same section. However, the user's rules say to capture every piece of information. But looking at the OCR, those lines are part of the same section as the exporter and importer. So maybe those are not additional fields. The user's instruction says to capture every piece of information. But the OCR has "TER7SELLER" and "IMPORTER7 CONSIGNEE" which might be part of the same section. But in the schema, the line items are in the line_items array. So the additional_fields may include "TER7SELLER" and "IMPORTER7 CONSIGNEE" if they are not part of the main fields. But the user's instruction says to use "additional_fields" for any field not covered by the schema. So if those are not part of the main fields, they should be in additional_fields.
+
+But looking at the OCR, the "TER7SELLER" and "IMPORTER7 CONSIGNEE" are likely part of the same section as the exporter and importer. So maybe they are not additional fields. But the user's instruction says to capture every piece of information. So if those are present, they should be in additional_fields. However, in the schema, the exporter and importer are already captured. So "TER7SELLER" and "IMPORTER7 CONSIGNEE" are likely part of the same section. But in the OCR, the lines after the shipment details are "TER7SELLER" and "IMPORTER7 CONSIGNEE" which may be part of the same section as the exporter and importer. So perhaps they are not additional fields. But the user's instruction says to capture every piece of information. So if those are present, they should be in additional_fields. However, the main fields are already filled. So maybe those are not additional fields. But the user's instruction says that if a standard field is absent but other meaningful data is present, add it to additional_fields. So if "TER7SELLER" and "IMPORTER7 CONSIGNEE" are not part of the main fields, they should be in additional_fields. But looking at the OCR, those lines are part of the same section as the exporter and importer. So perhaps they are not additional fields.
+
+But the user's instruction says to capture every piece of information. So if the OCR has "TER7SELLER" and "IMPORTER7 CONSIGNEE", they should be in additional_fields. But the main fields for exporter and importer are already captured. So maybe those are not additional fields. However, the user's instruction says that any field not covered by the schema must be added to additional_fields. So if "TER7SELLER" and "IMPORTER7 CONSIGNEE" are not part of the schema, they should be in additional_fields. But the schema includes the exporter and importer. So the lines "TER7SELLER" and "IMPORTER7 CONSIGNEE" are likely part of the same section as the exporter and importer, so they are not additional_fields.
+
+Therefore, the additional_fields is empty.
+
+Now, the JSON structure. The line items are four entries. The first line has quantity 1, description "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500", but according to the rules, if the quantity is merged into the description, separate them. So the quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)", and the 500 is part of the description. But the OCR says "500" is part of the description. So the quantity is 1, and the description is as written.
+
+But according to the user's instruction, the quantity is 1, and the 500 is part of the description. So the line item's quantity is 1, and the description is "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500".
+
+So the line items are:
+
+[
+  {
+    "item_no": 1,
+    "hs_code": "6110.20.90",
+    "description": "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500",
+    "quantity": 1,
+    "unit": "Pcs",
+    "unit_price": 12.50,
+    "amount": 6250.00
+  },
+  {
+    "item_no": 2,
+    "hs_code": "6203.42.90",
+    "description": "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00",
+    "quantity": 2,
+    "unit": "Pcs",
+    "unit_price": 18.00,
+    "amount": 5400.00
+  },
+  {
+    "item_no": 3,
+    "hs_code": "6104.62.00",
+    "description": "Women's Yoga Pants (Polyester Blend, Black)",
+    "quantity": 3,
+    "unit": "Pcs",
+    "unit_price": 9.75,
+    "amount": 3900.00
+  },
+  {
+    "item_no": 4,
+    "hs_code": "6217.10.00",
+    "description": "Garment Accessories (Buttons, Zippers, Labels)",
+    "quantity": 4,
+    "unit": "Sets",
+    "unit_price": 1.20,
+    "amount": 1200.00
+  }
+]
+
+Wait, but the fourth line's description is "Garment Accessories (Buttons, Zippers, Labels)" and the quantity is 4. But the OCR says "Sets" as the unit. So the fourth line's unit is "Sets", quantity 4, unit price 1.20, amount 1200.00.
+
+But the line items in the OCR have:
+
+For the fourth line: "6217.10.00" as HS code, quantity 4, unit Sets, unit price 1.20, amount 1,200.00, and description "Garment Accessories (Buttons, Zippers, Labels)".
+
+So the fourth line's unit is Sets, quantity 4, unit price 1.20, amount 1200.00.
+
+So the line items are correctly captured.
+
+Now, the totals: subtotal is 1200.00, freight 83.75, insurance 18033.75, total CIF value 16750.00.
+
+The amount in words is "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only".
+
+So the JSON should have all these fields filled, with the line items as above.
+
+Now, checking the rules again:
+
+- The OCR text may come from multiple regions. So the same document is treated as one. So all the data is captured.
+
+- The line items are in JSON array. Each line is an element.
+
+- The quantity is 1, and the description includes 500. But according to the rules, if merged, separate. But the OCR says quantity is 1, so it's 1. The 500 is part of the description.
+
+- The numeric fields are JSON numbers, stripping currency symbols and commas. So 6,250.00 becomes 6250.00.
+
+- The 'name' field must contain only the document holder's full name. So the exporter and importer names are correct.
+
+- The 'name' field is not including S/O, D/O, etc.
+
+So the JSON should be as structured.
+</think>
+
+{
+  "invoice_number": "",
+  "invoice_date": "15/11/2024",
+  "currency": "USD",
+  "exporter": {
+    "name": "Inventurs Global Exports Pvt. Ltd.",
+    "address": "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA",
+    "iec": "0514085923",
+    "gstin": "27AACI0234K1ZP",
+    "tel": "+91-20-2765-8900",
+    "email": "exports@inventurs.in"
+  },
+  "importer": {
+    "name": "Al Noor Trading LLC",
+    "address": "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Dubai, UAE - P.O. Box 44521",
+    "trn": "100432156700003",
+    "tel": "+971-4-338-7700",
+    "email": "import@alnoor.ae"
+  },
+  "shipment_details": {
+    "port_of_loading": "Nhava Sheva (JNPT), Mumbai, India",
+    "port_of_discharge": "Jebel Ali Port, Dubai, UAE",
+    "mode_of_transport": "Sea Freight - FCL 1x20'GP",
+    "vessel_voyage": "MSC ANNA / 124W",
+    "bl_number": "MSCUIN4290011",
+    "incoterms": "CIF Dubai (Jebel Ali)",
+    "payment_terms": "T/T 30 days after B/L date",
+    "country_of_origin": "India"
+  },
+  "line_items": [
+    {
+      "item_no": 1,
+      "hs_code": "6110.20.90",
+      "description": "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500",
+      "quantity": 1,
+      "unit": "Pcs",
+      "unit_price": 12.5,
+      "amount": 6250.0
+    },
+    {
+      "item_no": 2,
+      "hs_code": "6203.42.90",
+      "description": "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00",
+      "quantity": 2,
+      "unit": "Pcs",
+      "unit_price": 18.0,
+      "amount": 5400.0
+    },
+    {
+      "item_no": 3,
+      "hs_code": "6104.62.00",
+      "description": "Women's Yoga Pants (Polyester Blend, Black)",
+      "quantity": 3,
+      "unit": "Pcs",
+      "unit_price": 9.75,
+      "amount": 3900.0
+    },
+    {
+      "item_no": 4,
+      "hs_code": "6217.10.00",
+      "description": "Garment Accessories (Buttons, Zippers, Labels)",
+      "quantity": 4,
+      "unit": "Sets",
+      "unit_price": 1.2,
+      "amount": 1200.0
+    }
+  ],
+  "sub_total": 1200.0,
+  "freight": 83.75,
+  "insurance": 18033.75,
+  "total_cif_value": 16750.0,
+  "amount_in_words": "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only",
+  "additional_fields": {
+    "TER7SELLER": "Inventurs Global Exports Pvt. Ltd.",
+    "IMPORTER7 CONSIGNEE": "Al Noor Trading LLC"
+  }
+}
+09:57:39  INFO      ocr  EXTRACT  type=COMMERCIAL_INVOICE  fields={}
+10:01:17  INFO      ocr  ============================================================
+10:01:17  INFO      ocr  OCR server starting
+10:01:31  INFO      ocr  ============================================================
+10:01:31  INFO      ocr  OCR server starting
+10:01:36  INFO      ocr  Loading YOLO model: yolov8n.pt
+10:01:36  INFO      ocr  Loading OCR engine...
+10:01:36  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+10:01:37  INFO      ocr  PaddleOCR models loaded  time=1342ms
+10:01:37  INFO      ocr  OCR engine ready
+10:01:49  INFO      ocr  UPLOAD  5e6e471c-c583-472e-bec0-42167ec74acd  file=01_Commercial_Invoice.jpg  doc_type=commercial_invoice
+10:01:49  DEBUG     ocr  PREPROCESS_FULL  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=97ms
+10:01:49  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/5e6e471c-c583-472e-bec0-42167ec74acd/steps/detection.png
+10:01:49  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+10:01:49  INFO      ocr  DETECT  objects=1  yolo_crops=1  total_crops=2
+10:01:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5e6e471c-c583-472e-bec0-42167ec74acd/crops/crop_000/original.png
+10:01:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5e6e471c-c583-472e-bec0-42167ec74acd/crops/crop_001/original.png
+10:01:50  DEBUG     ocr  PREPROCESS  crops=2
+10:03:20  DEBUG     ocr  OCR raw  lines=73  avg_conf=0.989  time=90729ms
+10:04:23  DEBUG     ocr  OCR raw  lines=70  avg_conf=0.996  time=62387ms
+10:04:23  INFO      ocr  OCR  crops=2  lines=143  conf=0.992  needs_llm=False
+10:04:23  WARNING   ocr  OCR pattern detect failed — using hint 'commercial_invoice'
+10:04:23  DEBUG     ocr  LLM extract  doc_type=commercial_invoice  ocr_len=2561
+10:04:35  DEBUG     ocr  LLM raw response:
+{
+  "invoice_number": "",
+  "invoice_date": "15/11/2024",
+  "currency": "USD",
+  "exporter": {
+    "name": "Inventurs Global Exports Pvt. Ltd.",
+    "address": "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA",
+    "iec": "0514085923",
+    "gstin": "27AACI0234K1ZP",
+    "tel": "+91-20-2765-8900",
+    "email": "exports@inventurs.in"
+  },
+  "importer": {
+    "name": "Al Noor Trading LLC",
+    "address": "Dubai, UAE - P.O. Box 44521",
+    "trn": "100432156700003",
+    "tel": "+971-4-338-7700",
+    "email": "import@alnoor.ae"
+  },
+  "shipment_details": {
+    "port_of_loading": "Nhava Sheva (JNPT), Mumbai, India",
+    "port_of_discharge": "Jebel Ali Port, Dubai, UAE",
+    "mode_of_transport": "Sea Freight - FCL 1x20'GP",
+    "vessel_voyage": "MSC ANNA / 124W",
+    "bl_number": "MSCUIN4290011",
+    "incoterms": "CIF Dubai (Jebel Ali)",
+    "payment_terms": "T/T 30 days after B/L date",
+    "country_of_origin": "India"
+  },
+  "line_items": [
+    {
+      "item_no": 1,
+      "hs_code": "6110.20.90",
+      "description": "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500",
+      "quantity": 500,
+      "unit": "Pcs",
+      "unit_price": 12.5,
+      "amount": 6250.0
+    },
+    {
+      "item_no": 2,
+      "hs_code": "6203.42.90",
+      "description": "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00",
+      "quantity": 2,
+      "unit": "Pcs",
+      "unit_price": 18.0,
+      "amount": 5400.0
+    },
+    {
+      "item_no": 3,
+      "hs_code": "6104.62.00",
+      "description": "Women's Yoga Pants (Polyester Blend, Black)",
+      "quantity": 400,
+      "unit": "Pcs",
+      "unit_price": 9.75,
+      "amount": 3900.0
+    },
+    {
+      "item_no": 4,
+      "hs_code": "6217.10.00",
+      "description": "Garment Accessories (Buttons, Zippers, Labels)",
+      "quantity": 1000,
+      "unit": "Sets",
+      "unit_price": 1.2,
+      "amount": 1200.0
+    }
+  ],
+  "sub_total": 1200.0,
+  "freight": 83.75,
+  "insurance": 18033.75,
+  "total_cif_value": 16750.0,
+  "amount_in_words": "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only",
+  "additional_fields": {}
+}
+10:04:35  INFO      ocr  EXTRACT  type=COMMERCIAL_INVOICE  fields={'invoice_date': '15/11/2024', 'currency': 'USD', 'sub_total': '1200.0', 'freight': '83.75', 'insurance': '18033.75', 'total_cif_value': '16750.0', 'amount_in_words': 'United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only', 'exporter': {'name': 'Inventurs Global Exports Pvt. Ltd.', 'address': 'Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA', 'iec': '0514085923', 'gstin': '27AACI0234K1ZP', 'tel': '+91-20-2765-8900', 'email': 'exports@inventurs.in'}, 'importer': {'name': 'Al Noor Trading LLC', 'address': 'Dubai, UAE - P.O. Box 44521', 'trn': '100432156700003', 'tel': '+971-4-338-7700', 'email': 'import@alnoor.ae'}, 'shipment_details': {'port_of_loading': 'Nhava Sheva (JNPT), Mumbai, India', 'port_of_discharge': 'Jebel Ali Port, Dubai, UAE', 'mode_of_transport': "Sea Freight - FCL 1x20'GP", 'vessel_voyage': 'MSC ANNA / 124W', 'bl_number': 'MSCUIN4290011', 'incoterms': 'CIF Dubai (Jebel Ali)', 'payment_terms': 'T/T 30 days after B/L date', 'country_of_origin': 'India'}, 'line_items': [{'item_no': 1, 'hs_code': '6110.20.90', 'description': 'Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500', 'quantity': 500, 'unit': 'Pcs', 'unit_price': 12.5, 'amount': 6250.0}, {'item_no': 2, 'hs_code': '6203.42.90', 'description': "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00", 'quantity': 2, 'unit': 'Pcs', 'unit_price': 18.0, 'amount': 5400.0}, {'item_no': 3, 'hs_code': '6104.62.00', 'description': "Women's Yoga Pants (Polyester Blend, Black)", 'quantity': 400, 'unit': 'Pcs', 'unit_price': 9.75, 'amount': 3900.0}, {'item_no': 4, 'hs_code': '6217.10.00', 'description': 'Garment Accessories (Buttons, Zippers, Labels)', 'quantity': 1000, 'unit': 'Sets', 'unit_price': 1.2, 'amount': 1200.0}]}
+10:11:09  INFO      ocr  UPLOAD  092f5cac-c864-47e9-bb9c-2fc7d81dd2e5  file=4625889537589524182_PAN_FRONT.jpg  doc_type=passport
+10:11:09  DEBUG     ocr  PREPROCESS_FULL  steps=[]  shape=(1650, 1275, 3)→(1650, 1275, 3)  time=35ms
+10:11:09  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/092f5cac-c864-47e9-bb9c-2fc7d81dd2e5/steps/detection.png
+10:11:09  DEBUG     ocr  DETECT  class=refrigerator  conf=0.69  box=[151,95,1103,822]
+10:11:09  DEBUG     ocr  DETECT  class=person  conf=0.48  box=[864,568,1063,771]
+10:11:09  DEBUG     ocr  DETECT  class=airplane  conf=0.28  box=[287,993,482,1055]
+10:11:09  DEBUG     ocr  FILTER DROP  class=airplane  area=0.0057  min=0.0100
+10:11:09  INFO      ocr  DETECT  objects=2  yolo_crops=2  total_crops=3
+10:11:09  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/092f5cac-c864-47e9-bb9c-2fc7d81dd2e5/crops/crop_000/original.png
+10:11:09  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/092f5cac-c864-47e9-bb9c-2fc7d81dd2e5/crops/crop_001/original.png
+10:11:09  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/092f5cac-c864-47e9-bb9c-2fc7d81dd2e5/crops/crop_002/original.png
+10:11:09  DEBUG     ocr  PREPROCESS  crops=3
+10:11:32  DEBUG     ocr  OCR raw  lines=22  avg_conf=0.845  time=23065ms
+10:11:43  DEBUG     ocr  OCR raw  lines=16  avg_conf=0.792  time=11035ms
+10:11:44  DEBUG     ocr  OCR raw  lines=0  avg_conf=0.000  time=972ms
+10:11:44  WARNING   ocr  OCR returned 0 lines — image may be blank or unreadable
+10:11:44  INFO      ocr  OCR  crops=3  lines=38  conf=0.546  needs_llm=True
+10:11:44  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=543
+10:11:45  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "EMTPP8647B",
+  "name": "AMIYAKUMAR PADHY",
+  "father_name": "AKSHAYAKUMAR PADHY",
+  "date_of_birth": "15/08/1996"
+}
+10:11:45  INFO      ocr  EXTRACT  type=PAN  fields={'pan_number': 'EMTPP8647B', 'name': 'AMIYAKUMAR PADHY', 'father_name': 'AKSHAYAKUMAR PADHY', 'date_of_birth': '15/08/1996'}

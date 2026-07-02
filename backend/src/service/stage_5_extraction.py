@@ -1,7 +1,7 @@
 import asyncio
 import json
 import re
-from adapters.llm_adapters import adapter
+from src.adapters.llm_adapters.llm import adapter
 from src.utils import load_prompt
 from src import logger
 

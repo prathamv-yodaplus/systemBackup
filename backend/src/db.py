@@ -29,10 +29,16 @@ def init_db():
                 extracted_fields TEXT,
                 confidence REAL,
                 needs_llm INTEGER,
+                vision_llm_response TEXT,
                 created_at TEXT NOT NULL,
                 FOREIGN KEY (request_id) REFERENCES requests(id)
             )
         """)
+        # Migration for pre-existing ocr.db files created before this column existed
+        try:
+            conn.execute("ALTER TABLE ocr_results ADD COLUMN vision_llm_response TEXT")
+        except sqlite3.OperationalError:
+            pass  # column already exists
         conn.commit()
 
 
@@ -68,12 +74,13 @@ def insert_ocr_result(
     extracted_fields: dict,
     confidence: float,
     needs_llm: bool,
+    vision_llm_response: str = None,
 ):
     with get_conn() as conn:
         conn.execute(
             """INSERT INTO ocr_results
-               (request_id, doc_type, raw_text, extracted_fields, confidence, needs_llm, created_at)
-               VALUES (?, ?, ?, ?, ?, ?, ?)""",
+               (request_id, doc_type, raw_text, extracted_fields, confidence, needs_llm, vision_llm_response, created_at)
+               VALUES (?, ?, ?, ?, ?, ?, ?, ?)""",
             (
                 request_id,
                 doc_type,
@@ -81,6 +88,7 @@ def insert_ocr_result(
                 json.dumps(extracted_fields),
                 confidence,
                 int(needs_llm),
+                vision_llm_response,
                 datetime.utcnow().isoformat(),
             ),
         )

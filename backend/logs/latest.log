@@ -4049,3 +4049,29 @@ So the JSON should be as structured.
 12:03:59  INFO      ocr  OCR server starting
 12:48:50  INFO      ocr  ============================================================
 12:48:50  INFO      ocr  OCR server starting
+16:00:08  INFO      ocr  ============================================================
+16:00:08  INFO      ocr  OCR server starting
+16:02:38  INFO      ocr  ============================================================
+16:02:38  INFO      ocr  OCR server starting
+16:02:59  INFO      ocr  ============================================================
+16:02:59  INFO      ocr  OCR server starting
+16:03:30  INFO      ocr  ============================================================
+16:03:30  INFO      ocr  OCR server starting
+16:03:40  INFO      ocr  Loading YOLO model: yolov8n.pt
+16:09:40  INFO      ocr  ============================================================
+16:09:40  INFO      ocr  OCR server starting
+16:09:48  INFO      ocr  Loading YOLO model: yolov8n.pt
+16:09:48  INFO      ocr  Loading OCR engine...
+16:09:48  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+16:09:51  INFO      ocr  PaddleOCR models loaded  time=3645ms
+16:09:51  INFO      ocr  OCR engine ready
+16:27:42  INFO      ocr  ============================================================
+16:27:42  INFO      ocr  OCR server starting
+16:27:51  INFO      ocr  Loading YOLO model: yolov8n.pt
+16:31:07  INFO      ocr  ============================================================
+16:31:07  INFO      ocr  OCR server starting
+18:03:36  INFO      ocr  ============================================================
+18:03:36  INFO      ocr  OCR server starting
+18:03:42  INFO      ocr  Loading YOLO model: yolov8n.pt
+18:03:49  INFO      ocr  ============================================================
+18:03:49  INFO      ocr  OCR server starting

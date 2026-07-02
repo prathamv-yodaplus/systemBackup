@@ -3854,3 +3854,198 @@ So the JSON should be as structured.
   "date_of_birth": "15/08/1996"
 }
 10:11:45  INFO      ocr  EXTRACT  type=PAN  fields={'pan_number': 'EMTPP8647B', 'name': 'AMIYAKUMAR PADHY', 'father_name': 'AKSHAYAKUMAR PADHY', 'date_of_birth': '15/08/1996'}
+10:15:23  INFO      ocr  VALIDATE  092f5cac-c864-47e9-bb9c-2fc7d81dd2e5  accuracy=0.39
+10:15:48  INFO      ocr  UPLOAD  07850514-f56a-4492-8f1e-33936639393b  file=4619089022817016007_PAN_FRONT.jpg  doc_type=passport
+10:15:48  DEBUG     ocr  PREPROCESS_FULL  steps=[]  shape=(1745, 1265, 3)→(1745, 1265, 3)  time=28ms
+10:15:49  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/07850514-f56a-4492-8f1e-33936639393b/steps/detection.png
+10:15:49  DEBUG     ocr  DETECT  class=person  conf=0.39  box=[691,567,851,714]
+10:15:49  INFO      ocr  DETECT  objects=1  yolo_crops=1  total_crops=2
+10:15:49  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/07850514-f56a-4492-8f1e-33936639393b/crops/crop_000/original.png
+10:15:49  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/07850514-f56a-4492-8f1e-33936639393b/crops/crop_001/original.png
+10:15:49  DEBUG     ocr  PREPROCESS  crops=2
+10:16:16  DEBUG     ocr  OCR raw  lines=39  avg_conf=0.890  time=26880ms
+10:16:17  DEBUG     ocr  OCR raw  lines=1  avg_conf=0.993  time=1034ms
+10:16:17  INFO      ocr  OCR  crops=2  lines=40  conf=0.941  needs_llm=False
+10:16:17  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=491
+10:16:18  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "CFDPR8400K",
+  "name": "RISHI KUMAR",
+  "father_name": "KAILASH NISHAD",
+  "date_of_birth": "26/02/1993"
+}
+10:16:18  INFO      ocr  EXTRACT  type=PAN  fields={'pan_number': 'CFDPR8400K', 'name': 'RISHI KUMAR', 'father_name': 'KAILASH NISHAD', 'date_of_birth': '26/02/1993'}
+10:24:21  INFO      ocr  UPLOAD  50b34ffc-1c49-4f5b-81df-f6449a2944b2  file=4619089022817016007_PAN_FRONT.jpg  doc_type=passport
+10:24:21  DEBUG     ocr  PREPROCESS_FULL  steps=[]  shape=(1745, 1265, 3)→(1745, 1265, 3)  time=29ms
+10:24:21  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/50b34ffc-1c49-4f5b-81df-f6449a2944b2/steps/detection.png
+10:24:21  DEBUG     ocr  DETECT  class=person  conf=0.39  box=[691,567,851,714]
+10:24:21  INFO      ocr  DETECT  objects=1  yolo_crops=1  total_crops=2
+10:24:21  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/50b34ffc-1c49-4f5b-81df-f6449a2944b2/crops/crop_000/original.png
+10:24:21  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/50b34ffc-1c49-4f5b-81df-f6449a2944b2/crops/crop_001/original.png
+10:24:21  DEBUG     ocr  PREPROCESS  crops=2
+10:24:48  DEBUG     ocr  OCR raw  lines=39  avg_conf=0.890  time=27083ms
+10:24:49  DEBUG     ocr  OCR raw  lines=1  avg_conf=0.993  time=1043ms
+10:24:49  INFO      ocr  OCR  crops=2  lines=40  conf=0.941  needs_llm=False
+10:24:49  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=491
+10:24:50  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "CFDPR8400K",
+  "name": "RISHI KUMAR",
+  "father_name": "KAILASH NISHAD",
+  "date_of_birth": "26/02/1993"
+}
+10:24:50  INFO      ocr  EXTRACT  type=PAN  fields={'pan_number': 'CFDPR8400K', 'name': 'RISHI KUMAR', 'father_name': 'KAILASH NISHAD', 'date_of_birth': '26/02/1993'}
+10:25:36  INFO      ocr  UPLOAD  49369c4f-bc32-4440-abf1-9a4885f3bc3e  file=01_Commercial_Invoice.jpg  doc_type=commercial_invoice
+10:25:37  DEBUG     ocr  PREPROCESS_FULL  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=91ms
+10:25:37  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/49369c4f-bc32-4440-abf1-9a4885f3bc3e/steps/detection.png
+10:25:37  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+10:25:37  INFO      ocr  DETECT  objects=1  yolo_crops=1  total_crops=2
+10:25:37  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/49369c4f-bc32-4440-abf1-9a4885f3bc3e/crops/crop_000/original.png
+10:25:37  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/49369c4f-bc32-4440-abf1-9a4885f3bc3e/crops/crop_001/original.png
+10:25:37  DEBUG     ocr  PREPROCESS  crops=2
+10:27:09  DEBUG     ocr  OCR raw  lines=73  avg_conf=0.989  time=91886ms
+10:28:12  DEBUG     ocr  OCR raw  lines=70  avg_conf=0.996  time=62760ms
+10:28:12  INFO      ocr  OCR  crops=2  lines=143  conf=0.992  needs_llm=False
+10:28:12  WARNING   ocr  OCR pattern detect failed — using hint 'commercial_invoice'
+10:28:12  DEBUG     ocr  LLM extract  doc_type=commercial_invoice  ocr_len=2561
+10:28:24  DEBUG     ocr  LLM raw response:
+{
+  "invoice_number": "",
+  "invoice_date": "15/11/2024",
+  "currency": "USD",
+  "exporter": {
+    "name": "Inventurs Global Exports Pvt. Ltd.",
+    "address": "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA",
+    "iec": "0514085923",
+    "gstin": "27AACI0234K1ZP",
+    "tel": "+91-20-2765-8900",
+    "email": "exports@inventurs.in"
+  },
+  "importer": {
+    "name": "Al Noor Trading LLC",
+    "address": "Dubai, UAE - P.O. Box 44521",
+    "trn": "100432156700003",
+    "tel": "+971-4-338-7700",
+    "email": "import@alnoor.ae"
+  },
+  "shipment_details": {
+    "port_of_loading": "Nhava Sheva (JNPT), Mumbai, India",
+    "port_of_discharge": "Jebel Ali Port, Dubai, UAE",
+    "mode_of_transport": "Sea Freight - FCL 1x20'GP",
+    "vessel_voyage": "MSC ANNA / 124W",
+    "bl_number": "MSCUIN4290011",
+    "incoterms": "CIF Dubai (Jebel Ali)",
+    "payment_terms": "T/T 30 days after B/L date",
+    "country_of_origin": "India"
+  },
+  "line_items": [
+    {
+      "item_no": 1,
+      "hs_code": "6110.20.90",
+      "description": "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500",
+      "quantity": 500,
+      "unit": "Pcs",
+      "unit_price": 12.5,
+      "amount": 6250.0
+    },
+    {
+      "item_no": 2,
+      "hs_code": "6203.42.90",
+      "description": "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00",
+      "quantity": 2,
+      "unit": "Pcs",
+      "unit_price": 18.0,
+      "amount": 5400.0
+    },
+    {
+      "item_no": 3,
+      "hs_code": "6104.62.00",
+      "description": "Women's Yoga Pants (Polyester Blend, Black)",
+      "quantity": 400,
+      "unit": "Pcs",
+      "unit_price": 9.75,
+      "amount": 3900.0
+    },
+    {
+      "item_no": 4,
+      "hs_code": "6217.10.00",
+      "description": "Garment Accessories (Buttons, Zippers, Labels)",
+      "quantity": 1000,
+      "unit": "Sets",
+      "unit_price": 1.2,
+      "amount": 1200.0
+    }
+  ],
+  "sub_total": 16750.0,
+  "freight": 83.75,
+  "insurance": 18033.75,
+  "total_cif_value": 18750.0,
+  "amount_in_words": "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only",
+  "additional_fields": {
+    "total_cif_value": "USD 16,750.00"
+  }
+}
+10:28:24  INFO      ocr  EXTRACT  type=COMMERCIAL_INVOICE  fields={'invoice_date': '15/11/2024', 'currency': 'USD', 'sub_total': '16750.0', 'freight': '83.75', 'insurance': '18033.75', 'total_cif_value': '18750.0', 'amount_in_words': 'United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only', 'exporter': {'name': 'Inventurs Global Exports Pvt. Ltd.', 'address': 'Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA', 'iec': '0514085923', 'gstin': '27AACI0234K1ZP', 'tel': '+91-20-2765-8900', 'email': 'exports@inventurs.in'}, 'importer': {'name': 'Al Noor Trading LLC', 'address': 'Dubai, UAE - P.O. Box 44521', 'trn': '100432156700003', 'tel': '+971-4-338-7700', 'email': 'import@alnoor.ae'}, 'shipment_details': {'port_of_loading': 'Nhava Sheva (JNPT), Mumbai, India', 'port_of_discharge': 'Jebel Ali Port, Dubai, UAE', 'mode_of_transport': "Sea Freight - FCL 1x20'GP", 'vessel_voyage': 'MSC ANNA / 124W', 'bl_number': 'MSCUIN4290011', 'incoterms': 'CIF Dubai (Jebel Ali)', 'payment_terms': 'T/T 30 days after B/L date', 'country_of_origin': 'India'}, 'line_items': [{'item_no': 1, 'hs_code': '6110.20.90', 'description': 'Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500', 'quantity': 500, 'unit': 'Pcs', 'unit_price': 12.5, 'amount': 6250.0}, {'item_no': 2, 'hs_code': '6203.42.90', 'description': "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00", 'quantity': 2, 'unit': 'Pcs', 'unit_price': 18.0, 'amount': 5400.0}, {'item_no': 3, 'hs_code': '6104.62.00', 'description': "Women's Yoga Pants (Polyester Blend, Black)", 'quantity': 400, 'unit': 'Pcs', 'unit_price': 9.75, 'amount': 3900.0}, {'item_no': 4, 'hs_code': '6217.10.00', 'description': 'Garment Accessories (Buttons, Zippers, Labels)', 'quantity': 1000, 'unit': 'Sets', 'unit_price': 1.2, 'amount': 1200.0}], 'additional_fields': {'total_cif_value': 'USD 16,750.00'}}
+10:43:12  INFO      ocr  UPLOAD  7181820b-534f-423e-bfc3-823d72155014  file=03_Bill_of_Lading.jpg  doc_type=bill_of_lading
+10:43:12  DEBUG     ocr  PREPROCESS_FULL  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=83ms
+10:43:12  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/7181820b-534f-423e-bfc3-823d72155014/steps/detection.png
+10:43:12  INFO      ocr  DETECT  objects=0  yolo_crops=0  total_crops=1
+10:43:12  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7181820b-534f-423e-bfc3-823d72155014/crops/crop_000/original.png
+10:43:13  DEBUG     ocr  PREPROCESS  crops=1
+10:44:35  DEBUG     ocr  OCR raw  lines=59  avg_conf=0.993  time=82035ms
+10:44:35  INFO      ocr  OCR  crops=1  lines=59  conf=0.993  needs_llm=False
+10:44:35  WARNING   ocr  OCR pattern detect failed — using hint 'bill_of_lading'
+10:44:35  DEBUG     ocr  LLM extract  doc_type=bill_of_lading  ocr_len=1108
+10:44:43  DEBUG     ocr  LLM raw response:
+{
+  "bl_number": "MSCUIN4290011",
+  "date": "18/11/2024",
+  "shipper": {
+    "name": "Inventurs Global Exports Pvt. Ltd.",
+    "address": "Plot No. 45, MIDC Industrial Area, Pune, Maharashtra 411019, INDIA"
+  },
+  "consignee": {
+    "name": "Al Noor Trading LLC",
+    "address": "Warehouse No. 7, Al Quoz Industrial Area 3, Jebel Ali, Dubai, UAE - P.O. Box 44521"
+  },
+  "notify_party": {
+    "name": "Al Noor Trading LLC",
+    "address": "Warehouse No. 7, Al Quoz Industrial Area 3, Jebel Ali, Dubai, UAE - P.O. Box 44521"
+  },
+  "vessel_voyage": "MSC ANNA Voyage No: 124W",
+  "port_of_loading": "Mumbai, India",
+  "port_of_discharge": "Jebel Ali, Dubai",
+  "place_of_delivery": "Jebel Ali Port (JEBDXB), UAE",
+  "containers": [
+    {
+      "container_number": "",
+      "seal_number": "",
+      "description": "Said to Contain: Garments",
+      "num_packages": 140,
+      "gross_weight_kg": 309.0,
+      "measurement_cbm": 1.85
+    }
+  ],
+  "freight_terms": "FREIGHT PREPAID",
+  "additional_fields": {
+    "marks_and_numbers": "ALNOOR/DUBAI",
+    "number_of_packages": "140",
+    "gross_weight": "309.00 KGS",
+    "measurement": "1.85 CBM",
+    "description_of_goods": "Said to Contain: Garments",
+    "hs_codes": "6110/6203",
+    "booking_reference": "MSCI-BK-2024-9921",
+    "place_of_issue": "Mumbai, India",
+    "date_of_issue": "18/11/2024",
+    "original_bls_issued": "THREE (3)",
+    "freight_amount": "USD 1,200.00",
+    "carrier": "MSC Mediterranean Shipping",
+    "place_and_date_of_issue": "Mumbai, India, 18 November 2024",
+    "cif": "CIF Jebel Ali"
+  }
+}
+10:44:43  INFO      ocr  EXTRACT  type=BILL_OF_LADING  fields={'bl_number': 'MSCUIN4290011', 'date': '18/11/2024', 'vessel_voyage': 'MSC ANNA Voyage No: 124W', 'port_of_loading': 'Mumbai, India', 'port_of_discharge': 'Jebel Ali, Dubai', 'place_of_delivery': 'Jebel Ali Port (JEBDXB), UAE', 'freight_terms': 'FREIGHT PREPAID', 'shipper': {'name': 'Inventurs Global Exports Pvt. Ltd.', 'address': 'Plot No. 45, MIDC Industrial Area, Pune, Maharashtra 411019, INDIA'}, 'consignee': {'name': 'Al Noor Trading LLC', 'address': 'Warehouse No. 7, Al Quoz Industrial Area 3, Jebel Ali, Dubai, UAE - P.O. Box 44521'}, 'notify_party': {'name': 'Al Noor Trading LLC', 'address': 'Warehouse No. 7, Al Quoz Industrial Area 3, Jebel Ali, Dubai, UAE - P.O. Box 44521'}, 'containers': [{'container_number': '', 'seal_number': '', 'description': 'Said to Contain: Garments', 'num_packages': 140, 'gross_weight_kg': 309.0, 'measurement_cbm': 1.85}], 'additional_fields': {'marks_and_numbers': 'ALNOOR/DUBAI', 'number_of_packages': '140', 'gross_weight': '309.00 KGS', 'measurement': '1.85 CBM', 'description_of_goods': 'Said to Contain: Garments', 'hs_codes': '6110/6203', 'booking_reference': 'MSCI-BK-2024-9921', 'place_of_issue': 'Mumbai, India', 'date_of_issue': '18/11/2024', 'original_bls_issued': 'THREE (3)', 'freight_amount': 'USD 1,200.00', 'carrier': 'MSC Mediterranean Shipping', 'place_and_date_of_issue': 'Mumbai, India, 18 November 2024', 'cif': 'CIF Jebel Ali'}}
+12:03:59  INFO      ocr  ============================================================
+12:03:59  INFO      ocr  OCR server starting
+12:48:50  INFO      ocr  ============================================================
+12:48:50  INFO      ocr  OCR server starting

@@ -18,7 +18,6 @@ setup(
         "numpy>=1.24.0",
         "PyMuPDF>=1.27.0",
         "Pillow>=10.0.0",
-        "jdeskew>=0.3.0",
         "matplotlib>=3.7.0",
         "PyYAML>=6.0",
         "anthropic>=0.111.0",

@@ -9,6 +9,7 @@ interface ManualEntryFormProps {
 }
 
 const ManualEntryForm: React.FC<ManualEntryFormProps> = ({ docType, values, onChange, disabled = false }) => {
+  console.log("DocType:", docType);
   const fields = FIELD_CONFIG[docType];
 
   return (

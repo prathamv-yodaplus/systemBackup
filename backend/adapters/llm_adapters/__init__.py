@@ -33,6 +33,10 @@ class LLMAdapter:
     @staticmethod
     def _clean(text: str) -> str:
         text = text.strip()
+        # Strip reasoning-model <think>...</think> blocks (Qwen3 thinking mode, DeepSeek-R1, etc.)
+        text = re.sub(r"<think>.*?</think>", "", text, flags=re.IGNORECASE | re.DOTALL)
+        # Handle a still-open <think> with no closing tag (truncated reasoning)
+        text = re.sub(r"<think>.*", "", text, flags=re.IGNORECASE | re.DOTALL)
         text = re.sub(r"^```(?:json)?\s*", "", text, flags=re.IGNORECASE)
         text = re.sub(r"\s*```$", "", text)
         return text.strip()
@@ -67,7 +71,12 @@ class LLMAdapter:
     def _openai_compat(self, prompt: str) -> str:
         r = requests.post(
             f"{self.base_url}/v1/chat/completions",
-            json={"model": self.model, "messages": [{"role": "user", "content": prompt}]},
+            json={
+                "model": self.model,
+                "messages": [{"role": "user", "content": prompt}],
+                # Disable Qwen3 thinking mode server-side (vLLM); harmless no-op on backends that ignore it
+                "chat_template_kwargs": {"enable_thinking": False},
+            },
             timeout=self.timeout,
         )
         r.raise_for_status()

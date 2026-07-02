@@ -1,6 +1,7 @@
 _common:
   rules:
     - "Return ONLY a valid JSON object — no markdown, no explanation, no extra text"
+    - "Do not think out loud, do not show your reasoning, and do not use <think> tags. Respond with the JSON object and nothing else — the first character of your response must be '{'"
     - "Use \"\" for any field not found in the text"
     - "All date fields must be in DD/MM/YYYY format"
     - "Do not invent or guess values; only extract what is clearly present in the text"

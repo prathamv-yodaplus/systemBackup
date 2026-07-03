@@ -1,8 +1,7 @@
 import asyncio
-import json
 import re
 from src.adapters.llm_adapters.llm import adapter
-from src.utils import load_prompt
+from src.utils import load_prompt, parse_json_from_text
 from src import logger
 
 # Relationship label pattern — anything after these belongs in father_name, not name
@@ -85,52 +84,6 @@ def _guard_fields(fields: dict, doc_type: str = "") -> dict:
     return fields
 
 
-def _iter_balanced_objects(text: str):
-    """Yield every substring of text that is a balanced {...} span, in order."""
-    depth = 0
-    start = -1
-    in_string = False
-    escape = False
-    for i, ch in enumerate(text):
-        if in_string:
-            if escape:
-                escape = False
-            elif ch == '\\':
-                escape = True
-            elif ch == '"':
-                in_string = False
-            continue
-        if ch == '"':
-            in_string = True
-        elif ch == '{':
-            if depth == 0:
-                start = i
-            depth += 1
-        elif ch == '}':
-            if depth > 0:
-                depth -= 1
-                if depth == 0 and start != -1:
-                    yield text[start:i + 1]
-
-
-def _parse_json_safe(text: str) -> dict:
-    # Try 1: direct parse (adapter already stripped fences/<think> blocks)
-    try:
-        return json.loads(text)
-    except json.JSONDecodeError:
-        pass
-    # Try 2: scan for balanced { ... } spans and use the last one that parses.
-    # Reasoning models can leak JSON-shaped fragments into surrounding prose,
-    # so naive first-'{'/last-'}' slicing can span across unrelated text.
-    candidate = {}
-    for obj in _iter_balanced_objects(text):
-        try:
-            candidate = json.loads(obj)
-        except json.JSONDecodeError:
-            continue
-    return candidate
-
-
 async def extract_fields(doc_type: str, ocr_text: str) -> dict:
     prompt   = load_prompt(doc_type, ocr_text)
     response = ""
@@ -139,7 +92,7 @@ async def extract_fields(doc_type: str, ocr_text: str) -> dict:
     try:
         response = await asyncio.to_thread(adapter.ask, prompt)
         logger.debug("LLM raw response:\n%s", response)
-        fields = _parse_json_safe(response)
+        fields = parse_json_from_text(response)
     except Exception as e:
         logger.warning("LLM call failed  error=%s", e)
         fields = {}

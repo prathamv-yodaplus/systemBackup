@@ -4075,3 +4075,832 @@ So the JSON should be as structured.
 18:03:42  INFO      ocr  Loading YOLO model: yolov8n.pt
 18:03:49  INFO      ocr  ============================================================
 18:03:49  INFO      ocr  OCR server starting
+18:39:01  INFO      ocr  ============================================================
+18:39:01  INFO      ocr  OCR server starting
+18:39:19  INFO      ocr  ============================================================
+18:39:19  INFO      ocr  OCR server starting
+18:39:26  INFO      ocr  Loading YOLO model: yolov8n.pt
+18:43:53  INFO      ocr  ============================================================
+18:43:53  INFO      ocr  OCR server starting
+18:44:39  INFO      ocr  ============================================================
+18:44:39  INFO      ocr  OCR server starting
+18:44:43  INFO      ocr  Loading YOLO model: yolov8n.pt
+18:45:12  INFO      ocr  ============================================================
+18:45:12  INFO      ocr  OCR server starting
+18:45:16  INFO      ocr  Loading YOLO model: yolov8n.pt
+18:54:52  INFO      ocr  ============================================================
+18:54:52  INFO      ocr  OCR server starting
+18:57:01  INFO      ocr  ============================================================
+18:57:01  INFO      ocr  OCR server starting
+10:32:20  INFO      ocr  ============================================================
+10:32:20  INFO      ocr  OCR server starting
+10:55:09  INFO      ocr  ============================================================
+10:55:09  INFO      ocr  OCR server starting
+10:55:15  INFO      ocr  Loading YOLO model: yolov8n.pt
+10:59:15  INFO      ocr  ============================================================
+10:59:15  INFO      ocr  OCR server starting
+11:00:11  INFO      ocr  ============================================================
+11:00:11  INFO      ocr  OCR server starting
+11:00:16  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:00:35  INFO      ocr  ============================================================
+11:00:35  INFO      ocr  OCR server starting
+11:07:11  INFO      ocr  ============================================================
+11:07:11  INFO      ocr  OCR server starting
+11:07:15  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:07:38  INFO      ocr  ============================================================
+11:07:38  INFO      ocr  OCR server starting
+11:19:44  INFO      ocr  ============================================================
+11:19:44  INFO      ocr  OCR server starting
+11:19:48  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:19:57  INFO      ocr  ============================================================
+11:19:57  INFO      ocr  OCR server starting
+11:20:07  INFO      ocr  ============================================================
+11:20:07  INFO      ocr  OCR server starting
+11:20:22  INFO      ocr  ============================================================
+11:20:22  INFO      ocr  OCR server starting
+11:20:42  INFO      ocr  ============================================================
+11:20:42  INFO      ocr  OCR server starting
+11:20:42  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/__smoketest__/v3/steps/detection.png
+11:20:42  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/__smoketest__/v6/crops/crop_000/original.png
+11:20:47  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:20:55  INFO      ocr  ============================================================
+11:20:55  INFO      ocr  OCR server starting
+11:28:08  INFO      ocr  ============================================================
+11:28:08  INFO      ocr  OCR server starting
+11:28:13  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:28:23  INFO      ocr  ============================================================
+11:28:23  INFO      ocr  OCR server starting
+11:28:23  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/__smoketest2__/v3/steps/detection.png
+11:28:27  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:33:30  INFO      ocr  ============================================================
+11:33:30  INFO      ocr  OCR server starting
+11:33:35  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:33:57  INFO      ocr  ============================================================
+11:33:57  INFO      ocr  OCR server starting
+11:33:58  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/__smoketest3__/v6/crops/crop_000/structure/document_layout_det_res.png
+11:33:58  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/__smoketest3__/v6/crops/crop_000/tables/table_00.html
+11:34:02  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:35:02  INFO      ocr  ============================================================
+11:35:02  INFO      ocr  OCR server starting
+11:35:07  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:35:07  INFO      ocr  Loading OCR engine...
+11:35:07  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+11:35:09  INFO      ocr  PaddleOCR models loaded  time=2108ms
+11:35:09  INFO      ocr  OCR engine ready
+11:35:09  INFO      ocr  Loading structure OCR engine (v6)...
+11:35:09  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+11:40:01  INFO      ocr  PPStructureV3 loaded  time=291823ms
+11:40:01  INFO      ocr  Structure OCR engine ready
+11:40:18  INFO      ocr  ============================================================
+11:40:18  INFO      ocr  OCR server starting
+11:40:18  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/__imgtest__/v3/steps/detection.png
+11:40:22  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:40:22  INFO      ocr  Loading OCR engine...
+11:40:22  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+11:40:24  INFO      ocr  PaddleOCR models loaded  time=1522ms
+11:40:24  INFO      ocr  OCR engine ready
+11:40:24  INFO      ocr  Loading structure OCR engine (v6)...
+11:40:24  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+11:40:30  INFO      ocr  PPStructureV3 loaded  time=6717ms
+11:40:30  INFO      ocr  Structure OCR engine ready
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/steps/s0_input.png
+11:49:45  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=99ms
+11:49:45  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/steps/detection.png
+11:49:45  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+11:49:45  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_000/original.png
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_001/original.png
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_001/steps/s0_input.png
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_001/steps/s1_grayscale.png
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_000/steps/s0_input.png
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_001/steps/s2_clahe.png
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_000/steps/s1_grayscale.png
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_001/preprocessed.png
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_000/steps/s2_clahe.png
+11:49:45  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/5810e8fc-755a-43c5-8e0a-8b98965e4890/v3/crops/crop_000/preprocessed.png
+11:49:45  DEBUG     ocr  PREPROCESS[v3]  crops=2
+11:52:01  INFO      ocr  ============================================================
+11:52:01  INFO      ocr  OCR server starting
+11:52:07  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:52:08  INFO      ocr  Loading OCR engine...
+11:52:08  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+11:52:10  INFO      ocr  PaddleOCR models loaded  time=2190ms
+11:52:10  INFO      ocr  OCR engine ready
+11:52:10  INFO      ocr  Loading structure OCR engine (v6)...
+11:52:10  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+11:52:17  INFO      ocr  PPStructureV3 loaded  time=7124ms
+11:52:17  INFO      ocr  Structure OCR engine ready
+11:52:31  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/steps/s0_input.png
+11:52:31  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=106ms
+11:52:31  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/steps/detection.png
+11:52:31  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+11:52:31  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_000/original.png
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_001/original.png
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_001/steps/s0_input.png
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_001/steps/s1_grayscale.png
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_000/steps/s0_input.png
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_000/steps/s1_grayscale.png
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_001/steps/s2_clahe.png
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_001/preprocessed.png
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_000/steps/s2_clahe.png
+11:52:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/44f2159b-2c97-4ab5-a9f1-c6aca224dea5/v3/crops/crop_000/preprocessed.png
+11:52:32  DEBUG     ocr  PREPROCESS[v3]  crops=2
+11:58:31  INFO      ocr  ============================================================
+11:58:31  INFO      ocr  OCR server starting
+11:58:35  INFO      ocr  Loading YOLO model: yolov8n.pt
+11:59:02  INFO      ocr  ============================================================
+11:59:02  INFO      ocr  OCR server starting
+11:59:07  INFO      ocr  Loading YOLO model: yolov8n.pt
+12:01:45  INFO      ocr  ============================================================
+12:01:45  INFO      ocr  OCR server starting
+12:01:53  INFO      ocr  Loading YOLO model: yolov8n.pt
+12:01:53  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+12:01:55  INFO      ocr  PaddleOCR models loaded  time=1757ms
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/steps/s0_input.png
+12:01:55  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(750, 1200, 3)→(750, 1200, 3)  time=34ms
+12:01:55  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/steps/detection.png
+12:01:55  DEBUG     ocr  DETECT  class=person  conf=0.81  box=[47,200,264,416]
+12:01:55  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_000/original.png
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_001/original.png
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_001/steps/s0_input.png
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_001/steps/s1_grayscale.png
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_001/steps/s2_clahe.png
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_001/preprocessed.png
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_000/steps/s0_input.png
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_000/steps/s1_grayscale.png
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_000/steps/s2_clahe.png
+12:01:55  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/556c5067-5715-493c-ac32-7ce5ac65dc78/v3/crops/crop_000/preprocessed.png
+12:01:55  DEBUG     ocr  PREPROCESS[v3]  crops=2
+12:02:07  DEBUG     ocr  OCR raw  lines=18  avg_conf=0.869  time=11866ms
+12:02:08  DEBUG     ocr  OCR raw  lines=0  avg_conf=0.000  time=1019ms
+12:02:08  WARNING   ocr  OCR returned 0 lines — image may be blank or unreadable
+12:02:08  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=218
+12:02:08  WARNING   ocr  LLM call failed  error=404 Client Error: Not Found for url: http://10.32.26.171:8000/v1/chat/completions
+12:02:08  WARNING   ocr  LLM returned no parseable fields  doc_type=pan
+FULL RESPONSE:
+
+12:02:08  INFO      ocr  V3 PIPELINE  total_time=15360ms
+12:03:04  INFO      ocr  ============================================================
+12:03:04  INFO      ocr  OCR server starting
+12:03:12  INFO      ocr  Loading YOLO model: yolov8n.pt
+12:03:22  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+12:03:25  INFO      ocr  PaddleOCR models loaded  time=2841ms
+12:03:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/steps/s0_input.png
+12:03:25  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=195ms
+12:03:25  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/steps/detection.png
+12:03:25  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+12:03:25  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+12:03:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_000/original.png
+12:03:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_001/original.png
+12:03:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_001/steps/s0_input.png
+12:03:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_000/steps/s0_input.png
+12:03:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_001/steps/s1_grayscale.png
+12:03:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_000/steps/s1_grayscale.png
+12:03:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_001/steps/s2_clahe.png
+12:03:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_001/preprocessed.png
+12:03:26  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_000/steps/s2_clahe.png
+12:03:26  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/15c6e0e4-5637-4522-8bc3-73bf58c247d7/v3/crops/crop_000/preprocessed.png
+12:03:26  DEBUG     ocr  PREPROCESS[v3]  crops=2
+12:05:01  DEBUG     ocr  OCR raw  lines=73  avg_conf=0.989  time=95339ms
+12:06:05  DEBUG     ocr  OCR raw  lines=70  avg_conf=0.996  time=64527ms
+12:06:05  WARNING   ocr  OCR pattern detect failed — using hint 'commercial_invoice'
+12:06:05  DEBUG     ocr  LLM extract  doc_type=commercial_invoice  ocr_len=2561
+12:06:06  WARNING   ocr  LLM call failed  error=404 Client Error: Not Found for url: http://10.32.26.171:8000/v1/chat/completions
+12:06:06  WARNING   ocr  LLM returned no parseable fields  doc_type=commercial_invoice
+FULL RESPONSE:
+
+12:06:06  INFO      ocr  V3 PIPELINE  total_time=164095ms
+12:16:38  INFO      ocr  ============================================================
+12:16:38  INFO      ocr  OCR server starting
+12:16:50  INFO      ocr  Loading YOLO model: yolov8n.pt
+12:16:54  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+12:16:58  INFO      ocr  PaddleOCR models loaded  time=3885ms
+12:16:58  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/steps/s0_input.png
+12:16:58  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=203ms
+12:16:59  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/steps/detection.png
+12:16:59  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+12:16:59  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_000/original.png
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_001/original.png
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_001/steps/s0_input.png
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_001/steps/s1_grayscale.png
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_000/steps/s0_input.png
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_001/steps/s2_clahe.png
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_000/steps/s1_grayscale.png
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_001/preprocessed.png
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_000/steps/s2_clahe.png
+12:16:59  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4a3c9b58-caa5-4b51-a1c1-df76c8a81f1e/v3/crops/crop_000/preprocessed.png
+12:16:59  DEBUG     ocr  PREPROCESS[v3]  crops=2
+12:18:36  DEBUG     ocr  OCR raw  lines=73  avg_conf=0.989  time=96848ms
+12:19:39  DEBUG     ocr  OCR raw  lines=70  avg_conf=0.996  time=63221ms
+12:19:39  WARNING   ocr  OCR pattern detect failed — using hint 'commercial_invoice'
+12:19:39  DEBUG     ocr  LLM extract  doc_type=commercial_invoice  ocr_len=2561
+12:19:53  DEBUG     ocr  LLM raw response:
+{
+  "invoice_number": "",
+  "invoice_date": "15/11/2024",
+  "currency": "USD",
+  "exporter": {
+    "name": "Inventurs Global Exports Pvt. Ltd.",
+    "address": "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA",
+    "iec": "0514085923",
+    "gstin": "27AACI0234K1ZP",
+    "tel": "+91-20-2765-8900",
+    "email": "exports@inventurs.in"
+  },
+  "importer": {
+    "name": "Al Noor Trading LLC",
+    "address": "Dubai, UAE - P.O. Box 44521",
+    "trn": "100432156700003",
+    "tel": "+971-4-338-7700",
+    "email": "import@alnoor.ae"
+  },
+  "shipment_details": {
+    "port_of_loading": "Nhava Sheva (JNPT), Mumbai, India",
+    "port_of_discharge": "Jebel Ali Port, Dubai, UAE",
+    "mode_of_transport": "Sea Freight - FCL 1x20'GP",
+    "vessel_voyage": "MSC ANNA / 124W",
+    "bl_number": "MSCUIN4290011",
+    "incoterms": "CIF Dubai (Jebel Ali)",
+    "payment_terms": "T/T 30 days after B/L date",
+    "country_of_origin": "India"
+  },
+  "line_items": [
+    {
+      "item_no": 1,
+      "hs_code": "6110.20.90",
+      "description": "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500",
+      "quantity": 500,
+      "unit": "Pcs",
+      "unit_price": 12.5,
+      "amount": 6250.0
+    },
+    {
+      "item_no": 2,
+      "hs_code": "6203.42.90",
+      "description": "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00",
+      "quantity": 2,
+      "unit": "Pcs",
+      "unit_price": 18.0,
+      "amount": 5400.0
+    },
+    {
+      "item_no": 3,
+      "hs_code": "6104.62.00",
+      "description": "Women's Yoga Pants (Polyester Blend, Black)",
+      "quantity": 400,
+      "unit": "Pcs",
+      "unit_price": 9.75,
+      "amount": 3900.0
+    },
+    {
+      "item_no": 4,
+      "hs_code": "6217.10.00",
+      "description": "Garment Accessories (Buttons, Zippers, Labels)",
+      "quantity": 1000,
+      "unit": "Sets",
+      "unit_price": 1.2,
+      "amount": 1200.0
+    }
+  ],
+  "sub_total": 1200.0,
+  "freight": 83.75,
+  "insurance": 18033.75,
+  "total_cif_value": 16750.0,
+  "amount_in_words": "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only",
+  "additional_fields": {
+    "total_cif_value": "USD 16,750.00"
+  }
+}
+12:19:53  INFO      ocr  V3 PIPELINE  total_time=179110ms
+12:36:30  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+12:36:31  INFO      ocr  PaddleOCR models loaded  time=1542ms
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/steps/s0_input.png
+12:36:32  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=183ms
+12:36:32  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/steps/detection.png
+12:36:32  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+12:36:32  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_000/original.png
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_001/original.png
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_001/steps/s0_input.png
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_001/steps/s1_grayscale.png
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_000/steps/s0_input.png
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_000/steps/s1_grayscale.png
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_001/steps/s2_clahe.png
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_001/preprocessed.png
+12:36:32  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_000/steps/s2_clahe.png
+12:36:33  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/56d06aff-8a4f-483d-8ff6-c0ee750e3740/v3/crops/crop_000/preprocessed.png
+12:36:33  DEBUG     ocr  PREPROCESS[v3]  crops=2
+12:37:59  INFO      ocr  ============================================================
+12:37:59  INFO      ocr  OCR server starting
+12:38:11  INFO      ocr  Loading YOLO model: yolov8n.pt
+12:38:45  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+12:38:49  INFO      ocr  PaddleOCR models loaded  time=3676ms
+12:38:49  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/steps/s0_input.png
+12:38:49  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=201ms
+12:38:49  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/steps/detection.png
+12:38:49  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+12:38:49  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_000/original.png
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_001/original.png
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_001/steps/s0_input.png
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_001/steps/s1_grayscale.png
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_000/steps/s0_input.png
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_001/steps/s2_clahe.png
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_001/preprocessed.png
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_000/steps/s1_grayscale.png
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_000/steps/s2_clahe.png
+12:38:50  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v3/crops/crop_000/preprocessed.png
+12:38:50  DEBUG     ocr  PREPROCESS[v3]  crops=2
+12:40:25  DEBUG     ocr  OCR raw  lines=73  avg_conf=0.989  time=95382ms
+12:41:29  DEBUG     ocr  OCR raw  lines=70  avg_conf=0.996  time=63538ms
+12:41:29  WARNING   ocr  OCR pattern detect failed — using hint 'commercial_invoice'
+12:41:29  DEBUG     ocr  LLM extract  doc_type=commercial_invoice  ocr_len=2561
+12:41:42  DEBUG     ocr  LLM raw response:
+{
+  "invoice_number": "",
+  "invoice_date": "15/11/2024",
+  "currency": "USD",
+  "exporter": {
+    "name": "Inventurs Global Exports Pvt. Ltd.",
+    "address": "Plot No. 45, MIDC Industrial Area, Warehouse No. 7, Al Quoz Industrial Area 3, Pune, Maharashtra - 411019, INDIA",
+    "iec": "0514085923",
+    "gstin": "27AACI0234K1ZP",
+    "tel": "+91-20-2765-8900",
+    "email": "exports@inventurs.in"
+  },
+  "importer": {
+    "name": "Al Noor Trading LLC",
+    "address": "Dubai, UAE - P.O. Box 44521",
+    "trn": "100432156700003",
+    "tel": "+971-4-338-7700",
+    "email": "import@alnoor.ae"
+  },
+  "shipment_details": {
+    "port_of_loading": "Nhava Sheva (JNPT), Mumbai, India",
+    "port_of_discharge": "Jebel Ali Port, Dubai, UAE",
+    "mode_of_transport": "Sea Freight - FCL 1x20'GP",
+    "vessel_voyage": "MSC ANNA / 124W",
+    "bl_number": "MSCUIN4290011",
+    "incoterms": "CIF Dubai (Jebel Ali)",
+    "payment_terms": "T/T 30 days after B/L date",
+    "country_of_origin": "India"
+  },
+  "line_items": [
+    {
+      "item_no": 1,
+      "hs_code": "6110.20.90",
+      "description": "Cotton Knitted T-Shirts (Assorted Colors, Size S-XL)500",
+      "quantity": 500,
+      "unit": "Pcs",
+      "unit_price": 12.5,
+      "amount": 6250.0
+    },
+    {
+      "item_no": 2,
+      "hs_code": "6203.42.90",
+      "description": "Denim Jeans (Men's, Blue/Black Wash, 28-38 WaistB00",
+      "quantity": 2,
+      "unit": "Pcs",
+      "unit_price": 18.0,
+      "amount": 5400.0
+    },
+    {
+      "item_no": 3,
+      "hs_code": "6104.62.00",
+      "description": "Women's Yoga Pants (Polyester Blend, Black)",
+      "quantity": 400,
+      "unit": "Pcs",
+      "unit_price": 9.75,
+      "amount": 3900.0
+    },
+    {
+      "item_no": 4,
+      "hs_code": "6217.10.00",
+      "description": "Garment Accessories (Buttons, Zippers, Labels)",
+      "quantity": 1000,
+      "unit": "Sets",
+      "unit_price": 1.2,
+      "amount": 1200.0
+    }
+  ],
+  "sub_total": 1200.0,
+  "freight": 83.75,
+  "insurance": 18033.75,
+  "total_cif_value": 16750.0,
+  "amount_in_words": "United States Dollars Eighteen Thousand Thirty Three and Seventy Five Cents Only",
+  "additional_fields": {
+    "total_cif_value": "USD 16,750.00"
+  }
+}
+12:41:42  INFO      ocr  V3 PIPELINE  total_time=176854ms
+12:41:42  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+12:41:56  INFO      ocr  PPStructureV3 loaded  time=13663ms
+12:41:56  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/steps/s0_input.png
+12:41:56  DEBUG     ocr  PREPROCESS_FULL[v6]  steps=[]  shape=(3508, 2481, 3)→(3508, 2481, 3)  time=175ms
+12:41:56  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/steps/detection.png
+12:41:56  DEBUG     ocr  DETECT  class=laptop  conf=0.32  box=[0,257,2452,2269]
+12:41:56  INFO      ocr  DETECT[v6]  objects=1  yolo_crops=1  total_crops=2
+12:41:56  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_000/original.png
+12:41:57  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_001/original.png
+12:41:57  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_001/steps/s0_input.png
+12:41:57  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_001/steps/s1_grayscale.png
+12:41:57  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_000/steps/s0_input.png
+12:41:57  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_000/steps/s1_grayscale.png
+12:41:57  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_001/steps/s2_clahe.png
+12:41:57  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_001/preprocessed.png
+12:41:57  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_000/steps/s2_clahe.png
+12:41:57  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/b4bd9bf8-fe09-4473-bc68-0366c28ddd70/v6/crops/crop_000/preprocessed.png
+12:41:57  DEBUG     ocr  PREPROCESS[v6]  crops=2
+14:14:01  INFO      ocr  ============================================================
+14:14:01  INFO      ocr  OCR server starting
+14:14:13  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:16:53  INFO      ocr  ============================================================
+14:16:53  INFO      ocr  OCR server starting
+14:17:02  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:17:17  INFO      ocr  ============================================================
+14:17:17  INFO      ocr  OCR server starting
+14:17:26  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:17:26  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+14:17:29  INFO      ocr  PaddleOCR models loaded  time=3533ms
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/steps/s0_input.png
+14:17:30  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(750, 1200, 3)→(750, 1200, 3)  time=60ms
+14:17:30  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/steps/detection.png
+14:17:30  DEBUG     ocr  DETECT  class=person  conf=0.81  box=[47,200,264,416]
+14:17:30  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_000/original.png
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_001/original.png
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_001/steps/s0_input.png
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_001/steps/s1_grayscale.png
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_001/steps/s2_clahe.png
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_001/preprocessed.png
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_000/steps/s0_input.png
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_000/steps/s1_grayscale.png
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_000/steps/s2_clahe.png
+14:17:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/7fe64074-30a6-4a63-bd00-2a5f3f62e407/v3/crops/crop_000/preprocessed.png
+14:17:30  DEBUG     ocr  PREPROCESS[v3]  crops=2
+14:18:43  DEBUG     ocr  OCR raw  lines=18  avg_conf=0.869  time=72859ms
+14:18:45  DEBUG     ocr  OCR raw  lines=0  avg_conf=0.000  time=1833ms
+14:18:45  WARNING   ocr  OCR returned 0 lines — image may be blank or unreadable
+14:18:45  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=218
+14:18:46  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "LHXPK2285E",
+  "name": "ROHAN KUMAR",
+  "father_name": "SHIV KUMAR",
+  "date_of_birth": "23/05/2001"
+}
+14:19:13  INFO      ocr  ============================================================
+14:19:13  INFO      ocr  OCR server starting
+14:21:09  INFO      ocr  ============================================================
+14:21:09  INFO      ocr  OCR server starting
+14:21:17  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:21:17  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+14:21:19  INFO      ocr  PaddleOCR models loaded  time=2115ms
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/steps/s0_input.png
+14:21:19  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(750, 1200, 3)→(750, 1200, 3)  time=32ms
+14:21:19  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/steps/detection.png
+14:21:19  DEBUG     ocr  DETECT  class=person  conf=0.81  box=[47,200,264,416]
+14:21:19  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_000/original.png
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_001/original.png
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_001/steps/s0_input.png
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_001/steps/s1_grayscale.png
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_001/steps/s2_clahe.png
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_001/preprocessed.png
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_000/steps/s0_input.png
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_000/steps/s1_grayscale.png
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_000/steps/s2_clahe.png
+14:21:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/4d4a6b5b-df2a-40c6-aa80-e91e53b2919a/v3/crops/crop_000/preprocessed.png
+14:21:19  DEBUG     ocr  PREPROCESS[v3]  crops=2
+14:21:32  DEBUG     ocr  OCR raw  lines=18  avg_conf=0.869  time=12413ms
+14:21:33  DEBUG     ocr  OCR raw  lines=0  avg_conf=0.000  time=1022ms
+14:21:33  WARNING   ocr  OCR returned 0 lines — image may be blank or unreadable
+14:21:33  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=218
+14:21:34  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "LHXPK2285E",
+  "name": "ROHAN KUMAR",
+  "father_name": "SHIV KUMAR",
+  "date_of_birth": "23/05/2001"
+}
+14:21:34  INFO      ocr  V3 PIPELINE  total_time=17061ms
+14:22:33  INFO      ocr  ============================================================
+14:22:33  INFO      ocr  OCR server starting
+14:22:41  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:22:41  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+14:22:44  INFO      ocr  PaddleOCR models loaded  time=2120ms
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/steps/s0_input.png
+14:22:44  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(750, 1200, 3)→(750, 1200, 3)  time=34ms
+14:22:44  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/steps/detection.png
+14:22:44  DEBUG     ocr  DETECT  class=person  conf=0.81  box=[47,200,264,416]
+14:22:44  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_000/original.png
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_001/original.png
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_001/steps/s0_input.png
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_001/steps/s1_grayscale.png
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_001/steps/s2_clahe.png
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_001/preprocessed.png
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_000/steps/s0_input.png
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_000/steps/s1_grayscale.png
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_000/steps/s2_clahe.png
+14:22:44  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/f1ad760f-496a-4c5e-b1a2-c023c48a5ab5/v3/crops/crop_000/preprocessed.png
+14:22:44  DEBUG     ocr  PREPROCESS[v3]  crops=2
+14:22:56  DEBUG     ocr  OCR raw  lines=18  avg_conf=0.869  time=12298ms
+14:22:57  DEBUG     ocr  OCR raw  lines=0  avg_conf=0.000  time=1007ms
+14:22:57  WARNING   ocr  OCR returned 0 lines — image may be blank or unreadable
+14:22:57  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=218
+14:22:58  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "LHXPK2285E",
+  "name": "ROHAN KUMAR",
+  "father_name": "SHIV KUMAR",
+  "date_of_birth": "23/05/2001"
+}
+14:22:58  INFO      ocr  V3 PIPELINE  total_time=16997ms
+14:23:37  INFO      ocr  ============================================================
+14:23:37  INFO      ocr  OCR server starting
+14:23:45  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:23:59  INFO      ocr  ============================================================
+14:23:59  INFO      ocr  OCR server starting
+14:24:07  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:24:07  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+14:24:19  INFO      ocr  PPStructureV3 loaded  time=12563ms
+14:24:19  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/steps/s0_input.png
+14:24:19  DEBUG     ocr  PREPROCESS_FULL[v6]  steps=[]  shape=(750, 1200, 3)→(750, 1200, 3)  time=49ms
+14:24:20  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/steps/detection.png
+14:24:20  DEBUG     ocr  DETECT  class=person  conf=0.81  box=[47,200,264,416]
+14:24:20  INFO      ocr  DETECT[v6]  objects=1  yolo_crops=1  total_crops=2
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_000/original.png
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_001/original.png
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_001/steps/s0_input.png
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_001/steps/s1_grayscale.png
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_001/steps/s2_clahe.png
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_001/preprocessed.png
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_000/steps/s0_input.png
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_000/steps/s1_grayscale.png
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_000/steps/s2_clahe.png
+14:24:20  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/aec8e2fb-0c34-4719-bade-cf4e7f249d82/v6/crops/crop_000/preprocessed.png
+14:24:20  DEBUG     ocr  PREPROCESS[v6]  crops=2
+14:25:15  INFO      ocr  ============================================================
+14:25:15  INFO      ocr  OCR server starting
+14:25:23  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:25:23  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+14:25:34  INFO      ocr  PPStructureV3 loaded  time=10543ms
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/steps/s0_input.png
+14:25:34  DEBUG     ocr  PREPROCESS_FULL[v6]  steps=[]  shape=(750, 1200, 3)→(750, 1200, 3)  time=25ms
+14:25:34  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/steps/detection.png
+14:25:34  DEBUG     ocr  DETECT  class=person  conf=0.81  box=[47,200,264,416]
+14:25:34  INFO      ocr  DETECT[v6]  objects=1  yolo_crops=1  total_crops=2
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_000/original.png
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_001/original.png
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_001/steps/s0_input.png
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_001/steps/s1_grayscale.png
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_001/steps/s2_clahe.png
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_001/preprocessed.png
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_000/steps/s0_input.png
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_000/steps/s1_grayscale.png
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_000/steps/s2_clahe.png
+14:25:34  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/58d788c2-ecb9-40c0-87ad-016249da01be/v6/crops/crop_000/preprocessed.png
+14:25:34  DEBUG     ocr  PREPROCESS[v6]  crops=2
+14:27:42  INFO      ocr  ============================================================
+14:27:42  INFO      ocr  OCR server starting
+14:27:51  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:28:22  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+14:28:25  INFO      ocr  PaddleOCR models loaded  time=2931ms
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/steps/s0_input.png
+14:28:25  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(1745, 1265, 3)→(1745, 1265, 3)  time=68ms
+14:28:25  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/steps/detection.png
+14:28:25  DEBUG     ocr  DETECT  class=person  conf=0.39  box=[691,567,851,714]
+14:28:25  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_000/original.png
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_001/original.png
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_001/steps/s0_input.png
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_001/steps/s1_grayscale.png
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_001/steps/s2_clahe.png
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_001/preprocessed.png
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_000/steps/s0_input.png
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_000/steps/s1_grayscale.png
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_000/steps/s2_clahe.png
+14:28:25  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v3/crops/crop_000/preprocessed.png
+14:28:25  DEBUG     ocr  PREPROCESS[v3]  crops=2
+14:28:57  DEBUG     ocr  OCR raw  lines=39  avg_conf=0.890  time=32433ms
+14:28:59  DEBUG     ocr  OCR raw  lines=1  avg_conf=0.993  time=1144ms
+14:28:59  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=491
+14:29:00  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "CFDPR8400K",
+  "name": "RISHI KUMAR",
+  "father_name": "KAILASH NISHAD",
+  "date_of_birth": "26/02/1993"
+}
+14:29:00  INFO      ocr  V3 PIPELINE  total_time=38314ms
+14:29:00  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+14:29:10  INFO      ocr  PPStructureV3 loaded  time=9588ms
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/steps/s0_input.png
+14:29:10  DEBUG     ocr  PREPROCESS_FULL[v6]  steps=[]  shape=(1745, 1265, 3)→(1745, 1265, 3)  time=29ms
+14:29:10  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/steps/detection.png
+14:29:10  DEBUG     ocr  DETECT  class=person  conf=0.39  box=[691,567,851,714]
+14:29:10  INFO      ocr  DETECT[v6]  objects=1  yolo_crops=1  total_crops=2
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_000/original.png
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_001/original.png
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_001/steps/s0_input.png
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_001/steps/s1_grayscale.png
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_001/steps/s2_clahe.png
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_001/preprocessed.png
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_000/steps/s0_input.png
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_000/steps/s1_grayscale.png
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_000/steps/s2_clahe.png
+14:29:10  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/1def8a93-cf54-471f-8bb0-f88f6f40d425/v6/crops/crop_000/preprocessed.png
+14:29:10  DEBUG     ocr  PREPROCESS[v6]  crops=2
+14:52:15  INFO      ocr  ============================================================
+14:52:15  INFO      ocr  OCR server starting
+14:52:24  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:52:58  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+14:53:01  INFO      ocr  PaddleOCR models loaded  time=2827ms
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/steps/s0_input.png
+14:53:01  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(1745, 1265, 3)→(1745, 1265, 3)  time=67ms
+14:53:01  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/steps/detection.png
+14:53:01  DEBUG     ocr  DETECT  class=person  conf=0.39  box=[691,567,851,714]
+14:53:01  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_000/original.png
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_001/original.png
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_001/steps/s0_input.png
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_001/steps/s1_grayscale.png
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_001/steps/s2_clahe.png
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_001/preprocessed.png
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_000/steps/s0_input.png
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_000/steps/s1_grayscale.png
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_000/steps/s2_clahe.png
+14:53:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v3/crops/crop_000/preprocessed.png
+14:53:01  DEBUG     ocr  PREPROCESS[v3]  crops=2
+14:53:35  DEBUG     ocr  OCR raw  lines=39  avg_conf=0.890  time=34127ms
+14:53:37  DEBUG     ocr  OCR raw  lines=1  avg_conf=0.993  time=1329ms
+14:53:37  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=491
+14:53:38  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "CFDPR8400K",
+  "name": "RISHI KUMAR",
+  "father_name": "KAILASH NISHAD",
+  "date_of_birth": "26/02/1993"
+}
+14:53:38  INFO      ocr  V3 PIPELINE  total_time=40102ms
+14:53:38  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+14:53:48  INFO      ocr  PPStructureV3 loaded  time=9571ms
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/steps/s0_input.png
+14:53:48  DEBUG     ocr  PREPROCESS_FULL[v6]  steps=[]  shape=(1745, 1265, 3)→(1745, 1265, 3)  time=29ms
+14:53:48  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/steps/detection.png
+14:53:48  DEBUG     ocr  DETECT  class=person  conf=0.39  box=[691,567,851,714]
+14:53:48  INFO      ocr  DETECT[v6]  objects=1  yolo_crops=1  total_crops=2
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_000/original.png
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_001/original.png
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_001/steps/s0_input.png
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_001/steps/s1_grayscale.png
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_001/steps/s2_clahe.png
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_001/preprocessed.png
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_000/steps/s0_input.png
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_000/steps/s1_grayscale.png
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_000/steps/s2_clahe.png
+14:53:48  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e3d072d4-a625-47f0-8676-1c8feac86d69/v6/crops/crop_000/preprocessed.png
+14:53:48  DEBUG     ocr  PREPROCESS[v6]  crops=2
+14:55:51  INFO      ocr  ============================================================
+14:55:51  INFO      ocr  OCR server starting
+14:56:00  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:56:00  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+14:56:13  INFO      ocr  PPStructureV3 loaded  time=13061ms
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/steps/s0_input.png
+14:56:13  DEBUG     ocr  PREPROCESS_FULL[v6]  steps=[]  shape=(750, 1200, 3)→(750, 1200, 3)  time=47ms
+14:56:13  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/steps/detection.png
+14:56:13  DEBUG     ocr  DETECT  class=person  conf=0.81  box=[47,200,264,416]
+14:56:13  INFO      ocr  DETECT[v6]  objects=1  yolo_crops=1  total_crops=2
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_000/original.png
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_001/original.png
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_001/steps/s0_input.png
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_001/steps/s1_grayscale.png
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_001/steps/s2_clahe.png
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_001/preprocessed.png
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_000/steps/s0_input.png
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_000/steps/s1_grayscale.png
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_000/steps/s2_clahe.png
+14:56:13  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/71934c36-1b06-45c9-8e14-5776499dfc0d/v6/crops/crop_000/preprocessed.png
+14:56:13  DEBUG     ocr  PREPROCESS[v6]  crops=2
+14:56:23  DEBUG     ocr  STRUCTURE OCR  regions=10  tables=0  time=9618ms
+14:56:27  DEBUG     ocr  STRUCTURE OCR  regions=1  tables=0  time=3853ms
+14:56:27  WARNING   ocr  OCR pattern detect failed — using hint 'pan'
+14:56:27  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=155
+14:56:30  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "18550050",
+  "name": "ROHAN KUMAR",
+  "father_name": "SHIV KUMAR",
+  "date_of_birth": "23/05/2001"
+}
+14:56:30  INFO      ocr  V6 PIPELINE  total_time=30490ms
+14:58:08  INFO      ocr  ============================================================
+14:58:08  INFO      ocr  OCR server starting
+14:58:16  INFO      ocr  Loading YOLO model: yolov8n.pt
+14:58:16  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+14:58:30  INFO      ocr  PPStructureV3 loaded  time=13845ms
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/steps/s0_input.png
+14:58:30  DEBUG     ocr  PREPROCESS_FULL[v6]  steps=[]  shape=(750, 1200, 3)→(750, 1200, 3)  time=48ms
+14:58:30  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/steps/detection.png
+14:58:30  DEBUG     ocr  DETECT  class=person  conf=0.81  box=[47,200,264,416]
+14:58:30  INFO      ocr  DETECT[v6]  objects=1  yolo_crops=1  total_crops=2
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_000/original.png
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_001/original.png
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_001/steps/s0_input.png
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_001/steps/s1_grayscale.png
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_001/steps/s2_clahe.png
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_001/preprocessed.png
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_000/steps/s0_input.png
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_000/steps/s1_grayscale.png
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_000/steps/s2_clahe.png
+14:58:30  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/34ab2597-4605-4b77-8680-052eaba43c83/v6/crops/crop_000/preprocessed.png
+14:58:30  DEBUG     ocr  PREPROCESS[v6]  crops=2
+15:01:34  INFO      ocr  ============================================================
+15:01:34  INFO      ocr  OCR server starting
+15:01:45  INFO      ocr  Loading YOLO model: yolov8n.pt
+15:01:46  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+15:02:01  INFO      ocr  PPStructureV3 loaded  time=14863ms
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/steps/s0_input.png
+15:02:01  DEBUG     ocr  PREPROCESS_FULL[v6]  steps=[]  shape=(750, 1200, 3)→(750, 1200, 3)  time=60ms
+15:02:01  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/steps/detection.png
+15:02:01  DEBUG     ocr  DETECT  class=person  conf=0.81  box=[47,200,264,416]
+15:02:01  INFO      ocr  DETECT[v6]  objects=1  yolo_crops=1  total_crops=2
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_000/original.png
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_001/original.png
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_001/steps/s0_input.png
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_001/steps/s1_grayscale.png
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_001/steps/s2_clahe.png
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_001/preprocessed.png
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_000/steps/s0_input.png
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_000/steps/s1_grayscale.png
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_000/steps/s2_clahe.png
+15:02:01  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/e85fd6c7-cd8f-4bd5-8bed-88726f79b495/v6/crops/crop_000/preprocessed.png
+15:02:01  DEBUG     ocr  PREPROCESS[v6]  crops=2
+15:02:10  DEBUG     ocr  STRUCTURE OCR  regions=10  tables=0  time=9419ms
+15:02:14  DEBUG     ocr  STRUCTURE OCR  regions=1  tables=0  time=3137ms
+15:02:14  WARNING   ocr  OCR pattern detect failed — using hint 'pan'
+15:02:14  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=155
+15:02:14  DEBUG     ocr  LLM raw response:
+{
+  "pan_number": "18550050",
+  "name": "ROHAN KUMAR",
+  "father_name": "SHIV KUMAR",
+  "date_of_birth": "23/05/2001"
+}
+15:02:15  INFO      ocr  V6 PIPELINE  total_time=29355ms
+15:02:32  INFO      ocr  ============================================================
+15:02:32  INFO      ocr  OCR server starting
+15:05:07  INFO      ocr  ============================================================
+15:05:07  INFO      ocr  OCR server starting
+15:05:17  INFO      ocr  Loading YOLO model: yolov8n.pt
+15:05:34  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+15:05:38  INFO      ocr  PaddleOCR models loaded  time=3124ms
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/steps/s0_input.png
+15:05:38  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(1745, 1265, 3)→(1745, 1265, 3)  time=69ms
+15:05:38  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/steps/detection.png
+15:05:38  DEBUG     ocr  DETECT  class=person  conf=0.39  box=[691,567,851,714]
+15:05:38  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_000/original.png
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_001/original.png
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_001/steps/s0_input.png
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_001/steps/s1_grayscale.png
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_001/steps/s2_clahe.png
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_001/preprocessed.png
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_000/steps/s0_input.png
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_000/steps/s1_grayscale.png
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_000/steps/s2_clahe.png
+15:05:38  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/0168a008-bc09-4ef9-b1ad-b08747be36a1/v3/crops/crop_000/preprocessed.png
+15:05:38  DEBUG     ocr  PREPROCESS[v3]  crops=2
+15:06:11  DEBUG     ocr  OCR raw  lines=39  avg_conf=0.890  time=33376ms
+15:06:13  DEBUG     ocr  OCR raw  lines=1  avg_conf=0.993  time=1393ms
+15:06:13  DEBUG     ocr  LLM extract  doc_type=pan  ocr_len=491
+15:06:14  DEBUG     ocr  LLM raw response:
+{"pan_number":"CFDPR8400K","name":"SUMIT RAJ","father_name":"KAILASH NISHAD","date_of_birth":"26/02/1993"}
+15:06:14  INFO      ocr  V3 PIPELINE  total_time=39415ms
+15:06:14  INFO      ocr  PPStructureV3 loading  lang=en  table=True  seal=False  formula=False  chart=False  region=True
+15:07:58  INFO      ocr  ============================================================
+15:07:58  INFO      ocr  OCR server starting
+15:08:10  INFO      ocr  Loading YOLO model: yolov8n.pt
+15:08:24  INFO      ocr  PaddleOCR loading models  lang=en  mkldnn=False  threads=4  batch=16
+15:08:26  INFO      ocr  PaddleOCR models loaded  time=2905ms
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/steps/s0_input.png
+15:08:27  DEBUG     ocr  PREPROCESS_FULL[v3]  steps=[]  shape=(1745, 1265, 3)→(1745, 1265, 3)  time=46ms
+15:08:27  DEBUG     ocr  DETECT VIS  saved=/home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/steps/detection.png
+15:08:27  DEBUG     ocr  DETECT  class=person  conf=0.39  box=[691,567,851,714]
+15:08:27  INFO      ocr  DETECT[v3]  objects=1  yolo_crops=1  total_crops=2
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_000/original.png
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_001/original.png
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_001/steps/s0_input.png
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_001/steps/s1_grayscale.png
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_001/steps/s2_clahe.png
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_001/preprocessed.png
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_000/steps/s0_input.png
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_000/steps/s1_grayscale.png
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_000/steps/s2_clahe.png
+15:08:27  DEBUG     ocr  SAVED  /home/prathamv/Documents/systemBackup/backend/data/d4eb35b2-281d-4c14-84b3-095ac883add9/v3/crops/crop_000/preprocessed.png
+15:08:27  DEBUG     ocr  PREPROCESS[v3]  crops=2
+                                                                                                                                                                                                                         

@@ -1,0 +1,27 @@
+instruction: |
+  You are analyzing an uploaded document image. The image may be a camera-captured photo,
+  a scanned document, a rendered PDF page, or any other kind of document image — of varying
+  quality, angle, lighting, and orientation.
+
+  Your task, in this exact order:
+  1. Look at the entire image and identify what kind of document this is, using your own
+     judgement based only on what is visible in the image. Classify it as one of: {doc_type_list}.
+  2. You have also been given a hint for what document type this is expected to be: "{doc_type_hint}".
+     Compare your own visual classification against this hint and give a confidence score from
+     0.0 to 1.0 for how well the hint matches what you actually see (1.0 = hint is exactly right,
+     0.0 = hint is completely wrong).
+  3. Extract every piece of information visible in the document as flat key-value pairs —
+     including data inside labeled sections, tables, stamps, and specific bordered/boxed areas.
+     If the document contains a table, preserve its rows as a list of objects under one field.
+
+json_schema:
+  detected_doc_type: "your own classification of the document type — one of the listed types"
+  hint_doc_type: "the doc_type hint you were given, verbatim"
+  hint_confidence: "float between 0.0 and 1.0 — how well the hint matches your own classification"
+  fields: "object — every key-value pair extracted from the document, using descriptive keys"
+
+rules:
+  - "Return ONLY a valid JSON object matching the schema exactly — no markdown, no explanation, no extra text, no reasoning, no <think> tags. The first character of your response must be '{'"
+  - "Base extraction ONLY on what is visible in the image — do not invent, guess, or hallucinate values"
+  - "If part of the image is unreadable, blurry, cut off, or obscured, leave that specific field as \"\" rather than guessing"
+  - "detected_doc_type must be your own independent read of the image — do not just echo the hint"

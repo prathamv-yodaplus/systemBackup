@@ -4,12 +4,20 @@ import yaml
 from functools import lru_cache
 from pathlib import Path
 
-_PROMPTS_PATH = Path(__file__).parent.parent / "params" / "prompts.yaml"
+from src.constants import DOC_TYPES
+
+_PROMPTS_PATH       = Path(__file__).parent.parent / "params" / "prompts.yaml"
+_VISION_PROMPT_PATH = Path(__file__).parent.parent / "params" / "vision_prompt.yaml"
 
 
 @lru_cache(maxsize=1)
 def _load_yaml() -> dict:
     return yaml.safe_load(_PROMPTS_PATH.read_text(encoding="utf-8"))
+
+
+@lru_cache(maxsize=1)
+def _load_vision_yaml() -> dict:
+    return yaml.safe_load(_VISION_PROMPT_PATH.read_text(encoding="utf-8"))
 
 
 def load_prompt(key: str, ocr_text: str) -> str:
@@ -47,8 +55,73 @@ def load_prompt(key: str, ocr_text: str) -> str:
     )
 
 
+def load_vision_prompt(doc_type_hint: str = "") -> str:
+    config = _load_vision_yaml()
+
+    instruction = config["instruction"].format(
+        doc_type_list=", ".join(sorted(DOC_TYPES)),
+        doc_type_hint=doc_type_hint or "unknown",
+    )
+    schema_str  = json.dumps(config["json_schema"], indent=2, ensure_ascii=False)
+    rules_block = "\n".join(f"- {r}" for r in config["rules"])
+
+    return (
+        f"{instruction}\n\n"
+        f"Return a JSON object matching this schema exactly:\n{schema_str}\n\n"
+        f"Rules:\n{rules_block}"
+    )
+
+
 def parse_llm_json(response: str) -> dict:
     text = response.strip()
     text = re.sub(r"^```(?:json)?\s*", "", text, flags=re.IGNORECASE)
     text = re.sub(r"\s*```$", "", text)
     return json.loads(text.strip())
+
+
+def _iter_balanced_objects(text: str):
+    """Yield every substring of text that is a balanced {...} span, in order."""
+    depth = 0
+    start = -1
+    in_string = False
+    escape = False
+    for i, ch in enumerate(text):
+        if in_string:
+            if escape:
+                escape = False
+            elif ch == '\\':
+                escape = True
+            elif ch == '"':
+                in_string = False
+            continue
+        if ch == '"':
+            in_string = True
+        elif ch == '{':
+            if depth == 0:
+                start = i
+            depth += 1
+        elif ch == '}':
+            if depth > 0:
+                depth -= 1
+                if depth == 0 and start != -1:
+                    yield text[start:i + 1]
+
+
+def parse_json_from_text(text: str) -> dict:
+    """Robustly extract a JSON object from LLM output that may contain reasoning-model
+    prose or leaked JSON-shaped fragments around the real answer (e.g. <think> blocks)."""
+    # Try 1: direct parse (adapter already stripped fences/<think> blocks)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        pass
+    # Try 2: scan for balanced { ... } spans and use the last one that parses.
+    # Reasoning models can leak JSON-shaped fragments into surrounding prose,
+    # so naive first-'{'/last-'}' slicing can span across unrelated text.
+    candidate = {}
+    for obj in _iter_balanced_objects(text):
+        try:
+            candidate = json.loads(obj)
+        except json.JSONDecodeError:
+            continue
+    return candidate

@@ -7,24 +7,38 @@ from src import logger
 
 
 # ── path helpers ─────────────────────────────────────────────────────────────
+# Every pipeline variant (v3, v6, ...) gets its own subtree under data/{request_id}/{pipeline}/
+# so runs from different pipelines on the same upload never clobber each other's crops/steps.
 
 def original_path(request_id: str, ext: str = ".png") -> Path:
     return DATA_PATH / request_id / f"document{ext}"
 
-def full_steps_dir(request_id: str) -> Path:
-    return DATA_PATH / request_id / "steps"
+def pipeline_dir(request_id: str, pipeline: str) -> Path:
+    return DATA_PATH / request_id / pipeline
 
-def crop_dir(request_id: str, idx: int) -> Path:
-    return DATA_PATH / request_id / "crops" / f"crop_{idx:03d}"
+def full_steps_dir(request_id: str, pipeline: str) -> Path:
+    return pipeline_dir(request_id, pipeline) / "steps"
 
-def crop_steps_dir(request_id: str, idx: int) -> Path:
-    return crop_dir(request_id, idx) / "steps"
+def crop_dir(request_id: str, pipeline: str, idx: int) -> Path:
+    return pipeline_dir(request_id, pipeline) / "crops" / f"crop_{idx:03d}"
 
-def crop_preprocessed_path(request_id: str, idx: int) -> Path:
-    return crop_dir(request_id, idx) / "preprocessed.png"
+def crop_steps_dir(request_id: str, pipeline: str, idx: int) -> Path:
+    return crop_dir(request_id, pipeline, idx) / "steps"
 
-def detection_vis_path(request_id: str) -> Path:
-    return DATA_PATH / request_id / "steps" / "detection.png"
+def crop_preprocessed_path(request_id: str, pipeline: str, idx: int) -> Path:
+    return crop_dir(request_id, pipeline, idx) / "preprocessed.png"
+
+def detection_vis_path(request_id: str, pipeline: str) -> Path:
+    return pipeline_dir(request_id, pipeline) / "steps" / "detection.png"
+
+def ocr_result_dir(request_id: str, pipeline: str, idx: int) -> Path:
+    """Where each crop's native PaddleOCR result gets saved — both engines' result
+    objects support .save_to_img() (annotated visualization) and .save_to_json()
+    (the raw text/bbox/score matrix), so v3 and v6 share this same folder shape."""
+    return crop_dir(request_id, pipeline, idx) / "ocr_result"
+
+def table_html_path(request_id: str, pipeline: str, idx: int, table_idx: int) -> Path:
+    return crop_dir(request_id, pipeline, idx) / "tables" / f"table_{table_idx:02d}.html"
 
 
 # ── write helpers ─────────────────────────────────────────────────────────────
@@ -35,6 +49,39 @@ def save_image(path: Path, image: np.ndarray) -> Path:
     logger.debug("SAVED  %s", path)
     return path
 
-def save_crop(request_id: str, idx: int, image: np.ndarray) -> Path:
-    path = crop_dir(request_id, idx) / "original.png"
+def save_crop(request_id: str, pipeline: str, idx: int, image: np.ndarray) -> Path:
+    path = crop_dir(request_id, pipeline, idx) / "original.png"
     return save_image(path, image)
+
+def save_table_html(path: Path, html: str) -> Path:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(html, encoding="utf-8")
+    logger.debug("SAVED  %s", path)
+    return path
+
+
+# ── read helpers ─────────────────────────────────────────────────────────────
+
+def list_pipeline_images(request_id: str, pipeline: str) -> list[str]:
+    """Every step/crop image saved for one pipeline run, as URL paths under /files/
+    (see the StaticFiles mount in main.py) — ready to hand straight to a frontend."""
+    root = pipeline_dir(request_id, pipeline)
+    if not root.exists():
+        return []
+    images = sorted(root.rglob("*.png")) + sorted(root.rglob("*.jpg"))
+    return [f"/files/{p.relative_to(DATA_PATH).as_posix()}" for p in sorted(images)]
+
+def list_pipeline_tables(request_id: str, pipeline: str) -> list[str]:
+    """Every table HTML export saved for one pipeline run, as URL paths under /files/."""
+    root = pipeline_dir(request_id, pipeline)
+    if not root.exists():
+        return []
+    return [f"/files/{p.relative_to(DATA_PATH).as_posix()}" for p in sorted(root.rglob("*.html"))]
+
+def list_pipeline_matrices(request_id: str, pipeline: str) -> list[str]:
+    """Every raw OCR result JSON (text/bbox/score matrix) saved for one pipeline run,
+    as URL paths under /files/."""
+    root = pipeline_dir(request_id, pipeline)
+    if not root.exists():
+        return []
+    return [f"/files/{p.relative_to(DATA_PATH).as_posix()}" for p in sorted(root.rglob("*.json"))]

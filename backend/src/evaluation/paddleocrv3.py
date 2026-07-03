@@ -3,22 +3,20 @@ import logging
 import shutil
 from pathlib import Path
 
-import numpy as np
 from fastapi import UploadFile, HTTPException
 from paddleocr import PaddleOCR
 
 from src import db
 from src.constants import DATA_PATH, DOC_TYPES
 from src.extractor import detect_doc_type
-from src.service.stage_2_preprocessing import preprocess_before_detection, preprocess_after_crop
+from src.service.stage_2_preprocessing import detect_and_crop_document
 from src.service.stage_4_ocr import run_ocr
 from src.service.stage_5_extraction import extract_fields
-from src.utils.object_detection import detector
-from src.utils.saving import full_steps_dir, save_crop, crop_steps_dir, crop_preprocessed_path, detection_vis_path
+from src.utils.saving import ocr_result_dir
 
 logger = logging.getLogger(__name__)
 
-
+_PIPELINE = "v3"
 _ocr_lock = asyncio.Lock()
 
 
@@ -43,48 +41,21 @@ async def run_paddleocr_v3_pipeline(
     with open(image_path, "wb") as f:
         shutil.copyfileobj(file.file, f)
 
-    # Stage A — pre-detection: rotate + deskew on full image, saved to steps/
-    pre_full = await asyncio.to_thread(
-        preprocess_before_detection,
-        source=str(image_path),
-        save_dir=str(full_steps_dir(request_id)),
-    )
-    logger.debug("PREPROCESS_FULL  steps=%s  shape=%s→%s  time=%dms",
-                 pre_full.steps_applied, pre_full.input_shape, pre_full.output_shape, pre_full.total_ms)
+    # Shared front-end: preprocess + YOLO detect/crop + save, identical across pipelines
+    pre_results = await detect_and_crop_document(request_id, str(image_path), _PIPELINE)
 
-    # Object detection — YOLO annotated image saved automatically via save_path
-    detections = await asyncio.to_thread(
-        detector.detect, pre_full.image,
-        str(detection_vis_path(request_id)),
-    )
-    boxes      = detector.filter_detections(detections)
-    yolo_crops = detector.crop_objects(pre_full.image, boxes)
-    crops      = [pre_full.image] + yolo_crops  # crop_000 is always the full image
-    logger.info("DETECT  objects=%d  yolo_crops=%d  total_crops=%d", len(boxes), len(yolo_crops), len(crops))
-
-    # Save raw crops
-    for i, crop in enumerate(crops):
-        save_crop(request_id, i, crop)
-
-    # Stage B — per-crop: grayscale + CLAHE on each crop, each in its own subfolder
-    async def _preprocess_crop(crop_img: np.ndarray, idx: int):
-        return await asyncio.to_thread(
-            preprocess_after_crop,
-            source=crop_img,
-            save_dir=str(crop_steps_dir(request_id, idx)),
-            save_output=True,
-            output_path=str(crop_preprocessed_path(request_id, idx)),
-        )
-
-    pre_results = await asyncio.gather(*[_preprocess_crop(c, i) for i, c in enumerate(crops)])
-    logger.debug("PREPROCESS  crops=%d", len(pre_results))
-
-    # OCR each preprocessed crop — serialized by lock, scheduled concurrently
-    async def _ocr_crop(pre):
+    # OCR each preprocessed crop — serialized by lock, scheduled concurrently.
+    # Saves PaddleOCR's own result visualization + raw text/bbox/score matrix per crop.
+    async def _ocr_crop(pre, idx: int):
         async with _ocr_lock:
-            return await run_ocr(ocr_engine, pre.image)
+            return await run_ocr(
+                ocr_engine, pre.image,
+                save_dir=str(ocr_result_dir(request_id, _PIPELINE, idx)),
+            )
 
-    ocr_results = await asyncio.gather(*[_ocr_crop(p) for p in pre_results])
+    ocr_results = await asyncio.gather(
+        *[_ocr_crop(p, i) for i, p in enumerate(pre_results)]
+    )
 
     # Accumulate text from all crops
     combined_text = "\n".join(r.full_text for r in ocr_results if r.full_text.strip())
@@ -101,7 +72,7 @@ async def run_paddleocr_v3_pipeline(
                 fields.get("document_type"),
                 {k: v for k, v in fields.items() if k != "document_type" and v})
 
-    db.insert_ocr_result(
+    db.upsert_ocr_result_v3(
         request_id=request_id,
         doc_type=doc_type,
         raw_text=combined_text,

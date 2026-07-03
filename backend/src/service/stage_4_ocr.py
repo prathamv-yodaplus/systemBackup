@@ -163,6 +163,7 @@ async def run_ocr(
     source:               Union[str, np.ndarray],
     confidence_threshold: float = 0.75,
     return_word_boxes:    bool  = False,
+    save_dir:             Optional[str] = None,
 ) -> OCRResult:
     """
     Run PaddleOCR on one image and return structured result.
@@ -175,6 +176,9 @@ async def run_ocr(
                                Default 0.75.
         return_word_boxes    : also return word-level bounding boxes.
                                Slower — only use when you need exact word positions.
+        save_dir             : if given, saves the native OCR-result visualization
+                               image (save_to_img) and the raw text/bbox/score
+                               matrix (save_to_json) into this directory.
 
     Returns:
         OCRResult with:
@@ -218,6 +222,14 @@ async def run_ocr(
         )
 
     raw = await asyncio.to_thread(engine.predict, inp, return_word_box=return_word_boxes)
+
+    if save_dir:
+        for page in raw:
+            try:
+                page.save_to_img(save_dir)
+                page.save_to_json(save_dir)
+            except Exception as e:
+                logger.warning("Failed to save OCR result to %s: %s", save_dir, e)
 
     # Parse
     lines = _parse_paddle_result(raw)

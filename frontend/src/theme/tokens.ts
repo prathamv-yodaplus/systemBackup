@@ -7,6 +7,7 @@ export const DOC_TYPES = [
   { value: 'bill_of_lading',        label: 'Bill of Lading / Airway Bill',icon: '🚢' },
   { value: 'certificate_of_origin', label: 'Certificate of Origin',       icon: '📜' },
   { value: 'bill_of_entry',         label: 'Bill of Entry',               icon: '🏛️' },
+  { value: 'other',                 label: 'Other',                       icon: '📄' },
 ] as const;
 
 export type DocType = (typeof DOC_TYPES)[number]['value'];
@@ -32,4 +33,5 @@ export const FIELD_CONFIG: Record<DocType, { key: string; label: string; placeho
   bill_of_lading:        [],
   certificate_of_origin: [],
   bill_of_entry:         [],
+  other:                 [],
 };

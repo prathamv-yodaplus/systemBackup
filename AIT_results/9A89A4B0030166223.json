@@ -1,0 +1,588 @@
+{
+  "4096px": {
+    "request_id": "b75a7952-776f-429c-91a0-0e557109f9fd",
+    "status_code": 200,
+    "latency_seconds": 30.62,
+    "response": {
+      "request_id": "b75a7952-776f-429c-91a0-0e557109f9fd",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:16:31.666620",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {}
+    }
+  },
+  "original": {
+    "request_id": "c8925f8c-6304-4d06-9578-c1964e48beb1",
+    "status_code": 200,
+    "latency_seconds": 128.37,
+    "response": {
+      "request_id": "c8925f8c-6304-4d06-9578-c1964e48beb1",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:18:07.502394",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {
+        "detected_doc_type": "bill_of_lading",
+        "hint_doc_type": "other",
+        "hint_confidence": 0.0,
+        "fields": {
+          "document_header": {
+            "title": "FBL",
+            "description": "NEGOTIABLE MULTIMODAL TRANSPORT BILL OF LADING",
+            "issued_subject_to": "UNCTAD / ICC Rules for Multimodal Transport Documents (ICC Publication 481)",
+            "document_number": "9A89A4B0030166223",
+            "fiata_logo": "FIATA",
+            "icc_logo": "ICC",
+            "page_indicator": "PAGE 1 OF 3",
+            "ch_code": "CH"
+          },
+          "consignor": {
+            "name": "Consignor Test GMBH",
+            "address": "Steuber Ports, 49591 South Whittier, Pitcairn Islands",
+            "phone": "(300) 453-6378",
+            "email": "Gerard_OHara@yahoo.com"
+          },
+          "consignee": {
+            "name": "Williamson - O'Hara",
+            "address": "Graham Glens, 93764-0627 Hemet, Saint Barthelemy"
+          },
+          "notify_address": {
+            "name": "Zieme, Nicolas and Tremblay",
+            "address": "Meaghan Estates, 88199 Baldwin Park, Malaysia",
+            "phone": "(612) 655-6676 x871",
+            "email": "Sophia_Ondricka55@gmail.com"
+          },
+          "place_of_receipt": {
+            "name": "Bogisich LLC"
+          },
+          "ocean_vessel": {
+            "name": "Rustic Concrete Tuna"
+          },
+          "port_of_loading": {
+            "name": "Will Group"
+          },
+          "port_of_discharge": {
+            "name": "Stanton, Frami and Cole"
+          },
+          "place_of_delivery": {
+            "name": "White Inc"
+          },
+          "goods_description_table": {
+            "columns": [
+              "Marks and numbers",
+              "Number and kind of packages",
+              "Description of goods",
+              "Gross Weight",
+              "Measurement"
+            ],
+            "rows": [
+              {
+                "Marks and numbers": "TSVUE",
+                "Number and kind of packages": "63,329,251 Sapiente quis officia aspernatur quia est enim.",
+                "Description of goods": "Iste omnis odio dolorum et harum quidem labore nemo. Non vitae molestias sed inventore quis veniam totam. Odit beatae consequatur ut quia. \\10425/! 3e8b5b1f-97e $6J[YNAP 9d33a9ce-f45 CN+DB'EG 31ff63bc-955 /N'0E3'J",
+                "Gross Weight": "397,164 kg",
+                "Measurement": "288,705 m^3"
+              },
+              {
+                "Marks and numbers": "LR?JX",
+                "Number and kind of packages": "761,882 Amet excepturi vero.",
+                "Description of goods": "Optio harum dolor dolor tempore repellat. Ut pariatur odit modi. Blanditiis et aut voluptas. :6;Ir].y 9c216d10-c15 J^?TS4P de01bf49-8c1 KDB@ZM@G 3f65d081-845 U,#ZBO[#",
+                "Gross Weight": "228,082 kg",
+                "Measurement": "559,710 m^3"
+              },
+              {
+                "Marks and numbers": "0V_#3",
+                "Number and kind of packages": "38,772,296 Perferendis ratione qui voluptatem explicabo.",
+                "Description of goods": "Consectetur temporibus inventore minima sit sapiente. Quas aut temporibus unde delectus illum et aut temporibus sed. Labore explicabo labore quo assumenda cumque cupiditate. i+}vf.nd 2d762662-289 J[GD&$MA 26462cab-98a 3ZFS>LAU 3fe658e0-b02 XOX]@>#B",
+                "Gross Weight": "414,288 kg",
+                "Measurement": "990,888 m^3"
+              },
+              {
+                "Marks and numbers": "AYCDK",
+                "Number and kind of packages": "14,950,157 Suscipit cupiditate atque vero eos quae architecto et.",
+                "Description of goods": "Et sint molestiae odit impedit suscipit omnis numquam. Ipsa dolor perspiciatis animi reprehenderit distinctio facere nemo. Maiores maiores nam. xKaWC./? c3fd5dde-f87 W=DFYHL? 300acef8-908 4,}}&M2 a39aed47-35a N2SJ1HJ}",
+                "Gross Weight": "708,151 kg",
+                "Measurement": "27,150 m^3"
+              },
+              {
+                "Marks and numbers": "ZRFJF",
+                "Number and kind of packages": "11,574,677 Sed officiis dolores molestias sed eveniet omnis.",
+                "Description of goods": "Maxime occaecati aliquam debitis quia omnis ea quo vero. Est cupiditate harum rerum velit et fugiat eum. Aperiam et vel est itaque quia corrupti dolor architecto. 7ESA,IC@ 1373b48d-549 L(PUB4ES ac97c35f-6de * LF,PV7 eb931f2-477 9%;;F0-\"",
+                "Gross Weight": "218,041 kg",
+                "Measurement": "502,011 m^3"
+              }
+            ]
+          },
+          "additional_information": {
+            "note": "PLEASE SEE ATTACHED RIDER FOR DETAILED DESCRIPTION OF GOODS",
+            "contractual_clauses": "Ea et qui et eos.",
+            "declaration_of_interest": {
+              "text": "Declaration of Interest of the consignor in timely delivery (Clause 6.2.)"
+            },
+            "declared_value": {
+              "amount": "43095 BMD"
+            },
+            "standard_conditions": {
+              "text": "The goods and instructions are accepted and dealt with subject to the Standard Conditions printed overleaf. Taken in charge in apparent good order and condition, unless otherwise noted herein, at the place of receipt for transport and delivery as mentioned above. One of these Multimodal Transport Bills of Lading must be surrendered duly endorsed in exchange for the goods. In Witness whereof the original Multimodal Transport Bills of Lading all of this tenor and date have been signed in the number stated below, one of which being accomplished the other(s) to be void."
+            }
+          },
+          "footer_information": {
+            "freight_amount": "41134 SOS",
+            "freight_payable_at": "Dundalk",
+            "place_and_date_of_issue": "Peoria 2022-10-08T22:49:42.695Z",
+            "cargo_insurance": {
+              "option": "Covered according to attached Policy"
+            },
+            "number_of_original_bl_s": "six",
+            "stamp_and_signature": {
+              "name": "Waters - Stark",
+              "address": "Anya Burgs, 10248 Sarasota, Pitcairn Islands",
+              "phone": "1-881-224-1308",
+              "email": "Callie45@yahoo.com"
+            },
+            "for_delivery_of_goods": {
+              "name": "Kunde - Pfannerstill",
+              "address": "Jast Underpass 35397 Bowie, Gambia",
+              "phone": "1-221-984-7234 x2396",
+              "email": "Marianna_Lowe@yahoo.com"
+            },
+            "liability_of_insured": {
+              "text": "Liability of the insured against goods on the said bill of lading are assured within the cover and limits of the liability insurance policy no 1 issued by 1"
+            }
+          }
+        }
+      }
+    }
+  },
+  "512px": {
+    "request_id": "e2d87392-c700-4eab-ada2-40d9be56a9de",
+    "status_code": 200,
+    "latency_seconds": 148.28,
+    "response": {
+      "request_id": "e2d87392-c700-4eab-ada2-40d9be56a9de",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:18:40.086205",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {
+        "detected_doc_type": "bill_of_lading",
+        "hint_doc_type": "other",
+        "hint_confidence": 0.0,
+        "fields": {
+          "document_header": {
+            "document_type": "FBL",
+            "description": "NEGOTIABLE MULTIMODAL TRANSPORT BILL OF LADING",
+            "icc_rules_reference": "Issued subject to UNTAD / ICC Rules for Multimodal Transport Documents (ICC Publication 481)",
+            "document_number": "SARIA-480000-146223",
+            "page_indicator": "PAGE 1 OF 3"
+          },
+          "consignor": {
+            "name": "Consignor Test GMBH",
+            "address": "Studer Ports\n49991 South Whiter\nPitcairn Islands",
+            "contact": {
+              "phone": "(300) 453-6378",
+              "email": "Ganard_OHanal@yahoo.com"
+            }
+          },
+          "consignee": {
+            "name": "Consigned to order of",
+            "address": "Williamson - O'Hara\nGraham Giana\n63794-0027 Harnet\nSaint Barthelemy"
+          },
+          "notify_address": {
+            "name": "Zame, Nicolas and Tremblay",
+            "address": "Mouaghan Estates\n88799 Baitan Park\nMalaysia",
+            "contact": {
+              "phone": "(812) 555-8878",
+              "email": "m711 Sophia_Ohrihout4@gmail.com"
+            }
+          },
+          "place_of_receipt": {
+            "name": "Bogasah LLC"
+          },
+          "ocean_vessel": {
+            "name": "Rustic Concrete Tuna"
+          },
+          "port_of_loading": {
+            "name": "Wil Group"
+          },
+          "port_of_discharge": {
+            "name": "Stanton, Frami and Cole"
+          },
+          "place_of_delivery": {
+            "name": "White Inn"
+          },
+          "goods_description_table": {
+            "columns": [
+              "Marks and numbers",
+              "Number and kind of packages",
+              "Description of goods",
+              "Gross Weight",
+              "Measurement"
+            ],
+            "rows": [
+              {
+                "marks_and_numbers": "TGVUE",
+                "number_and_kind_of_packages": "63,329,291 Sapientia quae officia aspernatur quae est animi.",
+                "description_of_goods": "Iste cernis quid dolorem et harum quidem laborum nemo.\nNon vitae molestias sed inventore quis veritatis totam.\nCohi berasi conscriptus et quid.\nVlad239\n3e8889-1187a BLUTNAP\n960Safone-M8-CH+DB EO\n319530c-499 IN 983U",
+                "gross_weight": "397,194 kg",
+                "measurement": "298,799 m³"
+              },
+              {
+                "marks_and_numbers": "LPTUX",
+                "number_and_kind_of_packages": "781,882 Amet excepturi vero.",
+                "description_of_goods": "Optio harum dolor dolor tempore repellat.\nUt pariatur odit modi.\nBlanditiis et aut voluptas.\n1.0.4 y\n8c2718088-815 F-7T34P\ndell16888-8c1 8783874890\n28650881-849 U-800238",
+                "gross_weight": "228,082 kg",
+                "measurement": "558,710 m³"
+              },
+              {
+                "marks_and_numbers": "OV JP3",
+                "number_and_kind_of_packages": "38,772,298 Perferendis ratione qui voluptatem explicabo.",
+                "description_of_goods": "Consectetur temporibus inventore minima et sapiente.\nQuae aut temporibus unde distinctus ilium et aut perferendis.\nLaudem expedita laborum quo assumenda sunt.\n207.145\n26765068-238 20024065A\n8485604-898 033-354-80\n2945000-800 030-001-08",
+                "gross_weight": "414,288 kg",
+                "measurement": "990,888 m³"
+              },
+              {
+                "marks_and_numbers": "AYCOK",
+                "number_and_kind_of_packages": "14,860,157 Quasi cupiditate aequa veritatis quae architecto et.",
+                "description_of_goods": "Et aut modi eaque cedit impedit sunt.\nQua quae quibusdam estem repreheendunt.\nMagna quibusdam nemo.\n0350323-032 Vv-0F78L7\n2028888-800 4.784C2\n4050849-756 820U-14L",
+                "gross_weight": "708,191 kg",
+                "measurement": "27,190 m³"
+              },
+              {
+                "marks_and_numbers": "ZHF JP",
+                "number_and_kind_of_packages": "11,874,677 Sed officia dolores molestias sed inventio.\n\n",
+                "description_of_goods": "Maxime occaecati aliquam debitis quae veritatis est quae vero.\nEst cupiditate harum rerum velit et fugiat.\nAperiam et aut est itaque quae corrupti dolor architecto.\n768A.788\n1378488-848 1.1808483\nac275288-848 7 U.PVT\n4680180-477 85L-152",
+                "gross_weight": "218,041 kg",
+                "measurement": "552,011 m³"
+              }
+            ]
+          },
+          "contractual_clauses": {
+            "text": "Ea et qui et eos.\naccording to the declaration of the consignor"
+          },
+          "declaration_of_interest": {
+            "text": "Declaration of interest of the consignor in timely delivery [Clause 8.2.]"
+          },
+          "declared_value": {
+            "text": "Declared value for ad valorem rate according to the declaration of the consignor [Clauses 7 and 8].",
+            "value": "4,000.000"
+          },
+          "freight_details": {
+            "freight_amount": "41124 906",
+            "freight_payable_at": "Dundalk",
+            "number_of_original_bl_s": "10"
+          },
+          "cargo_insurance": {
+            "insurance_covered": "Covered according to attached Policy"
+          },
+          "delivery_instructions": {
+            "address": "Runda - Phamnastil\nJest Underpass 35387 Bowa\nGambia",
+            "contact": {
+              "phone": "1-221-984-7234 4298",
+              "email": "Maranna_Lowe@yahoo.com"
+            }
+          },
+          "liability_of_insured": {
+            "text": "Liability of the insured against goods on the said bill of lading are assumed within the cover and limits of the liability insurance policy no 1 issued by 1"
+          },
+          "place_and_date_of_issue": {
+            "date": "Pretia 2022-10-08T22:49:42.896Z"
+          },
+          "stamp_and_signature": {
+            "name": "Waters - Stark",
+            "address": "Arya Burgo\n10248 Sanesota\nPitcairn Islands",
+            "contact": {
+              "phone": "1-881-234-1308",
+              "email": "Callet40@yahoo.com"
+            }
+          },
+          "additional_signature": {
+            "name": "Waters - Stark",
+            "address": "Arya Burgo\n10248 Sanesota\nPitcairn Islands",
+            "contact": {
+              "phone": "1-881-234-1308",
+              "email": "Callet40@yahoo.com"
+            }
+          },
+          "page_2_of_3": {
+            "document_number": "SARIA-480000-146223",
+            "page_indicator": "PAGE 2 OF 3"
+          },
+          "page_3_of_3": {
+            "document_number": "SARIA-480000-146223",
+            "page_indicator": "PAGE 3 OF 3"
+          }
+        }
+      }
+    }
+  },
+  "1024px": {
+    "request_id": "f8c69c5c-95e6-44af-8324-bf10c12cc1d9",
+    "status_code": 200,
+    "latency_seconds": 152.44,
+    "response": {
+      "request_id": "f8c69c5c-95e6-44af-8324-bf10c12cc1d9",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:18:44.997803",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {}
+    }
+  },
+  "2048px": {
+    "request_id": "fee4a12c-18c1-4bc5-b0c7-2efdc56193d8",
+    "status_code": 200,
+    "latency_seconds": 160.1,
+    "response": {
+      "request_id": "fee4a12c-18c1-4bc5-b0c7-2efdc56193d8",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:18:55.524133",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {}
+    }
+  },
+  "768px": {
+    "request_id": "2d3a8321-6dcd-4f25-be79-f73927ed37ff",
+    "status_code": 200,
+    "latency_seconds": 205.68,
+    "response": {
+      "request_id": "2d3a8321-6dcd-4f25-be79-f73927ed37ff",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:19:37.730908",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {
+        "detected_doc_type": "bill_of_lading",
+        "hint_doc_type": "other",
+        "hint_confidence": 0.0,
+        "fields": {
+          "document_header": {
+            "page_number": "PAGE 1 OF 3",
+            "document_type": "FBL",
+            "document_title": "NEGOTIABLE MULTIMODAL TRANSPORT BILL OF LADING",
+            "issuing_body": "ICC",
+            "document_number": "9A89A4B0030166223",
+            "rules_reference": "Issued subject to UNCTAD / ICC Rules for Multimodal Transport Documents (ICC Publication 481).",
+            "logos": [
+              "FIATA",
+              "ICC"
+            ]
+          },
+          "consignor": {
+            "name": "Consignor Test GmbH",
+            "address": "Steuber Ports, 49591 South Whistler, Pitcairn Islands",
+            "phone": "(300) 453-6378",
+            "email": "Gerard_OHara@yahoo.com"
+          },
+          "consignee": {
+            "name": "Williamson - O'Hara",
+            "address": "Graham Glens, 93764-0627 Hemet, Saint Barthelemy"
+          },
+          "notify_address": {
+            "name": "Zieme, Nicolas and Tremblay",
+            "address": "Meaghan Estates, 88199 Baldwin Park, Malaysia",
+            "phone": "(612) 655-6676 x871",
+            "email": "Sophia_Ondricka55@gmail.com"
+          },
+          "place_of_receipt": {
+            "name": "Bogisich LLC"
+          },
+          "ocean_vessel": {
+            "name": "Rustic Concrete Tuna"
+          },
+          "port_of_loading": {
+            "name": "Will Group"
+          },
+          "port_of_discharge": {
+            "name": "Stanton, Frami and Cole"
+          },
+          "place_of_delivery": {
+            "name": "White Inc"
+          },
+          "marks_and_numbers": [
+            "TSVUE",
+            "LR7JX",
+            "OV_#3",
+            "AYCDK",
+            "ZRFJF"
+          ],
+          "number_and_kind_of_packages": [
+            "63,329,251 Sapiente quis officia aspernatur quia est enim.",
+            "761,882 Amet excepturi vero.",
+            "38,772,296 Perferendis ratione qui voluptatem explicabo.",
+            "14,950,157 Suscipit cupiditate atque vero eos quae architecto et.",
+            "11,574,677 Sed officis dolores molestias sed eveniet omnis."
+          ],
+          "gross_weight": [
+            "397,164 kg",
+            "228,082 kg",
+            "414,288 kg",
+            "708,151 kg",
+            "218,041 kg"
+          ],
+          "measurement": [
+            "288,705 m³",
+            "559,710 m³",
+            "990,888 m³",
+            "27,150 m³",
+            "502,011 m³"
+          ],
+          "goods_description_note": "PLEASE SEE ATTACHED RIDER FOR DETAILED DESCRIPTION OF GOODS",
+          "contractual_clauses": "Ea et qui et eos.",
+          "declaration_of_interest": {
+            "text": "Declaration of Interest of the consignor in timely delivery (Clause 6.2.)"
+          },
+          "declared_value": {
+            "amount": "43096 BMD"
+          },
+          "freight_amount": {
+            "amount": "41134 SOS"
+          },
+          "freight_payable_at": {
+            "location": "Dundalk"
+          },
+          "place_and_date_of_issue": {
+            "location": "Peoria",
+            "date": "2022-10-08T22:49:42.695Z"
+          },
+          "cargo_insurance": {
+            "checkboxes": {
+              "not_covered": false,
+              "covered_according_to_attached_policy": true
+            }
+          },
+          "number_of_original_bl_s": "six",
+          "stamp_and_signature": {
+            "name": "Waters - Stark",
+            "address": "Any a Burgs, 10248 Sarasota, Pitcairn Islands",
+            "phone": "1-881-224-1308",
+            "email": "Callie45@yahoo.com"
+          },
+          "delivery_instructions": {
+            "text": "For delivery of goods please apply to: Kunde - Plannerstill, Jast Underpass 35397 Bowie, Gambia, 1-221-984-7234 x2395 Marianna_Lowe@yahoo.com"
+          },
+          "liability_of_insured": {
+            "text": "Liability of the insured against goods on the said bill of lading are assured within the cover and limits of the liability insurance policy no 1 issued by 1"
+          },
+          "standard_conditions_reference": "Standard Conditions (1995) governing the Negotiable FIATA MULTIMODAL TRANSPORT BILL OF LADING",
+          "standard_conditions": {
+            "sections": [
+              "Definitions",
+              "1. Applicability",
+              "2. Issuance of this FBL",
+              "3. Negotiability and title to the goods",
+              "4. Dangerous Goods and Indemnity",
+              "5. Description of Goods and Merchant's Packing and Inspection",
+              "6. Freight Forwarder's Liability",
+              "7. Paramount clauses",
+              "8. Limitation of Freight Forwarder's Liability",
+              "9. Applicability to Actions in Tort",
+              "10. Liability of Servants and other Persons",
+              "11. Method and Routes of Transportation",
+              "12. Delivery",
+              "13. Freight and Charges",
+              "14. Lien",
+              "15. General Average",
+              "16. Notice",
+              "17. Time Bar",
+              "18. Partial Invalidity",
+              "19. Jurisdiction and applicable law"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

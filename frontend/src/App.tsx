@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ThemeProvider } from './theme/ThemeProvider';
+import { usePollInFlightAnalyses } from './hooks/usePollInFlightAnalyses';
 import OcrPage from './components/ocr/OcrPage';
 import AnalysesListPage from './components/analyses/AnalysesListPage';
 import AnalysisDetailPage from './components/analyses/AnalysisDetailPage';
@@ -9,6 +10,10 @@ type View = 'ocr' | 'analyses-list' | 'analyses-detail';
 const App: React.FC = () => {
   const [view, setView] = useState<View>('ocr');
   const [selectedRequestId, setSelectedRequestId] = useState<string | null>(null);
+
+  // Mounted here (not inside any page) so a background analysis keeps getting
+  // polled no matter which view is currently showing.
+  usePollInFlightAnalyses();
 
   const openAnalysis = (requestId: string) => {
     setSelectedRequestId(requestId);

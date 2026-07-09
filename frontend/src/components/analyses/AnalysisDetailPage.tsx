@@ -1,5 +1,5 @@
-import React, { useEffect, useState } from 'react';
-import { api, ApiError, type RequestAnalyses } from '../../api/client';
+import React from 'react';
+import { useAnalysisDetail } from '../../hooks/useAnalysisDetail';
 import Card from '../ui/Card';
 import Button from '../ui/Button';
 import Spinner from '../ui/Spinner';
@@ -13,20 +13,7 @@ interface AnalysisDetailPageProps {
 }
 
 const AnalysisDetailPage: React.FC<AnalysisDetailPageProps> = ({ requestId, onBack }) => {
-  const [data,    setData]    = useState<RequestAnalyses | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [error,   setError]   = useState<string | null>(null);
-
-  useEffect(() => {
-    let cancelled = false;
-    setLoading(true);
-    setError(null);
-    api.getRequestAnalyses(requestId)
-      .then((res) => { if (!cancelled) setData(res); })
-      .catch((e) => { if (!cancelled) setError(e instanceof ApiError ? e.message : (e as Error).message); })
-      .finally(() => { if (!cancelled) setLoading(false); });
-    return () => { cancelled = true; };
-  }, [requestId]);
+  const { data, loading, error } = useAnalysisDetail(requestId);
 
   return (
     <div className="max-w-6xl mx-auto px-4 py-10">
@@ -45,9 +32,21 @@ const AnalysisDetailPage: React.FC<AnalysisDetailPageProps> = ({ requestId, onBa
       </div>
 
       {error && <InfoBox variant="red">{error}</InfoBox>}
+      {data?.status === 'failed' && (
+        <InfoBox variant="red">
+          Pipeline failed{data.error_message ? `: ${data.error_message}` : '.'}
+        </InfoBox>
+      )}
 
       {loading ? (
         <Card><Spinner label="Loading analysis…" /></Card>
+      ) : data?.status === 'processing' ? (
+        <Card>
+          <Spinner label="Still running in the background…" />
+          <p className="text-xs text-center text-brand-muted">
+            This updates automatically — feel free to navigate elsewhere and come back.
+          </p>
+        </Card>
       ) : data ? (
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 items-start">
           <PipelineResultCard

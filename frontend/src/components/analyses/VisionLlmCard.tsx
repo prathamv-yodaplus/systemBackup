@@ -1,5 +1,5 @@
 import React from 'react';
-import { type VisionLlmAnalysis } from '../../api/client';
+import { type VisionLlmAnalysis } from '../../service/types';
 import Card from '../ui/Card';
 import Badge from '../ui/Badge';
 import ExtractedFieldsPanel from '../ocr/ExtractedFieldsPanel';

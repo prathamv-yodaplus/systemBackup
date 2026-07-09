@@ -1,5 +1,5 @@
 import React from 'react';
-import { BASE } from '../../api/client';
+import { BASE } from '../../service/requestsApi';
 
 interface ImageGalleryProps {
   paths: string[];

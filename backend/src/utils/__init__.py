@@ -58,9 +58,12 @@ def load_prompt(key: str, ocr_text: str) -> str:
 def load_vision_prompt(doc_type_hint: str = "") -> str:
     config = _load_vision_yaml()
 
-    instruction = config["instruction"].format(
-        doc_type_list=", ".join(sorted(DOC_TYPES)),
-        doc_type_hint=doc_type_hint or "unknown",
+    instruction = config["instruction"].replace(
+        "{{doc_type_list}}",
+        ", ".join(sorted(DOC_TYPES))
+    ).replace(
+        "{{doc_type_hint}}",
+        doc_type_hint or "unknown"
     )
     schema_str  = json.dumps(config["json_schema"], indent=2, ensure_ascii=False)
     rules_block = "\n".join(f"- {r}" for r in config["rules"])

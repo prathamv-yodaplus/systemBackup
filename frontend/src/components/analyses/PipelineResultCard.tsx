@@ -1,5 +1,6 @@
 import React from 'react';
-import { BASE, type OcrPipelineAnalysis, type OcrV6PipelineAnalysis } from '../../api/client';
+import { BASE } from '../../service/requestsApi';
+import type { OcrPipelineAnalysis, OcrV6PipelineAnalysis } from '../../service/types';
 import Card from '../ui/Card';
 import Badge from '../ui/Badge';
 import ExtractedFieldsPanel from '../ocr/ExtractedFieldsPanel';

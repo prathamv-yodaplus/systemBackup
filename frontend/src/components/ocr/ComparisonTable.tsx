@@ -1,5 +1,5 @@
 import React from 'react';
-import type { ValidationResult, FieldValidation } from '../../api/client';
+import type { ValidationResult, FieldValidation } from '../../service/types';
 import Badge from '../ui/Badge';
 import { FIELD_CONFIG, type DocType } from '../../theme/tokens';
 

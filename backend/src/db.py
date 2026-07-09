@@ -20,6 +20,15 @@ def init_db():
                 created_at TEXT NOT NULL
             )
         """)
+
+        existing_request_cols = {row[1] for row in conn.execute("PRAGMA table_info(requests)").fetchall()}
+        new_request_columns = {
+            "status":        "TEXT",
+            "error_message": "TEXT",
+        }
+        for col, col_type in new_request_columns.items():
+            if col not in existing_request_cols:
+                conn.execute(f"ALTER TABLE requests ADD COLUMN {col} {col_type}")
         conn.execute("""
             CREATE TABLE IF NOT EXISTS ocr_results (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -85,8 +94,19 @@ def init_db():
 def insert_request(request_id: str):
     with get_conn() as conn:
         conn.execute(
-            "INSERT INTO requests (id, created_at) VALUES (?, ?)",
-            (request_id, datetime.utcnow().isoformat())
+            "INSERT INTO requests (id, created_at, status) VALUES (?, ?, ?)",
+            (request_id, datetime.utcnow().isoformat(), "processing")
+        )
+        conn.commit()
+
+
+def set_request_status(request_id: str, status: str, error_message: str | None = None):
+    """status is one of 'processing' | 'done' | 'failed'. Called once the background
+    pipeline task finishes (or raises) — this is what polling clients check for."""
+    with get_conn() as conn:
+        conn.execute(
+            "UPDATE requests SET status = ?, error_message = ? WHERE id = ?",
+            (status, error_message, request_id),
         )
         conn.commit()
 
@@ -115,6 +135,8 @@ def list_analyses():
             SELECT
                 r.id AS request_id,
                 r.created_at,
+                r.status,
+                r.error_message,
                 o.doc_type,
                 o.confidence_v3,
                 o.needs_llm_v3,

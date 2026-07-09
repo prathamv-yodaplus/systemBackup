@@ -1,0 +1,609 @@
+{
+  "4096px": {
+    "request_id": "924ff2b2-ca54-482f-aaac-86b5341dfb67",
+    "status_code": 200,
+    "latency_seconds": 21.79,
+    "response": {
+      "request_id": "924ff2b2-ca54-482f-aaac-86b5341dfb67",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:20:03.416160",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {}
+    }
+  },
+  "original": {
+    "request_id": "66248c23-c2a4-4405-bbce-a910ed359910",
+    "status_code": 200,
+    "latency_seconds": 147.01,
+    "response": {
+      "request_id": "66248c23-c2a4-4405-bbce-a910ed359910",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:22:08.011637",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {
+        "detected_doc_type": "bill_of_lading",
+        "hint_doc_type": "other",
+        "hint_confidence": 0.0,
+        "fields": {
+          "document_header": {
+            "carrier": "ORIENT OVERSEAS CONTAINER LINE",
+            "document_type": "BILL OF LADING",
+            "original": true,
+            "booking_no": "2545610150",
+            "bill_of_lading_no": "OOLU2545610150",
+            "export_references": "RATE FOLDER 00029617"
+          },
+          "shipper_exporter": {
+            "name": "PT. STAR RUBBER",
+            "address": "JL. TRANS KALIMANTAN KM 16, DESA JAWA TENGAH KEC. SUNGAI AMBAWANG, KAB. KUBU RAYA 78393 PO BOX 7864, KALIMANTAN"
+          },
+          "consignee": {
+            "name": "TO ORDER"
+          },
+          "notify_party": {
+            "name": "SHANDONG LINGLONG TYRE CO LTD",
+            "address": "NO 777 JINLONG ROAD, ZHAOYUAN CITY, SHANDONG, CHINA 265406",
+            "tel": "86-535-8246980"
+          },
+          "pre_carriage_by": "SINGAPORE",
+          "place_of_receipt": "PONTIANAK, INDONESIA",
+          "vessel_voyage_flag": "PAC BANDA V.5684W",
+          "port_of_loading": "PONTIANAK, INDONESIA",
+          "port_of_discharge": "QINGDAO, CHINA",
+          "place_of_delivery": "QINGDAO, CHINA",
+          "type_of_movement": "FCL / FCL",
+          "originals_to_be_released_at": "JAKARTA",
+          "particulars_declared_by_shipper": {
+            "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+            "gross_weight": "/20GP/",
+            "measurement": "/20GP/"
+          },
+          "cargo_details": {
+            "containers": [
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1362721 /OOLCAL8882",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1313331 /OOLCAL8886",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1150698 /OOLCAL8894",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1135456 /OOLCAL8823",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1031338 /OOLCAL8887",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1248508 /OOLCAL8829",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1134110 /OOLCAL8821",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1083630 /OOLCAL8827",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU3038692 /OOLCAL8885",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU2909881 /OOLCAL8899",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "CRSU1436079 /OOLCAL8822",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "TGHU1840055 /OOLCAL8884",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "TCKU3447924 /OOLCAL8826",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1204222 /OOLCAL8892",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU2911092 /OOLCAL8835",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1946936 /OOLCAL8825",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU1758950 /OOLCAL8828",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              },
+              {
+                "cntr_nos_wseal_nos_mark_numbers": "OOLU3003530 /OOLCAL8881",
+                "quantity": "16",
+                "description_of_goods": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": "/20GP/"
+              }
+            ]
+          },
+          "freight_charges": {
+            "freight_and_charges_payable_at_by": "",
+            "service_contract_no": "1",
+            "doc_form_no": "1",
+            "commodity_code": "",
+            "freight_terms": "OCEAN FREIGHT PREPAID",
+            "total_no_of_containers_packages": "25 CONTAINER(S)/PACKAGE(S)",
+            "destination_charges": "COLLECT PER LINE TARIFF, AND TO BE COLLECTED FROM THE PARTY WHO LAWFULLY DEMANDS DELIVERY OF THE CARGO.",
+            "shipper_load_and_count": "CONTAINER(S) SEALED BY SHIPPER"
+          },
+          "cargo_summary": {
+            "sir": "SIR 20",
+            "stp_rp": "STP-RP/13-0742C",
+            "produce_of": "INDONESIA",
+            "quantity": "400",
+            "description": "400 UNITS SHRINKWRAPPED @ 36 BALES = 14,400 BALES CONTAINING @ 35 KILOS / BALE = 25 X 20\" STANDARD INDONESIAN RUBBER 20 QUANTITY : 504 MTS",
+            "gross_weight": "514000.000KGS",
+            "net_weight": "504000.000KGS"
+          },
+          "destination_office": {
+            "name": "ON BEHALF OF SRI TRANG INTERNATIONAL PTE LTD",
+            "address": "OOCL (CHINA) LTD. 41/F, QINGDAO INTERNATIONAL FINANCE CENTER, NO. 59, HONG KONG MID ROAD, QINGDAO, SHANDONG 266071 CHINA.",
+            "phone": "(86) 532-80976900"
+          },
+          "vessel_details": {
+            "vessel": "PAC BANDA V.",
+            "voyage": "5684W",
+            "b_l_no": "OOLU2545610150"
+          },
+          "shipped_on_board": {
+            "vessel": "PAC BANDA V.5684 W",
+            "port": "PONTIANAK, INDONESIA",
+            "intended_to_connect": "MV APL RAFFLES V.004 E OR SUBSTITUTE VESSEL"
+          },
+          "signature": {
+            "signed_by": "L. Shen",
+            "agent_for": "ORIENT OVERSEAS CONTAINER LINE, AS CARRIER"
+          },
+          "dates": {
+            "date_cargo_received": "12 APR 2014",
+            "date Laden_on_board": "12 APR 2014"
+          }
+        }
+      }
+    }
+  },
+  "512px": {
+    "request_id": "e4c2734f-0aba-45a2-8c09-233768589da0",
+    "status_code": 200,
+    "latency_seconds": 313.71,
+    "response": {
+      "request_id": "e4c2734f-0aba-45a2-8c09-233768589da0",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:25:03.562404",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {}
+    }
+  },
+  "768px": {
+    "request_id": "e2dbc65e-a586-4385-af13-c1b8f7c51a96",
+    "status_code": 200,
+    "latency_seconds": 438.33,
+    "response": {
+      "request_id": "e2dbc65e-a586-4385-af13-c1b8f7c51a96",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:27:08.368274",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {}
+    }
+  },
+  "2048px": {
+    "request_id": "7f4e1c70-85ba-45a7-89f1-eeb8a3bafaeb",
+    "status_code": 200,
+    "latency_seconds": 443.22,
+    "response": {
+      "request_id": "7f4e1c70-85ba-45a7-89f1-eeb8a3bafaeb",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:27:16.064963",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {}
+    }
+  },
+  "1024px": {
+    "request_id": "eb88e04d-17d0-4b46-91f7-6514a9948bd6",
+    "status_code": 200,
+    "latency_seconds": 482.83,
+    "response": {
+      "request_id": "eb88e04d-17d0-4b46-91f7-6514a9948bd6",
+      "doc_type": "other",
+      "updated_at": "2026-07-08T05:27:53.443934",
+      "ocr_v3": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "matrices": []
+      },
+      "ocr_v6": {
+        "ocr_text": null,
+        "extracted_fields": {},
+        "confidence": null,
+        "needs_llm": false,
+        "images": [],
+        "tables": [],
+        "matrices": []
+      },
+      "vision_llm": {
+        "detected_doc_type": "bill_of_lading",
+        "hint_doc_type": "other",
+        "hint_confidence": 0.0,
+        "fields": {
+          "document_header": {
+            "carrier": "ORIENT OVERSEAS CONTAINER LINE",
+            "document_type": "ORIGINAL BILL OF LADING",
+            "bill_of_lading_no": "OOLU2545610150"
+          },
+          "booking_details": {
+            "booking_no": "2545610150",
+            "rate_folder": "00029617"
+          },
+          "shipper": {
+            "name": "PT. STAR RUBBER",
+            "address": "JL. TRANS KALIMANTAN KM 16, DESA JAWA TENGAH KEC. SUNGAI AMBAWANG, KAB. KUBU RAYA 78393 PO BOX 7864, KALIMANTAN"
+          },
+          "consignee": {
+            "name": "TO ORDER"
+          },
+          "notify_party": {
+            "name": "SHANDONG LINGLONG TYRE CO LTD",
+            "address": "NO 777 JINLONG ROAD, ZHAOYUAN CITY, SHANDONG, CHINA 265406",
+            "tel": "86-535-8246980"
+          },
+          "vessel_and_voyage": {
+            "vessel": "PAC BANDA V.5684W",
+            "voyage": "5684W"
+          },
+          "port_of_loading": "PONTIANAK, INDONESIA",
+          "port_of_discharge": "QINGDAO, CHINA",
+          "place_of_receipt": "PONTIANAK, INDONESIA",
+          "place_of_delivery": "QINGDAO, CHINA",
+          "loading_port_terminal": "JAKARTA",
+          "type_of_movement": "FCL / FCL",
+          "description_of_goods": {
+            "items": [
+              {
+                "container_no": "OOLU1362721",
+                "mark_and_numbers": "/OOLCAL8882",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1313331",
+                "mark_and_numbers": "/OOLCAL8886",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1150698",
+                "mark_and_numbers": "/OOLCAL8894",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1135456",
+                "mark_and_numbers": "/OOLCAL8823",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1031338",
+                "mark_and_numbers": "/OOLCAL8887",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1248508",
+                "mark_and_numbers": "/OOLCAL8829",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1134110",
+                "mark_and_numbers": "/OOLCAL8821",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1083630",
+                "mark_and_numbers": "/OOLCAL8827",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU3038692",
+                "mark_and_numbers": "/OOLCAL8885",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU2909881",
+                "mark_and_numbers": "/OOLCAL8899",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "CRSU1436079",
+                "mark_and_numbers": "/OOLCAL8822",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "TGHU1840055",
+                "mark_and_numbers": "/OOLCAL8884",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "TCKU3447924",
+                "mark_and_numbers": "/OOLCAL8826",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1204222",
+                "mark_and_numbers": "/OOLCAL8892",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU2911092",
+                "mark_and_numbers": "/OOLCAL8835",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1946936",
+                "mark_and_numbers": "/OOLCAL8825",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU1758950",
+                "mark_and_numbers": "/OOLCAL8828",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              },
+              {
+                "container_no": "OOLU3003530",
+                "mark_and_numbers": "/OOLCAL8881",
+                "quantity": "16",
+                "description": "SHRINK WRAPPED/FCL / FCL",
+                "gross_weight": "/20GP/",
+                "measurement": ""
+              }
+            ]
+          },
+          "total_cargo_details": {
+            "total_units": "400",
+            "description": "400 UNITS SHRINKWRAPPED @ 36",
+            "net_weight": "504000.000KGS",
+            "gross_weight": "514000.000KGS",
+            "product": "STANDARD INDONESIAN RUBBER 20",
+            "quantity": "504 MTS"
+          },
+          "freight_details": {
+            "freight_terms": "OCEAN FREIGHT PREPAID",
+            "total_containers": "25 CONTAINER(S)/PACKAGE(S)",
+            "charges": "COLLECT PER LINE TARIFF, AND TO BE COLLECTED FROM THE PARTY WHO LAWFULLY DEMANDS DELIVERY OF THE CARGO.",
+            "shipper_load_and_count": "SHIPPER LOAD AND COUNT, CONTAINER(S) SEALED BY SHIPPER"
+          },
+          "carrier_information": {
+            "carrier_name": "ORIENT OVERSEAS CONTAINER LINE, AS CARRIER",
+            "agent_name": "PT KARANA LINE",
+            "agent_signature": "L. Sher",
+            "agent_title": "as agent for ORIENT OVERSEAS CONTAINER LINE, AS CARRIER"
+          },
+          "date_details": {
+            "date_cargo_received": "12 APR 2014",
+            "date Laden_on_board": "12 APR 2014",
+            "date_dated": "12 APR 2014"
+          },
+          "additional_notes": {
+            "notice_1": "For carriage to or from the United States of America: (i) Clauses 4 and 23 on the reverse side thereof limit the Carrier's liability to a maximum of U.S. $500 per package or customary freight unit by virtue of interpretation of the U.S. Carriage of Goods by Sea Act ('COGSA'), unless the Merchant declares a higher cargo value before and pays the Carrier's additional freight charges, and (ii) if carried on deck of Merchant's ship, as to goods inherent in such carriage but in all other respects subject to the provisions of COGSA.",
+            "notice_2": "Use Clause 23 on the reverse side thereof. Notice to Endorsers and/or Holder under Transfers.",
+            "notice_3": "If Goods carried on deck of Merchant's ship, without responsibility for loss or damage whatsoever caused."
+          },
+          "legal_disclaimer": {
+            "declared_cargo_value_usd": "Declared Cargo Value USD",
+            "merchant_warning": "If Merchant enters a value, Carrier's Limitation of Liability shall not apply and the ad valorem rate will be charged."
+          },
+          "destination_office_address": {
+            "office_name": "OCL (CHINA) LTD.",
+            "address": "41/F, QINGDAO INTERNATIONAL FINANCE CENTER, NO. 59, HONG KONG MID ROAD, QINGDAO, SHANDONG 266071 CHINA.",
+            "phone": "(86) 532-80976900"
+          },
+          "shipper_details": {
+            "shipper_name": "ON BEHALF OF SRI TRANG INTERNATIONAL PTE LTD",
+            "shipment_details": "SHIPPED ON BOARD PAC BANDA V. 5684 W AT PONTIANAK, INDONESIA INTENDED TO CONNECT TO MV APL RAFFLES V.004 E OR SUBSTITUTE VESSEL"
+          }
+        }
+      }
+    }
+  }
+}

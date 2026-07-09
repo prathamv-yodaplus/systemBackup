@@ -1,5 +1,5 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { api, type AnalysisSummary } from '../../api/client';
+import React, { useMemo, useState } from 'react';
+import { useAnalysesList } from '../../hooks/useAnalysesList';
 import Card from '../ui/Card';
 import Button from '../ui/Button';
 import Badge from '../ui/Badge';
@@ -20,25 +20,17 @@ function confidenceCell(value: number | null) {
   );
 }
 
+function statusCell(status: string, errorMessage: string | null) {
+  if (status === 'processing') return <Badge variant="gold">Processing…</Badge>;
+  if (status === 'failed') return <Badge variant="red">{errorMessage ? `Failed: ${errorMessage}` : 'Failed'}</Badge>;
+  return <Badge variant="green">Done</Badge>;
+}
+
 const AnalysesListPage: React.FC<AnalysesListPageProps> = ({ onSelect }) => {
-  const [rows,       setRows]       = useState<AnalysisSummary[]>([]);
-  const [loading,    setLoading]    = useState(true);
-  const [error,      setError]      = useState<string | null>(null);
+  const { rows, loading, error, refresh } = useAnalysesList();
   const [sortKey,    setSortKey]    = useState<SortKey>('created_at');
   const [sortDir,    setSortDir]    = useState<'asc' | 'desc'>('desc');
   const [showPanel,  setShowPanel]  = useState(false);
-
-  const refresh = () => {
-    setLoading(true);
-    return api.listAnalyses()
-      .then((data) => setRows(data))
-      .catch((e) => setError((e as Error).message))
-      .finally(() => setLoading(false));
-  };
-
-  useEffect(() => {
-    refresh();
-  }, []);
 
   const handleAnalysisDone = (requestId: string) => {
     setShowPanel(false);
@@ -122,6 +114,7 @@ const AnalysesListPage: React.FC<AnalysesListPageProps> = ({ onSelect }) => {
                     </th>
                   ))}
                   <th className="px-4 py-3 text-left font-semibold whitespace-nowrap">Vision LLM</th>
+                  <th className="px-4 py-3 text-left font-semibold whitespace-nowrap">Status</th>
                 </tr>
               </thead>
               <tbody>
@@ -145,6 +138,7 @@ const AnalysesListPage: React.FC<AnalysesListPageProps> = ({ onSelect }) => {
                     <td className="px-4 py-2.5">
                       {row.has_vision_llm ? <Badge variant="green">Yes</Badge> : <Badge variant="gray">No</Badge>}
                     </td>
+                    <td className="px-4 py-2.5">{statusCell(row.status, row.error_message)}</td>
                   </tr>
                 ))}
               </tbody>

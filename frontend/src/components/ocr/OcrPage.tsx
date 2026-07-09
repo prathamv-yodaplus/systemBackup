@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
-import { api, ApiError, type UploadResult, type ValidationResult } from '../../api/client';
-import { type DocType, FIELD_CONFIG } from '../../theme/tokens';
+import React from 'react';
+import { useOcrFlow } from '../../hooks/useOcrFlow';
+import { type OcrStep } from '../../store/ocrFlowStore';
+import { FIELD_CONFIG } from '../../theme/tokens';
 import Card from '../ui/Card';
 import Button from '../ui/Button';
 import InfoBox from '../ui/InfoBox';
@@ -11,9 +12,7 @@ import ManualEntryForm from './ManualEntryForm';
 import ComparisonTable from './ComparisonTable';
 import ExtractedFieldsPanel from './ExtractedFieldsPanel';
 
-type Step = 'select' | 'upload' | 'processing' | 'entry' | 'validating' | 'results';
-
-const STEP_LABELS: Record<Step, string> = {
+const STEP_LABELS: Record<OcrStep, string> = {
   select:     '1. Select Document Type',
   upload:     '2. Upload Document',
   processing: '2. Running OCR…',
@@ -23,69 +22,12 @@ const STEP_LABELS: Record<Step, string> = {
 };
 
 const OcrPage: React.FC = () => {
-  const [step,       setStep]       = useState<Step>('select');
-  const [docType,    setDocType]    = useState<DocType | null>(null);
-  const [file,       setFile]       = useState<File | null>(null);
-  const [requestId,  setRequestId]  = useState<string | null>(null);
-  const [ocrResult,  setOcrResult]  = useState<UploadResult | null>(null);
-  const [userFields, setUserFields] = useState<Record<string, string>>({});
-  const [validation, setValidation] = useState<ValidationResult | null>(null);
-  const [error,      setError]      = useState<string | null>(null);
-  const [errorHints, setErrorHints] = useState<string[]>([]);
-
-  const setField = (key: string, value: string) =>
-    setUserFields((prev) => ({ ...prev, [key]: value }));
-
-  const canUpload   = !!docType && !!file;
-  const canValidate = docType
-    ? FIELD_CONFIG[docType].every((f) => userFields[f.key]?.trim())
-    : false;
-
-  const handleUpload = async () => {
-    if (!docType || !file) return;
-    setError(null);
-    setErrorHints([]);
-    setStep('processing');
-    try {
-      const { request_id } = await api.createRequest();
-      setRequestId(request_id);
-      const result = await api.uploadDocument(request_id, docType, file);
-      setOcrResult(result);
-      setStep('entry');
-    } catch (e) {
-      setError((e as Error).message);
-      setErrorHints(e instanceof ApiError ? e.hints : []);
-      setStep('upload');
-    }
-  };
-
-  const handleValidate = async () => {
-    if (!requestId || !canValidate) return;
-    setError(null);
-    setErrorHints([]);
-    setStep('validating');
-    try {
-      const result = await api.validateFields(requestId, userFields);
-      setValidation(result);
-      setStep('results');
-    } catch (e) {
-      setError((e as Error).message);
-      setErrorHints(e instanceof ApiError ? e.hints : []);
-      setStep('entry');
-    }
-  };
-
-  const handleReset = () => {
-    setStep('select');
-    setDocType(null);
-    setFile(null);
-    setRequestId(null);
-    setOcrResult(null);
-    setUserFields({});
-    setValidation(null);
-    setError(null);
-    setErrorHints([]);
-  };
+  const {
+    step, docType, file, ocrResult, userFields, validation, error, errorHints,
+    canUpload, canValidate,
+    setDocType, setFile, setField, setStep,
+    handleUpload, handleValidate, handleReset, backToUpload,
+  } = useOcrFlow();
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-10">
@@ -96,7 +38,7 @@ const OcrPage: React.FC = () => {
 
       <div className="flex items-center gap-2 mb-5 text-xs font-semibold text-brand-muted">
         {(['select', 'upload', 'entry', 'results'] as const).map((s, i) => {
-          const stepOrder: Step[] = ['select', 'upload', 'processing', 'entry', 'validating', 'results'];
+          const stepOrder: OcrStep[] = ['select', 'upload', 'processing', 'entry', 'validating', 'results'];
           const currentIdx = stepOrder.indexOf(step);
           const sIdx = stepOrder.indexOf(s);
           const done   = sIdx < currentIdx;
@@ -155,7 +97,7 @@ const OcrPage: React.FC = () => {
       {step === 'processing' && (
         <Card>
           <Spinner label="Running OCR on your document…" />
-          <p className="text-xs text-center text-brand-muted">This usually takes 3–8 seconds.</p>
+          <p className="text-xs text-center text-brand-muted">This can take anywhere from a few seconds to a few minutes.</p>
         </Card>
       )}
 
@@ -176,7 +118,7 @@ const OcrPage: React.FC = () => {
 
             {isTradeDoc ? (
               <div className="flex justify-between">
-                <Button variant="ghost" onClick={() => { setStep('upload'); setOcrResult(null); }}>← Re-upload</Button>
+                <Button variant="ghost" onClick={backToUpload}>← Re-upload</Button>
                 <Button variant="secondary" onClick={handleReset}>Start New →</Button>
               </div>
             ) : (
@@ -186,7 +128,7 @@ const OcrPage: React.FC = () => {
                   All fields are required. Validation uses fuzzy matching so minor formatting differences are handled automatically.
                 </InfoBox>
                 <div className="flex justify-between mt-5">
-                  <Button variant="ghost" onClick={() => { setStep('upload'); setOcrResult(null); }}>← Re-upload</Button>
+                  <Button variant="ghost" onClick={backToUpload}>← Re-upload</Button>
                   <Button disabled={!canValidate} onClick={handleValidate}>Validate →</Button>
                 </div>
               </Card>

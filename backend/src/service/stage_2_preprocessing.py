@@ -157,12 +157,18 @@ async def detect_and_crop_document(
     request_id: str,
     image_path: str,
     pipeline: str,
+    page: int = 0,
 ) -> list[PreprocessResult]:
     """
     Common front-end for every OCR pipeline variant: preprocess the full upload,
     run YOLO to isolate the document from background clutter, save each detected
-    crop (plus the full image as crop_000) under data/{request_id}/{pipeline}/,
+    crop (plus the full image as crop_000) under data/{request_id}/{pipeline}/page_{page}/,
     and preprocess each crop (grayscale + CLAHE) ready for OCR.
+
+    `page` distinguishes a multi-page PDF's pages from one another — each page is
+    rendered to its own image upstream and run through this front-end separately,
+    landing in its own page_{page} subfolder. A plain (non-PDF) image upload is
+    just the page=0 case.
 
     Every pipeline should call this before running its own OCR/extraction engine
     on the resulting crops — that way all pipelines see the same detected document
@@ -171,33 +177,33 @@ async def detect_and_crop_document(
     pre_full = await asyncio.to_thread(
         preprocess_before_detection,
         source=image_path,
-        save_dir=str(full_steps_dir(request_id, pipeline)),
+        save_dir=str(full_steps_dir(request_id, pipeline, page)),
     )
-    logger.debug("PREPROCESS_FULL[%s]  steps=%s  shape=%s→%s  time=%dms",
-                 pipeline, pre_full.steps_applied, pre_full.input_shape, pre_full.output_shape, pre_full.total_ms)
+    logger.debug("PREPROCESS_FULL[%s]  page=%d  steps=%s  shape=%s→%s  time=%dms",
+                 pipeline, page, pre_full.steps_applied, pre_full.input_shape, pre_full.output_shape, pre_full.total_ms)
 
     detections = await asyncio.to_thread(
         detector.detect, pre_full.image,
-        str(detection_vis_path(request_id, pipeline)),
+        str(detection_vis_path(request_id, pipeline, page)),
     )
     boxes      = detector.filter_detections(detections)
     yolo_crops = detector.crop_objects(pre_full.image, boxes)
     crops      = [pre_full.image] + yolo_crops  # crop_000 is always the full image
-    logger.info("DETECT[%s]  objects=%d  yolo_crops=%d  total_crops=%d",
-                pipeline, len(boxes), len(yolo_crops), len(crops))
+    logger.info("DETECT[%s]  page=%d  objects=%d  yolo_crops=%d  total_crops=%d",
+                pipeline, page, len(boxes), len(yolo_crops), len(crops))
 
     for i, crop in enumerate(crops):
-        save_crop(request_id, pipeline, i, crop)
+        save_crop(request_id, pipeline, i, crop, page)
 
     async def _preprocess_crop(crop_img: np.ndarray, idx: int):
         return await asyncio.to_thread(
             preprocess_after_crop,
             source=crop_img,
-            save_dir=str(crop_steps_dir(request_id, pipeline, idx)),
+            save_dir=str(crop_steps_dir(request_id, pipeline, idx, page)),
             save_output=True,
-            output_path=str(crop_preprocessed_path(request_id, pipeline, idx)),
+            output_path=str(crop_preprocessed_path(request_id, pipeline, idx, page)),
         )
 
     pre_results = await asyncio.gather(*[_preprocess_crop(c, i) for i, c in enumerate(crops)])
-    logger.debug("PREPROCESS[%s]  crops=%d", pipeline, len(pre_results))
+    logger.debug("PREPROCESS[%s]  page=%d  crops=%d", pipeline, page, len(pre_results))
     return pre_results

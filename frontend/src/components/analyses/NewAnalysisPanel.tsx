@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { api, ApiError } from '../../api/client';
+import { useRunFullAnalysis } from '../../hooks/useRunFullAnalysis';
 import { type DocType } from '../../theme/tokens';
 import Card from '../ui/Card';
 import Button from '../ui/Button';
@@ -18,26 +18,13 @@ interface NewAnalysisPanelProps {
 const NewAnalysisPanel: React.FC<NewAnalysisPanelProps> = ({ onDone, onCancel }) => {
   const [docType, setDocType] = useState<DocType | null>(null);
   const [file,     setFile]     = useState<File | null>(null);
-  const [running,  setRunning]  = useState(false);
-  const [error,     setError]     = useState<string | null>(null);
-  const [errorHints, setErrorHints] = useState<string[]>([]);
+  const { running, error, errorHints, run } = useRunFullAnalysis();
 
   const canRun = !!docType && !!file && !running;
 
-  const handleRun = async () => {
+  const handleRun = () => {
     if (!docType || !file) return;
-    setError(null);
-    setErrorHints([]);
-    setRunning(true);
-    try {
-      const { request_id } = await api.createRequest();
-      await api.runAllPipelines(request_id, docType, file);
-      onDone(request_id);
-    } catch (e) {
-      setError((e as Error).message);
-      setErrorHints(e instanceof ApiError ? e.hints : []);
-      setRunning(false);
-    }
+    run(docType, file, onDone);
   };
 
   return (
@@ -57,8 +44,10 @@ const NewAnalysisPanel: React.FC<NewAnalysisPanelProps> = ({ onDone, onCancel })
 
       {running ? (
         <>
-          <Spinner label="Running v3, v6, and the vision LLM in parallel…" />
-          <p className="text-xs text-center text-brand-muted">This is slower than a single pipeline — usually 15–30 seconds.</p>
+          <Spinner label="Starting analysis…" />
+          <p className="text-xs text-center text-brand-muted">
+            The pipeline runs in the background
+          </p>
         </>
       ) : (
         <>

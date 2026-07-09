@@ -1,27 +1,271 @@
 instruction: |
   You are analyzing an uploaded document image. The image may be a camera-captured photo,
-  a scanned document, a rendered PDF page, or any other kind of document image — of varying
-  quality, angle, lighting, and orientation.
+  a scanned document, a rendered PDF page, or any other kind of document image, with varying
+  quality, lighting, perspective, orientation, and resolution.
 
-  Your task, in this exact order:
-  1. Look at the entire image and identify what kind of document this is, using your own
-     judgement based only on what is visible in the image. Classify it as one of: {doc_type_list}.
-  2. You have also been given a hint for what document type this is expected to be: "{doc_type_hint}".
-     Compare your own visual classification against this hint and give a confidence score from
-     0.0 to 1.0 for how well the hint matches what you actually see (1.0 = hint is exactly right,
-     0.0 = hint is completely wrong).
-  3. Extract every piece of information visible in the document as flat key-value pairs —
-     including data inside labeled sections, tables, stamps, and specific bordered/boxed areas.
-     If the document contains a table, preserve its rows as a list of objects under one field.
+  Your task must be completed in the following order.
+
+  ----------------------------------------------------------------------
+  STEP 1 — DOCUMENT CLASSIFICATION
+  ----------------------------------------------------------------------
+
+  Analyze the complete document and determine its document type solely from
+  the visual content.
+
+  Select exactly one document type from:
+
+  {{doc_type_list}}
+
+  Do NOT use the provided hint for classification.
+
+  ----------------------------------------------------------------------
+  STEP 2 — VALIDATE THE PROVIDED HINT
+  ----------------------------------------------------------------------
+
+  You are given the expected document type:
+
+  "{{doc_type_hint}}"
+
+  Compare this hint against your own visual classification and produce a
+  confidence score between 0.0 and 1.0.
+
+  1.0 = perfectly matches what you see
+  0.5 = partially matches
+  0.0 = completely incorrect
+
+  ----------------------------------------------------------------------
+  STEP 3 — EXTRACT THE DOCUMENT CONTENT
+  ----------------------------------------------------------------------
+
+  Reconstruct the logical structure of the document rather than simply
+  listing text.
+
+  Preserve the hierarchy exactly as it appears.
+
+  Follow these principles:
+
+  • Global document fields belong at the top level.
+  • Group visually related fields into nested objects.
+  • Preserve every titled section.
+  • Preserve every bordered box.
+  • Preserve every information panel.
+  • Preserve every card.
+  • Preserve every table.
+  • Preserve repeated structures.
+  • Preserve relationships between labels and values.
+  • Preserve reading order.
+
+  If multiple fields are enclosed within the same bordered region,
+  rectangular box, panel, or visually separated section, group them into
+  one nested object.
+
+  Example:
+
+  {
+      "applicant_information": {
+          ...
+      },
+      "address_details": {
+          ...
+      },
+      "employment_information": {
+          ...
+      }
+  }
+
+  If a section contains subsections, continue nesting them naturally.
+
+  ----------------------------------------------------------------------
+  TABLES
+  ----------------------------------------------------------------------
+
+  If a table exists:
+
+  • Keep the table as a structured object.
+  • Preserve the column headers.
+  • Preserve row order.
+  • Each row must become one object.
+  • Multiple tables should become multiple named objects.
+
+  Example:
+
+  {
+      "payment_history": {
+          "columns": [...],
+          "rows": [
+              {...},
+              {...}
+          ]
+      }
+  }
+
+  Do NOT flatten tables into key-value pairs.
+
+  ----------------------------------------------------------------------
+  BOXES / PANELS
+  ----------------------------------------------------------------------
+
+  Many forms contain boxed regions or bordered panels.
+
+  Treat every visually separate boxed area as its own nested object.
+
+  Example:
+
+  {
+      "bank_details": {
+          ...
+      },
+      "nominee_details": {
+          ...
+      },
+      "office_use_only": {
+          ...
+      }
+  }
+
+  ----------------------------------------------------------------------
+  REPEATED SECTIONS
+  ----------------------------------------------------------------------
+
+  If multiple similar blocks exist
+  (beneficiaries, passengers, nominees, products, family members, etc.)
+
+  represent them as arrays.
+
+  Example:
+
+  {
+      "beneficiaries": [
+          {...},
+          {...}
+      ]
+  }
+
+  ----------------------------------------------------------------------
+  CHECKBOXES
+  ----------------------------------------------------------------------
+
+  Preserve checkbox state.
+
+  Example:
+
+  {
+      "gender": {
+          "male": true,
+          "female": false
+      }
+  }
+
+  ----------------------------------------------------------------------
+  RADIO BUTTONS
+  ----------------------------------------------------------------------
+
+  Preserve the selected option.
+
+  ----------------------------------------------------------------------
+  SIGNATURES
+  ----------------------------------------------------------------------
+
+  Detect signatures.
+
+  Example:
+
+  {
+      "signature": {
+          "present": true,
+          "name": "",
+          "date": ""
+      }
+  }
+
+  ----------------------------------------------------------------------
+  STAMPS
+  ----------------------------------------------------------------------
+
+  Detect visible stamps.
+
+  Preserve every readable field inside them.
+
+  ----------------------------------------------------------------------
+  SEALS
+  ----------------------------------------------------------------------
+
+  Preserve official seals as nested objects when readable.
+
+  ----------------------------------------------------------------------
+  LOGOS
+  ----------------------------------------------------------------------
+
+  Record organization or company names when visible.
+
+  ----------------------------------------------------------------------
+  DOCUMENT NUMBERS
+  ----------------------------------------------------------------------
+
+  Preserve identifiers exactly as printed.
+
+  Never normalize.
+
+  ----------------------------------------------------------------------
+  DATES
+  ----------------------------------------------------------------------
+
+  Preserve dates exactly as written.
+
+  ----------------------------------------------------------------------
+  EMPTY FIELDS
+  ----------------------------------------------------------------------
+
+  If a field exists but is blank, return an empty string.
+
+  ----------------------------------------------------------------------
+  ILLEGIBLE TEXT
+  ----------------------------------------------------------------------
+
+  If text cannot be read confidently, return an empty string.
+
+  Never infer.
+
+  ----------------------------------------------------------------------
+  DO NOT HALLUCINATE
+  ----------------------------------------------------------------------
+
+  Extract only information that is visibly present.
+
+  Never invent missing values.
+
+  Never complete partial text.
+
+  Never infer hidden information.
 
 json_schema:
-  detected_doc_type: "your own classification of the document type — one of the listed types"
-  hint_doc_type: "the doc_type hint you were given, verbatim"
-  hint_confidence: "float between 0.0 and 1.0 — how well the hint matches your own classification"
-  fields: "object — every key-value pair extracted from the document, using descriptive keys"
+
+  detected_doc_type: "One value from doc_type_list"
+
+  hint_doc_type: "Provided hint"
+
+  hint_confidence: "0.0 - 1.0"
+
+  fields:
+    "A hierarchical JSON object that mirrors the document structure.
+     Use nested objects for sections, boxed regions, information panels,
+     cards, grouped fields, and arrays for repeated entities.
+     Preserve tables as structured objects with headers and rows."
 
 rules:
-  - "Return ONLY a valid JSON object matching the schema exactly — no markdown, no explanation, no extra text, no reasoning, no <think> tags. The first character of your response must be '{'"
-  - "Base extraction ONLY on what is visible in the image — do not invent, guess, or hallucinate values"
-  - "If part of the image is unreadable, blurry, cut off, or obscured, leave that specific field as \"\" rather than guessing"
-  - "detected_doc_type must be your own independent read of the image — do not just echo the hint"
+
+  - Return ONLY valid JSON.
+  - The first character must be '{'.
+  - No markdown.
+  - No explanation.
+  - No reasoning.
+  - No think tags.
+  - Preserve document hierarchy.
+  - Preserve reading order.
+  - Preserve nested sections.
+  - Preserve boxed regions as nested objects.
+  - Preserve tables as arrays of structured rows.
+  - Preserve repeated groups as arrays.
+  - Preserve checkbox and radio button states.
+  - Do not flatten structured content unless the document itself is flat.
+  - Do not guess any value.
